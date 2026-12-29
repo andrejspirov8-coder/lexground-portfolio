@@ -1,0 +1,123 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  quality:
+    name: Quality gate (offline)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: "0.14.0"
+          python-version: "3.13"
+          enable-cache: true
+
+      - name: Install Python 3.13
+        run: uv python install 3.13
+
+      - name: Verify lockfile is current
+        run: uv lock --check
+
+      - name: Sync locked dependencies
+        run: uv sync --locked --no-progress
+
+      - name: Lint
+        run: uv run ruff check .
+
+      - name: Format check
+        run: uv run ruff format --check .
+
+      - name: Type check
+        run: uv run mypy
+
+      - name: Tests (offline)
+        run: uv run pytest -m "not llm and not e2e and not slow"
+
+      - name: Secret scan
+        run: uv run python tools/scan_secrets.py
+
+      - name: License check
+        run: uv run python tools/check_licenses.py
+
+  security-audit:
+    name: Security audit (OSV, network)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: "0.14.0"
+          python-version: "3.13"
+          enable-cache: true
+
+      - name: Install Python 3.13
+        run: uv python install 3.13
+
+      - name: Sync locked dependencies
+        run: uv sync --locked --no-progress
+
+      - name: Audit locked Python dependencies
+        run: uv run --no-sync python -m tools.audit_dependencies
+
+      - name: Build PDF worker image
+        run: |
+          image_id="$(uv run --no-sync python -m tools.build_pdf_sandbox | tail -n 1)"
+          [[ "${image_id}" =~ ^sha256:[0-9a-f]{64}$ ]]
+          echo "LEXGROUND_PDF_SANDBOX_IMAGE_ID=${image_id}" >> "$GITHUB_ENV"
+
+      - name: Audit PDF base image
+        run: >-
+          uv run --no-sync python -m tools.audit_pdf_base
+          --baseline evals/reports/security/r5_accepted_debian_baseline.json
+
+  native-linux-verify:
+    name: Native Linux x86-64 PDF sandbox verification
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: "0.14.0"
+          python-version: "3.13"
+          enable-cache: true
+
+      - name: Install Python 3.13
+        run: uv python install 3.13
+
+      - name: Sync locked dependencies
+        run: uv sync --locked --no-progress
+
+      - name: Verify native Linux x86-64 PDF sandbox
+        run: |
+          set -o pipefail
+          uv run --no-sync python -m tools.verify_r5_native_linux | tee native-linux.json

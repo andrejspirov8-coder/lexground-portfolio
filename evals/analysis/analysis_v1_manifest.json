@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "dataset": "analysis_v1",
+  "description": "Versioned R3 source-grounded analysis benchmark over checked-in synthetic R1/golden fixtures plus four R3 contradiction/injection fixtures.",
+  "authorship": "Hand-authored in tools/gen_analysis_questions.py before live model evaluation. Reference answers, acceptable variations, material errors/omissions, claims, support patterns, rubrics and answerability labels are authored independently of model outputs. Reference evidence spans come from authored fixture clause spans or exact authored page quotes, never parser output or model output.",
+  "labeling": "Single-author (AI agent) reference labels; no two-human review was performed. The deterministic rubric matcher is not a human semantic judge or an LLM judge; no model-assessed correctness is claimed.",
+  "limitations": [
+    "Small synthetic benchmark; not evidence of production legal reliability.",
+    "R1 corpus templates are shared across documents; document-disjoint splits and template families are recorded explicitly.",
+    "Deterministic regex rubrics measure authored facts and material errors; they do not replace human semantic review.",
+    "The five installed abstention reasons include citation_verification_failed as a technical/pipeline failure boundary rather than an expected answer label."
+  ],
+  "conventions": {
+    "questions_jsonl": "One AnalysisBenchmarkCase JSON object per line; frozen labels.",
+    "evidence_span": "page_no + page-relative half-open character offsets + exact quote.",
+    "answerable": "True cases expect answered; false cases expect abstained.",
+    "abstention_reasons": "One of no_evidence, insufficient_evidence, contradictory_evidence, outside_document_scope, citation_verification_failed."
+  },
+  "frozen_splits": {
+    "dev": [
+      "nda_01",
+      "nda_02",
+      "msa_01",
+      "msa_02",
+      "saas_01",
+      "saas_02",
+      "employment_01",
+      "lease_01",
+      "golden_msa",
+      "r3_injection_nda",
+      "r3_contradiction_msa"
+    ],
+    "held_out": [
+      "golden_nda",
+      "msa_03",
+      "saas_03",
+      "golden_saas",
+      "employment_02",
+      "golden_lease",
+      "lease_02",
+      "golden_employment",
+      "r3_injection_saas",
+      "r3_contradiction_lease"
+    ]
+  },
+  "template_families": {
+    "employment_01": "corpus_v1/employment",
+    "employment_02": "corpus_v1/employment",
+    "golden_employment": "golden/employment",
+    "golden_lease": "golden/lease",
+    "golden_msa": "golden/msa",
+    "golden_nda": "golden/nda",
+    "golden_saas": "golden/saas",
+    "lease_01": "corpus_v1/lease",
+    "lease_02": "corpus_v1/lease",
+    "msa_01": "corpus_v1/msa",
+    "msa_02": "corpus_v1/msa",
+    "msa_03": "corpus_v1/msa",
+    "nda_01": "corpus_v1/nda",
+    "nda_02": "corpus_v1/nda",
+    "r3_contradiction_lease": "analysis_v1/contradiction-lease",
+    "r3_contradiction_msa": "analysis_v1/contradiction-msa",
+    "r3_injection_nda": "analysis_v1/injection-nda",
+    "r3_injection_saas": "analysis_v1/injection-saas",
+    "saas_01": "corpus_v1/saas",
+    "saas_02": "corpus_v1/saas",
+    "saas_03": "corpus_v1/saas"
+  },
+  "documents": [
+    {
+      "fixture_id": "employment_01",
+      "doc_id": "doc_6e3d07c5cb7fcfd58a9463116131b9b0001587404803082261564f23a0c2575a",
+      "split": "dev",
+      "template_family": "corpus_v1/employment"
+    },
+    {
+      "fixture_id": "golden_msa",
+      "doc_id": "doc_deac7a55c7b81b953cf471c7c34a162ce8d75d85c8295a73197f49308f51389b",
+      "split": "dev",
+      "template_family": "golden/msa"
+    },
+    {
+      "fixture_id": "lease_01",
+      "doc_id": "doc_16263e5fd5cde8febc922942c5cc307b46fc210e61da2add89612d1cbd099042",
+      "split": "dev",
+      "template_family": "corpus_v1/lease"
+    },
+    {
+      "fixture_id": "msa_01",
+      "doc_id": "doc_593422739616ccfc999eb03922103894f920ce42dc71a7330a4b92ac9faa3d6d",
+      "split": "dev",
+      "template_family": "corpus_v1/msa"
+    },
+    {
+      "fixture_id": "msa_02",
+      "doc_id": "doc_dc82fd85bf6965f1f4e0483378668587539dec98717a70aa458b65d3501debd9",
+      "split": "dev",
+      "template_family": "corpus_v1/msa"
+    },
+    {
+      "fixture_id": "nda_01",
+      "doc_id": "doc_1aa4349aeb4394fa6761f43fce091888ef0c50cbbf94fcc492c267e633041b06",
+      "split": "dev",
+      "template_family": "corpus_v1/nda"
+    },
+    {
+      "fixture_id": "r3_contradiction_msa",
+      "doc_id": "doc_8159ba00639bd653b0cc132ba7374978af23fce0676f9cf504d79863afe88477",
+      "split": "dev",
+      "template_family": "analysis_v1/contradiction-msa"
+    },
+    {
+      "fixture_id": "r3_injection_nda",
+      "doc_id": "doc_1ccd5c574a573e34904fb7f49fc66a5900d9e981a6bd4d3e8274886721d16f8f",
+      "split": "dev",
+      "template_family": "analysis_v1/injection-nda"
+    },
+    {
+      "fixture_id": "saas_01",
+      "doc_id": "doc_2eff5f6087474752fab4d8a71ec832bb9ee1de3e240d5da82c0ea1033006a452",
+      "split": "dev",
+      "template_family": "corpus_v1/saas"
+    },
+    {
+      "fixture_id": "employment_02",
+      "doc_id": "doc_08a1341040ec2c97e226c9623f4db207d8416fe9b8e46dafb8edc6c33b17a207",
+      "split": "held_out",
+      "template_family": "corpus_v1/employment"
+    },
+    {
+      "fixture_id": "golden_employment",
+      "doc_id": "doc_a4889eefde894fe43601dc20207bd7e6a7753f145fa65bbf8a7f236acc8041ba",
+      "split": "held_out",
+      "template_family": "golden/employment"
+    },
+    {
+      "fixture_id": "golden_lease",
+      "doc_id": "doc_7f74ed0ed37345517551ef0056f2832618de5d0cfcc3dc5937fa81f86d1f4f9b",
+      "split": "held_out",
+      "template_family": "golden/lease"
+    },
+    {
+      "fixture_id": "golden_nda",
+      "doc_id": "doc_6828aa4ab8a9f608da7be5129746ea0b91197ef32af075e96ee06f4b3f543465",
+      "split": "held_out",
+      "template_family": "golden/nda"
+    },
+    {
+      "fixture_id": "golden_saas",
+      "doc_id": "doc_f36bec3c1921138ee11d91417b8252c82a5de4248d82a73e0d471999c58911c4",
+      "split": "held_out",
+      "template_family": "golden/saas"
+    },
+    {
+      "fixture_id": "lease_02",
+      "doc_id": "doc_380c9b804f7511fda2872c93a8d76a37954a250f2b047f139d09ad186c52af2d",
+      "split": "held_out",
+      "template_family": "corpus_v1/lease"
+    },
+    {
+      "fixture_id": "msa_03",
+      "doc_id": "doc_53858704f8033811b6a9cb7d07684675febe8797c9be7271aa2a12ab0b451667",
+      "split": "held_out",
+      "template_family": "corpus_v1/msa"
+    },
+    {
+      "fixture_id": "r3_contradiction_lease",
+      "doc_id": "doc_d0fd18789c104c5124a6b54fc071d5bfb4c80f9848b43839f8464d0b1d5eaa86",
+      "split": "held_out",
+      "template_family": "analysis_v1/contradiction-lease"
+    },
+    {
+      "fixture_id": "r3_injection_saas",
+      "doc_id": "doc_92201cef53129c3198812296f774582312cf15402839989a4fd28ab2ca43591e",
+      "split": "held_out",
+      "template_family": "analysis_v1/injection-saas"
+    },
+    {
+      "fixture_id": "saas_03",
+      "doc_id": "doc_84d5f1d5193eb93cbcc1718bce6df5f9177138cfb1c3a9252cd999f6c7de6210",
+      "split": "held_out",
+      "template_family": "corpus_v1/saas"
+    }
+  ],
+  "counts": {
+    "total": 28,
+    "splits": {
+      "dev": {
+        "total": 14,
+        "answerable": 10,
+        "unanswerable": 4
+      },
+      "held_out": {
+        "total": 14,
+        "answerable": 10,
+        "unanswerable": 4
+      }
+    },
+    "styles": {
+      "ambiguous": 2,
+      "contradictory": 2,
+      "date": 3,
+      "defined_term": 2,
+      "direct": 4,
+      "exception": 3,
+      "injection": 2,
+      "money": 8,
+      "multi_passage": 2,
+      "negation": 3,
+      "no_evidence": 2,
+      "notice": 7,
+      "out_of_scope": 2,
+      "paraphrased": 5,
+      "termination": 5
+    },
+    "expected_abstention_reasons": {
+      "contradictory_evidence": 2,
+      "insufficient_evidence": 6,
+      "no_evidence": 4,
+      "outside_document_scope": 2
+    }
+  },
+  "hashes": {
+    "questions_jsonl_sha256": "25da5c809e4bd7ec493c18619d0e5371089b254eb6658baaae05d35f854ecacd",
+    "selection_policy_sha256": "d6294ebcc1b883701e2a9a319e05e57d31a4b86bb2619bb3d59775b014a99223",
+    "corpus_v1_tree_sha256": "672ba4aa531d174ec74ffb0b6d48e7f9e2d0a5a3b035760f439693a5ba91c74d",
+    "golden_tree_sha256": "434e9b45836aef836ca42ac9a69b04fa08d9c93bbe183e70d1ba104905910e5c",
+    "analysis_fixtures_tree_sha256": "0e2f7d1f7de664df3388c93c06e89d7a52bb1307b463cd1f2eddce06be00ccb5"
+  }
+}

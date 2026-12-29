@@ -1,0 +1,2 @@
+# Generated PDF fixtures are binary; avoid text diff/merge munging.
+*.pdf binary

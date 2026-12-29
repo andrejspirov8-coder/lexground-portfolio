@@ -1,0 +1,1472 @@
+{
+  "schema_version": 1,
+  "corpus_version": "corpus_v1",
+  "seed": 42,
+  "generator": "tools/gen_corpus.py",
+  "generator_command": "uv run python tools/gen_corpus.py --seed 42 --version corpus_v1",
+  "conventions": {
+    "pages.char_start/char_end": "document-text offsets (inclusive start, exclusive end) where document text is page texts joined by a single newline",
+    "clauses.char_start/char_end": "page-relative offsets (inclusive start, exclusive end) into the page text at page_no"
+  },
+  "counts": {
+    "total": 12,
+    "by_type": {
+      "nda": 2,
+      "msa": 3,
+      "saas": 3,
+      "employment": 2,
+      "lease": 2
+    }
+  },
+  "documents": [
+    {
+      "fixture_id": "nda_01",
+      "fixture_code": "NDA-01",
+      "contract_type": "nda",
+      "title": "Synthetic Mutual Non-Disclosure Agreement NDA-01",
+      "parties": [
+        "Pinecrest Robotics Inc.",
+        "Granite Bay Consulting LLC"
+      ],
+      "effective_date": "2026-03-10",
+      "governing_law": "New York",
+      "filename": "pdfs/nda_01.pdf",
+      "doc_id": "doc_1aa4349aeb4394fa6761f43fce091888ef0c50cbbf94fcc492c267e633041b06",
+      "sha256": "1aa4349aeb4394fa6761f43fce091888ef0c50cbbf94fcc492c267e633041b06",
+      "page_count": 6,
+      "pages": [
+        {
+          "page_no": 1,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | NDA-01 | PAGE 1 OF 6\n1. PARTIES AND EFFECTIVE DATE\nThis synthetic Mutual Non-Disclosure Agreement is entered into on 2026-03-10\nbetween Pinecrest Robotics Inc. and Granite Bay Consulting LLC (each a Party\nand together the Parties).\nThe Parties wish to evaluate a potential business relationship and may\ndisclose confidential information to each other for that purpose.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 0,
+          "char_end": 475
+        },
+        {
+          "page_no": 2,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | NDA-01 | PAGE 2 OF 6\n2. DEFINITIONS AND CONFIDENTIAL INFORMATION\nConfidential Information means non-public business, technical, financial, or\nlegal information disclosed by one Party to the other, whether orally, in\nwriting, or by inspection of tangible objects.\nConfidential Information includes product roadmaps, source code, customer\nlists, pricing, security materials, and the existence and terms of the\nParties' discussions.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 476,
+          "char_end": 1012
+        },
+        {
+          "page_no": 3,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | NDA-01 | PAGE 3 OF 6\n3. OBLIGATIONS OF RECEIVING PARTY\nThe Receiving Party shall use Confidential Information solely to evaluate the\npotential business relationship and shall protect it using at least reasonable\ncare.\nThe Receiving Party may disclose Confidential Information only to its\npersonnel and advisors who have a need to know and are bound by\nconfidentiality obligations at least as protective as this Agreement.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 1013,
+          "char_end": 1541
+        },
+        {
+          "page_no": 4,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | NDA-01 | PAGE 4 OF 6\n4. EXCLUSIONS AND COMPELLED DISCLOSURE\nConfidential Information does not include information that the Receiving Party\ncan demonstrate was already known without a duty of confidence, is publicly\navailable without breach, or is independently developed without use of the\ndisclosed information.\nThe Receiving Party may disclose Confidential Information if required by law\nor court order, provided it gives prompt notice where lawful and limits the\ndisclosure to the required scope.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 1542,
+          "char_end": 2148
+        },
+        {
+          "page_no": 5,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | NDA-01 | PAGE 5 OF 6\n5. TERM, RETURN, AND REMEDIES\nThis Agreement begins on 2026-03-10 and continues for 5 years, after which\nconfidentiality obligations survive for information disclosed before\nexpiration.\nUpon written request, the Receiving Party shall return or destroy the\nDisclosing Party's Confidential Information and certify destruction in\nwriting, except for retained archival copies required by law.\nThe Parties acknowledge that unauthorized disclosure may cause irreparable\nharm and that injunctive relief is an appropriate remedy, subject to the\nlimitations in this Agreement.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 2149,
+          "char_end": 2844
+        },
+        {
+          "page_no": 6,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | NDA-01 | PAGE 6 OF 6\n6. GOVERNING LAW, NOTICES, AND SIGNATURES\nThis Agreement is governed by the laws of the State of New York, without\nregard to conflict-of-law rules. Notices must be in writing and delivered with\nat least 30 days' advance notice where practicable.\nIN WITNESS WHEREOF, the Parties have executed this synthetic instrument on the\neffective date.\nPinecrest Robotics Inc. By: ____________________ Name: Synthetic Signatory\nGranite Bay Consulting LLC By: ____________________ Name: Synthetic Signatory\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 2845,
+          "char_end": 3466
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "nda_01-parties",
+          "category": "parties",
+          "page_no": 1,
+          "char_start": 54,
+          "char_end": 401
+        },
+        {
+          "clause_id": "nda_01-definitions",
+          "category": "definitions",
+          "page_no": 2,
+          "char_start": 54,
+          "char_end": 462
+        },
+        {
+          "clause_id": "nda_01-obligations",
+          "category": "confidentiality",
+          "page_no": 3,
+          "char_start": 54,
+          "char_end": 454
+        },
+        {
+          "clause_id": "nda_01-exclusions",
+          "category": "exclusions",
+          "page_no": 4,
+          "char_start": 54,
+          "char_end": 532
+        },
+        {
+          "clause_id": "nda_01-term",
+          "category": "term",
+          "page_no": 5,
+          "char_start": 54,
+          "char_end": 621
+        },
+        {
+          "clause_id": "nda_01-governing-law",
+          "category": "governing_law",
+          "page_no": 6,
+          "char_start": 54,
+          "char_end": 547
+        }
+      ]
+    },
+    {
+      "fixture_id": "nda_02",
+      "fixture_code": "NDA-02",
+      "contract_type": "nda",
+      "title": "Synthetic Mutual Non-Disclosure Agreement NDA-02",
+      "parties": [
+        "Clearwater Instruments Inc.",
+        "Silver Birch Logistics LLC"
+      ],
+      "effective_date": "2026-04-22",
+      "governing_law": "California",
+      "filename": "pdfs/nda_02.pdf",
+      "doc_id": "doc_9a7f8e8a3385927b4c960e9b6745e5932b38b26f8ee9138c73a74b6966a20bb9",
+      "sha256": "9a7f8e8a3385927b4c960e9b6745e5932b38b26f8ee9138c73a74b6966a20bb9",
+      "page_count": 6,
+      "pages": [
+        {
+          "page_no": 1,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | NDA-02 | PAGE 1 OF 6\n1. PARTIES AND EFFECTIVE DATE\nThis synthetic Mutual Non-Disclosure Agreement is entered into on 2026-04-22\nbetween Clearwater Instruments Inc. and Silver Birch Logistics LLC (each a\nParty and together the Parties).\nThe Parties wish to evaluate a potential business relationship and may\ndisclose confidential information to each other for that purpose.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 0,
+          "char_end": 479
+        },
+        {
+          "page_no": 2,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | NDA-02 | PAGE 2 OF 6\n2. DEFINITIONS AND CONFIDENTIAL INFORMATION\nConfidential Information means non-public business, technical, financial, or\nlegal information disclosed by one Party to the other, whether orally, in\nwriting, or by inspection of tangible objects.\nConfidential Information includes product roadmaps, source code, customer\nlists, pricing, security materials, and the existence and terms of the\nParties' discussions.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 480,
+          "char_end": 1016
+        },
+        {
+          "page_no": 3,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | NDA-02 | PAGE 3 OF 6\n3. OBLIGATIONS OF RECEIVING PARTY\nThe Receiving Party shall use Confidential Information solely to evaluate the\npotential business relationship and shall protect it using at least reasonable\ncare.\nThe Receiving Party may disclose Confidential Information only to its\npersonnel and advisors who have a need to know and are bound by\nconfidentiality obligations at least as protective as this Agreement.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 1017,
+          "char_end": 1545
+        },
+        {
+          "page_no": 4,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | NDA-02 | PAGE 4 OF 6\n4. EXCLUSIONS AND COMPELLED DISCLOSURE\nConfidential Information does not include information that the Receiving Party\ncan demonstrate was already known without a duty of confidence, is publicly\navailable without breach, or is independently developed without use of the\ndisclosed information.\nThe Receiving Party may disclose Confidential Information if required by law\nor court order, provided it gives prompt notice where lawful and limits the\ndisclosure to the required scope.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 1546,
+          "char_end": 2152
+        },
+        {
+          "page_no": 5,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | NDA-02 | PAGE 5 OF 6\n5. TERM, RETURN, AND REMEDIES\nThis Agreement begins on 2026-04-22 and continues for 5 years, after which\nconfidentiality obligations survive for information disclosed before\nexpiration.\nUpon written request, the Receiving Party shall return or destroy the\nDisclosing Party's Confidential Information and certify destruction in\nwriting, except for retained archival copies required by law.\nThe Parties acknowledge that unauthorized disclosure may cause irreparable\nharm and that injunctive relief is an appropriate remedy, subject to the\nlimitations in this Agreement.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 2153,
+          "char_end": 2848
+        },
+        {
+          "page_no": 6,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | NDA-02 | PAGE 6 OF 6\n6. GOVERNING LAW, NOTICES, AND SIGNATURES\nThis Agreement is governed by the laws of the State of California, without\nregard to conflict-of-law rules. Notices must be in writing and delivered with\nat least 45 days' advance notice where practicable.\nIN WITNESS WHEREOF, the Parties have executed this synthetic instrument on the\neffective date.\nClearwater Instruments Inc. By: ____________________ Name: Synthetic Signatory\nSilver Birch Logistics LLC By: ____________________ Name: Synthetic Signatory\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 2849,
+          "char_end": 3476
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "nda_02-parties",
+          "category": "parties",
+          "page_no": 1,
+          "char_start": 54,
+          "char_end": 405
+        },
+        {
+          "clause_id": "nda_02-definitions",
+          "category": "definitions",
+          "page_no": 2,
+          "char_start": 54,
+          "char_end": 462
+        },
+        {
+          "clause_id": "nda_02-obligations",
+          "category": "confidentiality",
+          "page_no": 3,
+          "char_start": 54,
+          "char_end": 454
+        },
+        {
+          "clause_id": "nda_02-exclusions",
+          "category": "exclusions",
+          "page_no": 4,
+          "char_start": 54,
+          "char_end": 532
+        },
+        {
+          "clause_id": "nda_02-term",
+          "category": "term",
+          "page_no": 5,
+          "char_start": 54,
+          "char_end": 621
+        },
+        {
+          "clause_id": "nda_02-governing-law",
+          "category": "governing_law",
+          "page_no": 6,
+          "char_start": 54,
+          "char_end": 553
+        }
+      ]
+    },
+    {
+      "fixture_id": "msa_01",
+      "fixture_code": "MSA-01",
+      "contract_type": "msa",
+      "title": "Synthetic Master Services Agreement MSA-01",
+      "parties": [
+        "Eastgate Cloud Inc.",
+        "Meadowbrook Partners LLC"
+      ],
+      "effective_date": "2026-05-05",
+      "governing_law": "Illinois",
+      "filename": "pdfs/msa_01.pdf",
+      "doc_id": "doc_593422739616ccfc999eb03922103894f920ce42dc71a7330a4b92ac9faa3d6d",
+      "sha256": "593422739616ccfc999eb03922103894f920ce42dc71a7330a4b92ac9faa3d6d",
+      "page_count": 9,
+      "pages": [
+        {
+          "page_no": 1,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | MSA-01 | PAGE 1 OF 9\n1. PARTIES AND EFFECTIVE DATE\nThis synthetic Master Services Agreement is entered into on 2026-05-05 between\nEastgate Cloud Inc. (Customer) and Meadowbrook Partners LLC (Supplier).\nThe Parties agree that Supplier will provide the professional services\ndescribed in one or more statements of work.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 0,
+          "char_end": 424
+        },
+        {
+          "page_no": 2,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | MSA-01 | PAGE 2 OF 9\n2. DEFINITIONS AND INTERPRETATION\nServices means the professional services described in an executed statement of\nwork. Deliverables means the work product identified as a deliverable in that\nstatement of work.\nStatement of Work means a written document signed by both Parties that\nreferences this Agreement and describes scope, schedule, fees, and acceptance\ncriteria for the Services.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 425,
+          "char_end": 938
+        },
+        {
+          "page_no": 3,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | MSA-01 | PAGE 3 OF 9\n3. SERVICES AND DELIVERABLES\nSupplier shall perform the Services with reasonable skill and care, in\naccordance with applicable law and the agreed statement of work, and shall\nassign qualified personnel to the engagement.\nCustomer shall provide timely access to information, systems, and personnel\nreasonably required for Supplier to perform the Services.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 939,
+          "char_end": 1421
+        },
+        {
+          "page_no": 4,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | MSA-01 | PAGE 4 OF 9\n4. FEES, INVOICING, AND PAYMENT\nCustomer shall pay the fees stated in each statement of work. Supplier shall\nsubmit invoices monthly, and Customer shall pay undisputed invoices within 45\ndays of receipt.\nFees are exclusive of taxes. Late undisputed amounts may accrue interest at\nthe lesser of 1% per month or the maximum rate permitted by applicable law.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 1422,
+          "char_end": 1905
+        },
+        {
+          "page_no": 5,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | MSA-01 | PAGE 5 OF 9\n5. CONFIDENTIALITY AND DATA PROTECTION\nEach Party shall protect the other Party's Confidential Information using\nreasonable care and use it only to perform or receive the Services. This\nobligation continues for 3 years after disclosure.\nSupplier shall process Customer personal data only on documented instructions,\nimplement appropriate technical safeguards, and notify Customer of any\nconfirmed unauthorized access without undue delay.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 1906,
+          "char_end": 2471
+        },
+        {
+          "page_no": 6,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | MSA-01 | PAGE 6 OF 9\n6. INTELLECTUAL PROPERTY\nCustomer retains ownership of its pre-existing materials and data. Supplier\nretains ownership of its pre-existing tools, methodologies, and background\nintellectual property.\nUpon full payment, Customer receives a worldwide, non-exclusive license to use\nDeliverables for its internal business purposes. Supplier grants no rights to\nthird-party open-source components except as stated in the statement of work.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 2472,
+          "char_end": 3033
+        },
+        {
+          "page_no": 7,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | MSA-01 | PAGE 7 OF 9\n7. LIABILITY AND INDEMNITY\nExcept for excluded claims, each Party's aggregate liability is limited to\nfees paid in the six (6) months preceding the claim.\nSupplier shall indemnify Customer against third-party claims that Supplier's\ntechnology infringes intellectual property rights, provided Customer gives\nprompt notice and reasonable cooperation. Neither Party is liable for indirect\nor consequential damages.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 3034,
+          "char_end": 3573
+        },
+        {
+          "page_no": 8,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | MSA-01 | PAGE 8 OF 9\n8. TERM AND TERMINATION\nThis Agreement starts on 2026-05-05 and continues for 3 years, renewing\nautomatically for successive twelve-month periods unless either Party gives\nwritten notice.\nEither Party may terminate for material breach if the breach remains uncured\nfor 60 days after written notice. Customer may terminate a statement of work\nfor convenience with written notice and payment for Services performed.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 3574,
+          "char_end": 4115
+        },
+        {
+          "page_no": 9,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | MSA-01 | PAGE 9 OF 9\n9. GOVERNING LAW, NOTICES, AND SIGNATURES\nThis Agreement is governed by the laws of the State of Illinois. Notices must\nbe sent to the addresses identified by the Parties and are effective upon\nconfirmed receipt.\nIN WITNESS WHEREOF, the Parties have executed this synthetic instrument on the\neffective date.\nEastgate Cloud Inc. By: ____________________ Name: Synthetic Signatory\nMeadowbrook Partners LLC By: ____________________ Name: Synthetic Signatory\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 4116,
+          "char_end": 4698
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "msa_01-parties",
+          "category": "parties",
+          "page_no": 1,
+          "char_start": 54,
+          "char_end": 350
+        },
+        {
+          "clause_id": "msa_01-definitions",
+          "category": "definitions",
+          "page_no": 2,
+          "char_start": 54,
+          "char_end": 439
+        },
+        {
+          "clause_id": "msa_01-services",
+          "category": "services",
+          "page_no": 3,
+          "char_start": 54,
+          "char_end": 408
+        },
+        {
+          "clause_id": "msa_01-fees",
+          "category": "fees",
+          "page_no": 4,
+          "char_start": 54,
+          "char_end": 409
+        },
+        {
+          "clause_id": "msa_01-confidentiality",
+          "category": "confidentiality",
+          "page_no": 5,
+          "char_start": 54,
+          "char_end": 491
+        },
+        {
+          "clause_id": "msa_01-intellectual-property",
+          "category": "ip",
+          "page_no": 6,
+          "char_start": 54,
+          "char_end": 487
+        },
+        {
+          "clause_id": "msa_01-liability",
+          "category": "liability",
+          "page_no": 7,
+          "char_start": 54,
+          "char_end": 465
+        },
+        {
+          "clause_id": "msa_01-termination",
+          "category": "termination",
+          "page_no": 8,
+          "char_start": 54,
+          "char_end": 467
+        },
+        {
+          "clause_id": "msa_01-governing-law",
+          "category": "governing_law",
+          "page_no": 9,
+          "char_start": 54,
+          "char_end": 508
+        }
+      ]
+    },
+    {
+      "fixture_id": "msa_02",
+      "fixture_code": "MSA-02",
+      "contract_type": "msa",
+      "title": "Synthetic Master Services Agreement MSA-02",
+      "parties": [
+        "Stonebridge Systems Inc.",
+        "Riverbend Supply LLC"
+      ],
+      "effective_date": "2026-06-18",
+      "governing_law": "New York",
+      "filename": "pdfs/msa_02.pdf",
+      "doc_id": "doc_dc82fd85bf6965f1f4e0483378668587539dec98717a70aa458b65d3501debd9",
+      "sha256": "dc82fd85bf6965f1f4e0483378668587539dec98717a70aa458b65d3501debd9",
+      "page_count": 9,
+      "pages": [
+        {
+          "page_no": 1,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | MSA-02 | PAGE 1 OF 9\n1. PARTIES AND EFFECTIVE DATE\nThis synthetic Master Services Agreement is entered into on 2026-06-18 between\nStonebridge Systems Inc. (Customer) and Riverbend Supply LLC (Supplier).\nThe Parties agree that Supplier will provide the professional services\ndescribed in one or more statements of work.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 0,
+          "char_end": 425
+        },
+        {
+          "page_no": 2,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | MSA-02 | PAGE 2 OF 9\n2. DEFINITIONS AND INTERPRETATION\nServices means the professional services described in an executed statement of\nwork. Deliverables means the work product identified as a deliverable in that\nstatement of work.\nStatement of Work means a written document signed by both Parties that\nreferences this Agreement and describes scope, schedule, fees, and acceptance\ncriteria for the Services.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 426,
+          "char_end": 939
+        },
+        {
+          "page_no": 3,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | MSA-02 | PAGE 3 OF 9\n3. SERVICES AND DELIVERABLES\nSupplier shall perform the Services with reasonable skill and care, in\naccordance with applicable law and the agreed statement of work, and shall\nassign qualified personnel to the engagement.\nCustomer shall provide timely access to information, systems, and personnel\nreasonably required for Supplier to perform the Services.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 940,
+          "char_end": 1422
+        },
+        {
+          "page_no": 4,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | MSA-02 | PAGE 4 OF 9\n4. FEES, INVOICING, AND PAYMENT\nCustomer shall pay the fees stated in each statement of work. Supplier shall\nsubmit invoices monthly, and Customer shall pay undisputed invoices within 30\ndays of receipt.\nFees are exclusive of taxes. Late undisputed amounts may accrue interest at\nthe lesser of 1% per month or the maximum rate permitted by applicable law.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 1423,
+          "char_end": 1906
+        },
+        {
+          "page_no": 5,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | MSA-02 | PAGE 5 OF 9\n5. CONFIDENTIALITY AND DATA PROTECTION\nEach Party shall protect the other Party's Confidential Information using\nreasonable care and use it only to perform or receive the Services. This\nobligation continues for 3 years after disclosure.\nSupplier shall process Customer personal data only on documented instructions,\nimplement appropriate technical safeguards, and notify Customer of any\nconfirmed unauthorized access without undue delay.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 1907,
+          "char_end": 2472
+        },
+        {
+          "page_no": 6,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | MSA-02 | PAGE 6 OF 9\n6. INTELLECTUAL PROPERTY\nCustomer retains ownership of its pre-existing materials and data. Supplier\nretains ownership of its pre-existing tools, methodologies, and background\nintellectual property.\nUpon full payment, Customer receives a worldwide, non-exclusive license to use\nDeliverables for its internal business purposes. Supplier grants no rights to\nthird-party open-source components except as stated in the statement of work.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 2473,
+          "char_end": 3034
+        },
+        {
+          "page_no": 7,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | MSA-02 | PAGE 7 OF 9\n7. LIABILITY AND INDEMNITY\nExcept for excluded claims, each Party's aggregate liability is limited to\nfees paid in the six (6) months preceding the claim.\nSupplier shall indemnify Customer against third-party claims that Supplier's\ntechnology infringes intellectual property rights, provided Customer gives\nprompt notice and reasonable cooperation. Neither Party is liable for indirect\nor consequential damages.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 3035,
+          "char_end": 3574
+        },
+        {
+          "page_no": 8,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | MSA-02 | PAGE 8 OF 9\n8. TERM AND TERMINATION\nThis Agreement starts on 2026-06-18 and continues for 2 years, renewing\nautomatically for successive twelve-month periods unless either Party gives\nwritten notice.\nEither Party may terminate for material breach if the breach remains uncured\nfor 15 days after written notice. Customer may terminate a statement of work\nfor convenience with written notice and payment for Services performed.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 3575,
+          "char_end": 4116
+        },
+        {
+          "page_no": 9,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | MSA-02 | PAGE 9 OF 9\n9. GOVERNING LAW, NOTICES, AND SIGNATURES\nThis Agreement is governed by the laws of the State of New York. Notices must\nbe sent to the addresses identified by the Parties and are effective upon\nconfirmed receipt.\nIN WITNESS WHEREOF, the Parties have executed this synthetic instrument on the\neffective date.\nStonebridge Systems Inc. By: ____________________ Name: Synthetic Signatory\nRiverbend Supply LLC By: ____________________ Name: Synthetic Signatory\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 4117,
+          "char_end": 4700
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "msa_02-parties",
+          "category": "parties",
+          "page_no": 1,
+          "char_start": 54,
+          "char_end": 351
+        },
+        {
+          "clause_id": "msa_02-definitions",
+          "category": "definitions",
+          "page_no": 2,
+          "char_start": 54,
+          "char_end": 439
+        },
+        {
+          "clause_id": "msa_02-services",
+          "category": "services",
+          "page_no": 3,
+          "char_start": 54,
+          "char_end": 408
+        },
+        {
+          "clause_id": "msa_02-fees",
+          "category": "fees",
+          "page_no": 4,
+          "char_start": 54,
+          "char_end": 409
+        },
+        {
+          "clause_id": "msa_02-confidentiality",
+          "category": "confidentiality",
+          "page_no": 5,
+          "char_start": 54,
+          "char_end": 491
+        },
+        {
+          "clause_id": "msa_02-intellectual-property",
+          "category": "ip",
+          "page_no": 6,
+          "char_start": 54,
+          "char_end": 487
+        },
+        {
+          "clause_id": "msa_02-liability",
+          "category": "liability",
+          "page_no": 7,
+          "char_start": 54,
+          "char_end": 465
+        },
+        {
+          "clause_id": "msa_02-termination",
+          "category": "termination",
+          "page_no": 8,
+          "char_start": 54,
+          "char_end": 467
+        },
+        {
+          "clause_id": "msa_02-governing-law",
+          "category": "governing_law",
+          "page_no": 9,
+          "char_start": 54,
+          "char_end": 509
+        }
+      ]
+    },
+    {
+      "fixture_id": "msa_03",
+      "fixture_code": "MSA-03",
+      "contract_type": "msa",
+      "title": "Synthetic Master Services Agreement MSA-03",
+      "parties": [
+        "Lakeshore Digital Inc.",
+        "Copperfield Ventures LLC"
+      ],
+      "effective_date": "2026-07-07",
+      "governing_law": "California",
+      "filename": "pdfs/msa_03.pdf",
+      "doc_id": "doc_53858704f8033811b6a9cb7d07684675febe8797c9be7271aa2a12ab0b451667",
+      "sha256": "53858704f8033811b6a9cb7d07684675febe8797c9be7271aa2a12ab0b451667",
+      "page_count": 9,
+      "pages": [
+        {
+          "page_no": 1,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | MSA-03 | PAGE 1 OF 9\n1. PARTIES AND EFFECTIVE DATE\nThis synthetic Master Services Agreement is entered into on 2026-07-07 between\nLakeshore Digital Inc. (Customer) and Copperfield Ventures LLC (Supplier).\nThe Parties agree that Supplier will provide the professional services\ndescribed in one or more statements of work.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 0,
+          "char_end": 427
+        },
+        {
+          "page_no": 2,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | MSA-03 | PAGE 2 OF 9\n2. DEFINITIONS AND INTERPRETATION\nServices means the professional services described in an executed statement of\nwork. Deliverables means the work product identified as a deliverable in that\nstatement of work.\nStatement of Work means a written document signed by both Parties that\nreferences this Agreement and describes scope, schedule, fees, and acceptance\ncriteria for the Services.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 428,
+          "char_end": 941
+        },
+        {
+          "page_no": 3,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | MSA-03 | PAGE 3 OF 9\n3. SERVICES AND DELIVERABLES\nSupplier shall perform the Services with reasonable skill and care, in\naccordance with applicable law and the agreed statement of work, and shall\nassign qualified personnel to the engagement.\nCustomer shall provide timely access to information, systems, and personnel\nreasonably required for Supplier to perform the Services.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 942,
+          "char_end": 1424
+        },
+        {
+          "page_no": 4,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | MSA-03 | PAGE 4 OF 9\n4. FEES, INVOICING, AND PAYMENT\nCustomer shall pay the fees stated in each statement of work. Supplier shall\nsubmit invoices monthly, and Customer shall pay undisputed invoices within 30\ndays of receipt.\nFees are exclusive of taxes. Late undisputed amounts may accrue interest at\nthe lesser of 1% per month or the maximum rate permitted by applicable law.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 1425,
+          "char_end": 1908
+        },
+        {
+          "page_no": 5,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | MSA-03 | PAGE 5 OF 9\n5. CONFIDENTIALITY AND DATA PROTECTION\nEach Party shall protect the other Party's Confidential Information using\nreasonable care and use it only to perform or receive the Services. This\nobligation continues for 3 years after disclosure.\nSupplier shall process Customer personal data only on documented instructions,\nimplement appropriate technical safeguards, and notify Customer of any\nconfirmed unauthorized access without undue delay.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 1909,
+          "char_end": 2474
+        },
+        {
+          "page_no": 6,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | MSA-03 | PAGE 6 OF 9\n6. INTELLECTUAL PROPERTY\nCustomer retains ownership of its pre-existing materials and data. Supplier\nretains ownership of its pre-existing tools, methodologies, and background\nintellectual property.\nUpon full payment, Customer receives a worldwide, non-exclusive license to use\nDeliverables for its internal business purposes. Supplier grants no rights to\nthird-party open-source components except as stated in the statement of work.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 2475,
+          "char_end": 3036
+        },
+        {
+          "page_no": 7,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | MSA-03 | PAGE 7 OF 9\n7. LIABILITY AND INDEMNITY\nExcept for excluded claims, each Party's aggregate liability is limited to\nfees paid in the six (6) months preceding the claim.\nSupplier shall indemnify Customer against third-party claims that Supplier's\ntechnology infringes intellectual property rights, provided Customer gives\nprompt notice and reasonable cooperation. Neither Party is liable for indirect\nor consequential damages.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 3037,
+          "char_end": 3576
+        },
+        {
+          "page_no": 8,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | MSA-03 | PAGE 8 OF 9\n8. TERM AND TERMINATION\nThis Agreement starts on 2026-07-07 and continues for 2 years, renewing\nautomatically for successive twelve-month periods unless either Party gives\nwritten notice.\nEither Party may terminate for material breach if the breach remains uncured\nfor 15 days after written notice. Customer may terminate a statement of work\nfor convenience with written notice and payment for Services performed.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 3577,
+          "char_end": 4118
+        },
+        {
+          "page_no": 9,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | MSA-03 | PAGE 9 OF 9\n9. GOVERNING LAW, NOTICES, AND SIGNATURES\nThis Agreement is governed by the laws of the State of California. Notices\nmust be sent to the addresses identified by the Parties and are effective upon\nconfirmed receipt.\nIN WITNESS WHEREOF, the Parties have executed this synthetic instrument on the\neffective date.\nLakeshore Digital Inc. By: ____________________ Name: Synthetic Signatory\nCopperfield Ventures LLC By: ____________________ Name: Synthetic Signatory\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 4119,
+          "char_end": 4706
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "msa_03-parties",
+          "category": "parties",
+          "page_no": 1,
+          "char_start": 54,
+          "char_end": 353
+        },
+        {
+          "clause_id": "msa_03-definitions",
+          "category": "definitions",
+          "page_no": 2,
+          "char_start": 54,
+          "char_end": 439
+        },
+        {
+          "clause_id": "msa_03-services",
+          "category": "services",
+          "page_no": 3,
+          "char_start": 54,
+          "char_end": 408
+        },
+        {
+          "clause_id": "msa_03-fees",
+          "category": "fees",
+          "page_no": 4,
+          "char_start": 54,
+          "char_end": 409
+        },
+        {
+          "clause_id": "msa_03-confidentiality",
+          "category": "confidentiality",
+          "page_no": 5,
+          "char_start": 54,
+          "char_end": 491
+        },
+        {
+          "clause_id": "msa_03-intellectual-property",
+          "category": "ip",
+          "page_no": 6,
+          "char_start": 54,
+          "char_end": 487
+        },
+        {
+          "clause_id": "msa_03-liability",
+          "category": "liability",
+          "page_no": 7,
+          "char_start": 54,
+          "char_end": 465
+        },
+        {
+          "clause_id": "msa_03-termination",
+          "category": "termination",
+          "page_no": 8,
+          "char_start": 54,
+          "char_end": 467
+        },
+        {
+          "clause_id": "msa_03-governing-law",
+          "category": "governing_law",
+          "page_no": 9,
+          "char_start": 54,
+          "char_end": 513
+        }
+      ]
+    },
+    {
+      "fixture_id": "saas_01",
+      "fixture_code": "SAAS-01",
+      "contract_type": "saas",
+      "title": "Synthetic SaaS Subscription Agreement SAAS-01",
+      "parties": [
+        "Highland Precision Inc.",
+        "Sunfield Processing LLC"
+      ],
+      "effective_date": "2026-08-19",
+      "governing_law": "Illinois",
+      "filename": "pdfs/saas_01.pdf",
+      "doc_id": "doc_2eff5f6087474752fab4d8a71ec832bb9ee1de3e240d5da82c0ea1033006a452",
+      "sha256": "2eff5f6087474752fab4d8a71ec832bb9ee1de3e240d5da82c0ea1033006a452",
+      "page_count": 8,
+      "pages": [
+        {
+          "page_no": 1,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | SAAS-01 | PAGE 1 OF 8\n1. PARTIES AND EFFECTIVE DATE\nThis synthetic SaaS Subscription Agreement is entered into on 2026-08-19\nbetween Highland Precision Inc. (Provider) and Sunfield Processing LLC\n(Customer).\nProvider will make the hosted software service available to Customer for the\nsubscription term in exchange for the subscription fees.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 0,
+          "char_end": 448
+        },
+        {
+          "page_no": 2,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | SAAS-01 | PAGE 2 OF 8\n2. SUBSCRIPTION AND USER ACCESS\nSubject to this Agreement and timely payment of fees, Provider grants Customer\na non-exclusive, non-transferable right to access and use the hosted service\nduring the subscription term for its internal business purposes.\nCustomer is responsible for user credentials, activity under its accounts, and\nensuring its users comply with this Agreement.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 449,
+          "char_end": 956
+        },
+        {
+          "page_no": 3,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | SAAS-01 | PAGE 3 OF 8\n3. SERVICE LEVELS AND SUPPORT\nProvider shall make the hosted service available at least 99.5% of the time in\neach calendar month, excluding permitted maintenance windows and force majeure\nevents.\nIf Provider fails to meet the availability commitment, Customer's sole remedy\nis a service credit calculated against monthly subscription fees, as described\nin the service-level schedule.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 957,
+          "char_end": 1469
+        },
+        {
+          "page_no": 4,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | SAAS-01 | PAGE 4 OF 8\n4. FEES AND PAYMENT\nCustomer shall pay the subscription fees and any usage fees stated in the\norder form within 30 days of invoice date.\nFees are non-refundable except as expressly stated in this Agreement. Provider\nmay suspend access for accounts more than thirty (30) days overdue after\nwritten notice.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 1470,
+          "char_end": 1903
+        },
+        {
+          "page_no": 5,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | SAAS-01 | PAGE 5 OF 8\n5. SECURITY AND DATA PROTECTION\nProvider shall maintain administrative, technical, and physical safeguards\ndesigned to protect Customer data against unauthorized access, disclosure,\nalteration, or destruction.\nCustomer grants Provider a limited license to process Customer data solely to\nprovide and support the hosted service. Provider shall notify Customer of a\nconfirmed security incident without undue delay.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 1904,
+          "char_end": 2445
+        },
+        {
+          "page_no": 6,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | SAAS-01 | PAGE 6 OF 8\n6. INTELLECTUAL PROPERTY AND CONFIDENTIALITY\nProvider retains all rights in the hosted service, software, and\ndocumentation. Customer retains all rights in Customer data and grants\nProvider only the rights needed to provide the service.\nEach Party shall protect the other Party's Confidential Information with\nreasonable care for 5 years after disclosure, excluding information that\nbecomes public without breach.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 2446,
+          "char_end": 2988
+        },
+        {
+          "page_no": 7,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | SAAS-01 | PAGE 7 OF 8\n7. LIABILITY AND INDEMNITY\nExcept for excluded claims, Provider's aggregate liability is limited to fees\npaid in the twelve (12) months preceding the claim.\nProvider shall defend and indemnify Customer against third-party claims\nalleging that the hosted service infringes intellectual property rights.\nNeither Party is liable for lost profits or indirect damages, even if advised\nof their possibility.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 2989,
+          "char_end": 3519
+        },
+        {
+          "page_no": 8,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | SAAS-01 | PAGE 8 OF 8\n8. TERM, TERMINATION, GOVERNING LAW, AND SIGNATURES\nThis Agreement runs from 2026-08-19 for 3 years and renews annually unless\neither Party gives 60 days' written notice of non-renewal. Either Party may\nterminate for uncured material breach.\nThis Agreement is governed by the laws of the State of Illinois, without\nregard to conflict-of-law rules.\nIN WITNESS WHEREOF, the Parties have executed this synthetic instrument on the\neffective date.\nHighland Precision Inc. By: ____________________ Name: Synthetic Signatory\nSunfield Processing LLC By: ____________________ Name: Synthetic Signatory\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 3520,
+          "char_end": 4241
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "saas_01-parties",
+          "category": "parties",
+          "page_no": 1,
+          "char_start": 55,
+          "char_end": 374
+        },
+        {
+          "clause_id": "saas_01-subscription",
+          "category": "subscription",
+          "page_no": 2,
+          "char_start": 55,
+          "char_end": 433
+        },
+        {
+          "clause_id": "saas_01-service-levels",
+          "category": "sla",
+          "page_no": 3,
+          "char_start": 55,
+          "char_end": 438
+        },
+        {
+          "clause_id": "saas_01-fees",
+          "category": "fees",
+          "page_no": 4,
+          "char_start": 55,
+          "char_end": 359
+        },
+        {
+          "clause_id": "saas_01-security",
+          "category": "data_protection",
+          "page_no": 5,
+          "char_start": 55,
+          "char_end": 467
+        },
+        {
+          "clause_id": "saas_01-intellectual-property",
+          "category": "ip",
+          "page_no": 6,
+          "char_start": 55,
+          "char_end": 468
+        },
+        {
+          "clause_id": "saas_01-liability",
+          "category": "liability",
+          "page_no": 7,
+          "char_start": 55,
+          "char_end": 456
+        },
+        {
+          "clause_id": "saas_01-governing-law",
+          "category": "governing_law",
+          "page_no": 8,
+          "char_start": 55,
+          "char_end": 647
+        }
+      ]
+    },
+    {
+      "fixture_id": "saas_02",
+      "fixture_code": "SAAS-02",
+      "contract_type": "saas",
+      "title": "Synthetic SaaS Subscription Agreement SAAS-02",
+      "parties": [
+        "Northwind Synthetic Labs Inc.",
+        "Cedar Ridge Analytics LLC"
+      ],
+      "effective_date": "2026-01-15",
+      "governing_law": "New York",
+      "filename": "pdfs/saas_02.pdf",
+      "doc_id": "doc_31cf2aa150290743a69ce77caefae0924c3f5070c7812527bb38797481b7a05e",
+      "sha256": "31cf2aa150290743a69ce77caefae0924c3f5070c7812527bb38797481b7a05e",
+      "page_count": 8,
+      "pages": [
+        {
+          "page_no": 1,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | SAAS-02 | PAGE 1 OF 8\n1. PARTIES AND EFFECTIVE DATE\nThis synthetic SaaS Subscription Agreement is entered into on 2026-01-15\nbetween Northwind Synthetic Labs Inc. (Provider) and Cedar Ridge Analytics LLC\n(Customer).\nProvider will make the hosted software service available to Customer for the\nsubscription term in exchange for the subscription fees.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 0,
+          "char_end": 456
+        },
+        {
+          "page_no": 2,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | SAAS-02 | PAGE 2 OF 8\n2. SUBSCRIPTION AND USER ACCESS\nSubject to this Agreement and timely payment of fees, Provider grants Customer\na non-exclusive, non-transferable right to access and use the hosted service\nduring the subscription term for its internal business purposes.\nCustomer is responsible for user credentials, activity under its accounts, and\nensuring its users comply with this Agreement.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 457,
+          "char_end": 964
+        },
+        {
+          "page_no": 3,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | SAAS-02 | PAGE 3 OF 8\n3. SERVICE LEVELS AND SUPPORT\nProvider shall make the hosted service available at least 99.9% of the time in\neach calendar month, excluding permitted maintenance windows and force majeure\nevents.\nIf Provider fails to meet the availability commitment, Customer's sole remedy\nis a service credit calculated against monthly subscription fees, as described\nin the service-level schedule.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 965,
+          "char_end": 1477
+        },
+        {
+          "page_no": 4,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | SAAS-02 | PAGE 4 OF 8\n4. FEES AND PAYMENT\nCustomer shall pay the subscription fees and any usage fees stated in the\norder form within 15 days of invoice date.\nFees are non-refundable except as expressly stated in this Agreement. Provider\nmay suspend access for accounts more than thirty (30) days overdue after\nwritten notice.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 1478,
+          "char_end": 1911
+        },
+        {
+          "page_no": 5,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | SAAS-02 | PAGE 5 OF 8\n5. SECURITY AND DATA PROTECTION\nProvider shall maintain administrative, technical, and physical safeguards\ndesigned to protect Customer data against unauthorized access, disclosure,\nalteration, or destruction.\nCustomer grants Provider a limited license to process Customer data solely to\nprovide and support the hosted service. Provider shall notify Customer of a\nconfirmed security incident without undue delay.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 1912,
+          "char_end": 2453
+        },
+        {
+          "page_no": 6,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | SAAS-02 | PAGE 6 OF 8\n6. INTELLECTUAL PROPERTY AND CONFIDENTIALITY\nProvider retains all rights in the hosted service, software, and\ndocumentation. Customer retains all rights in Customer data and grants\nProvider only the rights needed to provide the service.\nEach Party shall protect the other Party's Confidential Information with\nreasonable care for 3 years after disclosure, excluding information that\nbecomes public without breach.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 2454,
+          "char_end": 2996
+        },
+        {
+          "page_no": 7,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | SAAS-02 | PAGE 7 OF 8\n7. LIABILITY AND INDEMNITY\nExcept for excluded claims, Provider's aggregate liability is limited to fees\npaid in the six (6) months preceding the claim.\nProvider shall defend and indemnify Customer against third-party claims\nalleging that the hosted service infringes intellectual property rights.\nNeither Party is liable for lost profits or indirect damages, even if advised\nof their possibility.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 2997,
+          "char_end": 3523
+        },
+        {
+          "page_no": 8,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | SAAS-02 | PAGE 8 OF 8\n8. TERM, TERMINATION, GOVERNING LAW, AND SIGNATURES\nThis Agreement runs from 2026-01-15 for 2 years and renews annually unless\neither Party gives 60 days' written notice of non-renewal. Either Party may\nterminate for uncured material breach.\nThis Agreement is governed by the laws of the State of New York, without\nregard to conflict-of-law rules.\nIN WITNESS WHEREOF, the Parties have executed this synthetic instrument on the\neffective date.\nNorthwind Synthetic Labs Inc. By: ____________________ Name: Synthetic\nSignatory\nCedar Ridge Analytics LLC By: ____________________ Name: Synthetic Signatory\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 3524,
+          "char_end": 4253
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "saas_02-parties",
+          "category": "parties",
+          "page_no": 1,
+          "char_start": 55,
+          "char_end": 382
+        },
+        {
+          "clause_id": "saas_02-subscription",
+          "category": "subscription",
+          "page_no": 2,
+          "char_start": 55,
+          "char_end": 433
+        },
+        {
+          "clause_id": "saas_02-service-levels",
+          "category": "sla",
+          "page_no": 3,
+          "char_start": 55,
+          "char_end": 438
+        },
+        {
+          "clause_id": "saas_02-fees",
+          "category": "fees",
+          "page_no": 4,
+          "char_start": 55,
+          "char_end": 359
+        },
+        {
+          "clause_id": "saas_02-security",
+          "category": "data_protection",
+          "page_no": 5,
+          "char_start": 55,
+          "char_end": 467
+        },
+        {
+          "clause_id": "saas_02-intellectual-property",
+          "category": "ip",
+          "page_no": 6,
+          "char_start": 55,
+          "char_end": 468
+        },
+        {
+          "clause_id": "saas_02-liability",
+          "category": "liability",
+          "page_no": 7,
+          "char_start": 55,
+          "char_end": 452
+        },
+        {
+          "clause_id": "saas_02-governing-law",
+          "category": "governing_law",
+          "page_no": 8,
+          "char_start": 55,
+          "char_end": 655
+        }
+      ]
+    },
+    {
+      "fixture_id": "saas_03",
+      "fixture_code": "SAAS-03",
+      "contract_type": "saas",
+      "title": "Synthetic SaaS Subscription Agreement SAAS-03",
+      "parties": [
+        "Atlas Model Works Inc.",
+        "Beacon Hill Data Corp."
+      ],
+      "effective_date": "2026-02-01",
+      "governing_law": "California",
+      "filename": "pdfs/saas_03.pdf",
+      "doc_id": "doc_84d5f1d5193eb93cbcc1718bce6df5f9177138cfb1c3a9252cd999f6c7de6210",
+      "sha256": "84d5f1d5193eb93cbcc1718bce6df5f9177138cfb1c3a9252cd999f6c7de6210",
+      "page_count": 8,
+      "pages": [
+        {
+          "page_no": 1,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | SAAS-03 | PAGE 1 OF 8\n1. PARTIES AND EFFECTIVE DATE\nThis synthetic SaaS Subscription Agreement is entered into on 2026-02-01\nbetween Atlas Model Works Inc. (Provider) and Beacon Hill Data Corp.\n(Customer).\nProvider will make the hosted software service available to Customer for the\nsubscription term in exchange for the subscription fees.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 0,
+          "char_end": 446
+        },
+        {
+          "page_no": 2,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | SAAS-03 | PAGE 2 OF 8\n2. SUBSCRIPTION AND USER ACCESS\nSubject to this Agreement and timely payment of fees, Provider grants Customer\na non-exclusive, non-transferable right to access and use the hosted service\nduring the subscription term for its internal business purposes.\nCustomer is responsible for user credentials, activity under its accounts, and\nensuring its users comply with this Agreement.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 447,
+          "char_end": 954
+        },
+        {
+          "page_no": 3,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | SAAS-03 | PAGE 3 OF 8\n3. SERVICE LEVELS AND SUPPORT\nProvider shall make the hosted service available at least 99.5% of the time in\neach calendar month, excluding permitted maintenance windows and force majeure\nevents.\nIf Provider fails to meet the availability commitment, Customer's sole remedy\nis a service credit calculated against monthly subscription fees, as described\nin the service-level schedule.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 955,
+          "char_end": 1467
+        },
+        {
+          "page_no": 4,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | SAAS-03 | PAGE 4 OF 8\n4. FEES AND PAYMENT\nCustomer shall pay the subscription fees and any usage fees stated in the\norder form within 45 days of invoice date.\nFees are non-refundable except as expressly stated in this Agreement. Provider\nmay suspend access for accounts more than thirty (30) days overdue after\nwritten notice.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 1468,
+          "char_end": 1901
+        },
+        {
+          "page_no": 5,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | SAAS-03 | PAGE 5 OF 8\n5. SECURITY AND DATA PROTECTION\nProvider shall maintain administrative, technical, and physical safeguards\ndesigned to protect Customer data against unauthorized access, disclosure,\nalteration, or destruction.\nCustomer grants Provider a limited license to process Customer data solely to\nprovide and support the hosted service. Provider shall notify Customer of a\nconfirmed security incident without undue delay.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 1902,
+          "char_end": 2443
+        },
+        {
+          "page_no": 6,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | SAAS-03 | PAGE 6 OF 8\n6. INTELLECTUAL PROPERTY AND CONFIDENTIALITY\nProvider retains all rights in the hosted service, software, and\ndocumentation. Customer retains all rights in Customer data and grants\nProvider only the rights needed to provide the service.\nEach Party shall protect the other Party's Confidential Information with\nreasonable care for 3 years after disclosure, excluding information that\nbecomes public without breach.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 2444,
+          "char_end": 2986
+        },
+        {
+          "page_no": 7,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | SAAS-03 | PAGE 7 OF 8\n7. LIABILITY AND INDEMNITY\nExcept for excluded claims, Provider's aggregate liability is limited to the\ntotal amount paid under this Agreement during the preceding twelve (12)\nmonths.\nProvider shall defend and indemnify Customer against third-party claims\nalleging that the hosted service infringes intellectual property rights.\nNeither Party is liable for lost profits or indirect damages, even if advised\nof their possibility.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 2987,
+          "char_end": 3544
+        },
+        {
+          "page_no": 8,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | SAAS-03 | PAGE 8 OF 8\n8. TERM, TERMINATION, GOVERNING LAW, AND SIGNATURES\nThis Agreement runs from 2026-02-01 for 4 years and renews annually unless\neither Party gives 60 days' written notice of non-renewal. Either Party may\nterminate for uncured material breach.\nThis Agreement is governed by the laws of the State of California, without\nregard to conflict-of-law rules.\nIN WITNESS WHEREOF, the Parties have executed this synthetic instrument on the\neffective date.\nAtlas Model Works Inc. By: ____________________ Name: Synthetic Signatory\nBeacon Hill Data Corp. By: ____________________ Name: Synthetic Signatory\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 3545,
+          "char_end": 4266
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "saas_03-parties",
+          "category": "parties",
+          "page_no": 1,
+          "char_start": 55,
+          "char_end": 372
+        },
+        {
+          "clause_id": "saas_03-subscription",
+          "category": "subscription",
+          "page_no": 2,
+          "char_start": 55,
+          "char_end": 433
+        },
+        {
+          "clause_id": "saas_03-service-levels",
+          "category": "sla",
+          "page_no": 3,
+          "char_start": 55,
+          "char_end": 438
+        },
+        {
+          "clause_id": "saas_03-fees",
+          "category": "fees",
+          "page_no": 4,
+          "char_start": 55,
+          "char_end": 359
+        },
+        {
+          "clause_id": "saas_03-security",
+          "category": "data_protection",
+          "page_no": 5,
+          "char_start": 55,
+          "char_end": 467
+        },
+        {
+          "clause_id": "saas_03-intellectual-property",
+          "category": "ip",
+          "page_no": 6,
+          "char_start": 55,
+          "char_end": 468
+        },
+        {
+          "clause_id": "saas_03-liability",
+          "category": "liability",
+          "page_no": 7,
+          "char_start": 55,
+          "char_end": 483
+        },
+        {
+          "clause_id": "saas_03-governing-law",
+          "category": "governing_law",
+          "page_no": 8,
+          "char_start": 55,
+          "char_end": 647
+        }
+      ]
+    },
+    {
+      "fixture_id": "employment_01",
+      "fixture_code": "EMPLOYMENT-01",
+      "contract_type": "employment",
+      "title": "Synthetic Employment Agreement EMPLOYMENT-01",
+      "parties": [
+        "Harborlight Software Inc.",
+        "Quarry Systems LLC"
+      ],
+      "effective_date": "2026-03-10",
+      "governing_law": "Illinois",
+      "filename": "pdfs/employment_01.pdf",
+      "doc_id": "doc_6e3d07c5cb7fcfd58a9463116131b9b0001587404803082261564f23a0c2575a",
+      "sha256": "6e3d07c5cb7fcfd58a9463116131b9b0001587404803082261564f23a0c2575a",
+      "page_count": 7,
+      "pages": [
+        {
+          "page_no": 1,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | EMPLOYMENT-01 | PAGE 1 OF 7\n1. PARTIES AND POSITION\nThis synthetic Employment Agreement is entered into on 2026-03-10 between\nHarborlight Software Inc. (Employer) and Quarry Systems LLC (Employee).\nEmployer employs Employee in the synthetic role of Senior Compliance Analyst,\nand Employee accepts the position on the terms of this Agreement.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 0,
+          "char_end": 448
+        },
+        {
+          "page_no": 2,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | EMPLOYMENT-01 | PAGE 2 OF 7\n2. COMPENSATION AND BENEFITS\nEmployer shall pay Employee an annual base salary of 100,000 synthetic\ncurrency units, payable in accordance with Employer's standard payroll\npractices.\nEmployee is eligible to participate in Employer's benefit plans, subject to\nplan terms. Employer may review compensation annually, and any increase is\ndiscretionary unless required by law.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 449,
+          "char_end": 954
+        },
+        {
+          "page_no": 3,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | EMPLOYMENT-01 | PAGE 3 OF 7\n3. DUTIES AND CONFIDENTIALITY\nEmployee shall devote full professional time and attention to the duties\nassigned by Employer and shall comply with Employer's lawful written policies\nand code of conduct.\nEmployee shall keep Employer's Confidential Information confidential during\nand after employment and shall not use it for any purpose other than\nperforming the duties.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 955,
+          "char_end": 1459
+        },
+        {
+          "page_no": 4,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | EMPLOYMENT-01 | PAGE 4 OF 7\n4. INTELLECTUAL PROPERTY\nAll inventions, works, and materials created by Employee within the scope of\nemployment or using Employer resources are works made for hire and belong to\nEmployer.\nEmployee shall disclose and assign to Employer all right, title, and interest\nin such work product and shall execute documents reasonably required to\nperfect Employer's ownership.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 1460,
+          "char_end": 1963
+        },
+        {
+          "page_no": 5,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | EMPLOYMENT-01 | PAGE 5 OF 7\n5. DATA PROTECTION AND PRIVACY\nEmployee shall handle personal data and confidential records only as\nauthorized by Employer, shall follow applicable privacy policies, and shall\npromptly report any suspected security incident.\nEmployer may process Employee's personal data for employment administration,\ncompliance, and security purposes in accordance with applicable law.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 1964,
+          "char_end": 2469
+        },
+        {
+          "page_no": 6,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | EMPLOYMENT-01 | PAGE 6 OF 7\n6. TERM, TERMINATION, AND NON-COMPETE\nEmployment is at will and may be terminated by either Party with 15 days'\nwritten notice, or immediately for cause. Employer shall pay accrued salary\nand benefits through the termination date.\nFor 6 months after termination, Employee shall not provide substantially\nsimilar services to a direct competitor in the same geographic market, to the\nextent permitted by applicable law.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 2470,
+          "char_end": 3022
+        },
+        {
+          "page_no": 7,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | EMPLOYMENT-01 | PAGE 7 OF 7\n7. GOVERNING LAW, NOTICES, AND SIGNATURES\nThis Agreement is governed by the laws of the State of Illinois, without\nregard to conflict-of-law rules. Notices must be in writing and delivered to\nthe other Party's last known address.\nIN WITNESS WHEREOF, the Parties have executed this synthetic instrument on the\neffective date.\nHarborlight Software Inc. By: ____________________ Name: Synthetic Signatory\nQuarry Systems LLC By: ____________________ Name: Synthetic Signatory\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 3023,
+          "char_end": 3629
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "employment_01-parties",
+          "category": "parties",
+          "page_no": 1,
+          "char_start": 61,
+          "char_end": 374
+        },
+        {
+          "clause_id": "employment_01-compensation",
+          "category": "compensation",
+          "page_no": 2,
+          "char_start": 61,
+          "char_end": 431
+        },
+        {
+          "clause_id": "employment_01-duties",
+          "category": "duties",
+          "page_no": 3,
+          "char_start": 61,
+          "char_end": 430
+        },
+        {
+          "clause_id": "employment_01-intellectual-property",
+          "category": "ip",
+          "page_no": 4,
+          "char_start": 61,
+          "char_end": 429
+        },
+        {
+          "clause_id": "employment_01-data-protection",
+          "category": "data_protection",
+          "page_no": 5,
+          "char_start": 61,
+          "char_end": 431
+        },
+        {
+          "clause_id": "employment_01-termination",
+          "category": "termination",
+          "page_no": 6,
+          "char_start": 61,
+          "char_end": 478
+        },
+        {
+          "clause_id": "employment_01-governing-law",
+          "category": "governing_law",
+          "page_no": 7,
+          "char_start": 61,
+          "char_end": 532
+        }
+      ]
+    },
+    {
+      "fixture_id": "employment_02",
+      "fixture_code": "EMPLOYMENT-02",
+      "contract_type": "employment",
+      "title": "Synthetic Employment Agreement EMPLOYMENT-02",
+      "parties": [
+        "Summit Grid Technologies Inc.",
+        "Willow Creek Operations LLC"
+      ],
+      "effective_date": "2026-04-22",
+      "governing_law": "New York",
+      "filename": "pdfs/employment_02.pdf",
+      "doc_id": "doc_08a1341040ec2c97e226c9623f4db207d8416fe9b8e46dafb8edc6c33b17a207",
+      "sha256": "08a1341040ec2c97e226c9623f4db207d8416fe9b8e46dafb8edc6c33b17a207",
+      "page_count": 7,
+      "pages": [
+        {
+          "page_no": 1,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | EMPLOYMENT-02 | PAGE 1 OF 7\n1. PARTIES AND POSITION\nThis synthetic Employment Agreement is entered into on 2026-04-22 between\nSummit Grid Technologies Inc. (Employer) and Willow Creek Operations LLC\n(Employee).\nEmployer employs Employee in the synthetic role of Senior Compliance Analyst,\nand Employee accepts the position on the terms of this Agreement.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 0,
+          "char_end": 461
+        },
+        {
+          "page_no": 2,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | EMPLOYMENT-02 | PAGE 2 OF 7\n2. COMPENSATION AND BENEFITS\nEmployer shall pay Employee an annual base salary of 100,000 synthetic\ncurrency units, payable in accordance with Employer's standard payroll\npractices.\nEmployee is eligible to participate in Employer's benefit plans, subject to\nplan terms. Employer may review compensation annually, and any increase is\ndiscretionary unless required by law.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 462,
+          "char_end": 967
+        },
+        {
+          "page_no": 3,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | EMPLOYMENT-02 | PAGE 3 OF 7\n3. DUTIES AND CONFIDENTIALITY\nEmployee shall devote full professional time and attention to the duties\nassigned by Employer and shall comply with Employer's lawful written policies\nand code of conduct.\nEmployee shall keep Employer's Confidential Information confidential during\nand after employment and shall not use it for any purpose other than\nperforming the duties.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 968,
+          "char_end": 1472
+        },
+        {
+          "page_no": 4,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | EMPLOYMENT-02 | PAGE 4 OF 7\n4. INTELLECTUAL PROPERTY\nAll inventions, works, and materials created by Employee within the scope of\nemployment or using Employer resources are works made for hire and belong to\nEmployer.\nEmployee shall disclose and assign to Employer all right, title, and interest\nin such work product and shall execute documents reasonably required to\nperfect Employer's ownership.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 1473,
+          "char_end": 1976
+        },
+        {
+          "page_no": 5,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | EMPLOYMENT-02 | PAGE 5 OF 7\n5. DATA PROTECTION AND PRIVACY\nEmployee shall handle personal data and confidential records only as\nauthorized by Employer, shall follow applicable privacy policies, and shall\npromptly report any suspected security incident.\nEmployer may process Employee's personal data for employment administration,\ncompliance, and security purposes in accordance with applicable law.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 1977,
+          "char_end": 2482
+        },
+        {
+          "page_no": 6,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | EMPLOYMENT-02 | PAGE 6 OF 7\n6. TERM, TERMINATION, AND NON-COMPETE\nEmployment is at will and may be terminated by either Party with 60 days'\nwritten notice, or immediately for cause. Employer shall pay accrued salary\nand benefits through the termination date.\nFor 12 months after termination, Employee shall not provide substantially\nsimilar services to a direct competitor in the same geographic market, to the\nextent permitted by applicable law.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 2483,
+          "char_end": 3036
+        },
+        {
+          "page_no": 7,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | EMPLOYMENT-02 | PAGE 7 OF 7\n7. GOVERNING LAW, NOTICES, AND SIGNATURES\nThis Agreement is governed by the laws of the State of New York, without\nregard to conflict-of-law rules. Notices must be in writing and delivered to\nthe other Party's last known address.\nIN WITNESS WHEREOF, the Parties have executed this synthetic instrument on the\neffective date.\nSummit Grid Technologies Inc. By: ____________________ Name: Synthetic\nSignatory\nWillow Creek Operations LLC By: ____________________ Name: Synthetic Signatory\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 3037,
+          "char_end": 3656
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "employment_02-parties",
+          "category": "parties",
+          "page_no": 1,
+          "char_start": 61,
+          "char_end": 387
+        },
+        {
+          "clause_id": "employment_02-compensation",
+          "category": "compensation",
+          "page_no": 2,
+          "char_start": 61,
+          "char_end": 431
+        },
+        {
+          "clause_id": "employment_02-duties",
+          "category": "duties",
+          "page_no": 3,
+          "char_start": 61,
+          "char_end": 430
+        },
+        {
+          "clause_id": "employment_02-intellectual-property",
+          "category": "ip",
+          "page_no": 4,
+          "char_start": 61,
+          "char_end": 429
+        },
+        {
+          "clause_id": "employment_02-data-protection",
+          "category": "data_protection",
+          "page_no": 5,
+          "char_start": 61,
+          "char_end": 431
+        },
+        {
+          "clause_id": "employment_02-termination",
+          "category": "termination",
+          "page_no": 6,
+          "char_start": 61,
+          "char_end": 479
+        },
+        {
+          "clause_id": "employment_02-governing-law",
+          "category": "governing_law",
+          "page_no": 7,
+          "char_start": 61,
+          "char_end": 545
+        }
+      ]
+    },
+    {
+      "fixture_id": "lease_01",
+      "fixture_code": "LEASE-01",
+      "contract_type": "lease",
+      "title": "Synthetic Commercial Lease Agreement LEASE-01",
+      "parties": [
+        "Redwood Compute Inc.",
+        "Maple Street Holdings LLC"
+      ],
+      "effective_date": "2026-05-05",
+      "governing_law": "California",
+      "filename": "pdfs/lease_01.pdf",
+      "doc_id": "doc_16263e5fd5cde8febc922942c5cc307b46fc210e61da2add89612d1cbd099042",
+      "sha256": "16263e5fd5cde8febc922942c5cc307b46fc210e61da2add89612d1cbd099042",
+      "page_count": 8,
+      "pages": [
+        {
+          "page_no": 1,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | LEASE-01 | PAGE 1 OF 8\n1. PARTIES AND PREMISES\nThis synthetic Commercial Lease Agreement is entered into on 2026-05-05\nbetween Redwood Compute Inc. (Landlord) and Maple Street Holdings LLC\n(Tenant).\nLandlord leases to Tenant the synthetic premises described as Suite 400, 100\nExample Street, comprising approximately 5,000 rentable square feet, together\nwith non-exclusive access to common areas.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 0,
+          "char_end": 503
+        },
+        {
+          "page_no": 2,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | LEASE-01 | PAGE 2 OF 8\n2. TERM AND RENT ESCALATION\nThe lease term is 2 years beginning on 2026-05-05, with an option to renew for\none additional term of three years on written notice.\nTenant shall pay base rent monthly in advance. On each anniversary of the\ncommencement date, base rent increases by 3%.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 504,
+          "char_end": 914
+        },
+        {
+          "page_no": 3,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | LEASE-01 | PAGE 3 OF 8\n3. SECURITY DEPOSIT AND REPAIRS\nTenant shall deposit a security deposit equal to one month's base rent.\nLandlord may apply the deposit to cure unpaid rent or restore the premises at\nthe end of the term.\nTenant shall keep the premises in good repair, ordinary wear and tear\nexcepted, and shall promptly notify Landlord of conditions requiring\nstructural repairs.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 915,
+          "char_end": 1406
+        },
+        {
+          "page_no": 4,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | LEASE-01 | PAGE 4 OF 8\n4. USE AND ALTERATIONS\nTenant shall use the premises solely for general office purposes and shall\ncomply with all applicable laws and building rules.\nTenant shall not make structural alterations without Landlord's prior written\nconsent. Non-structural alterations may be made with notice, provided Tenant\nremoves them at the end of the term if required by Landlord.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 1407,
+          "char_end": 1902
+        },
+        {
+          "page_no": 5,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | LEASE-01 | PAGE 5 OF 8\n5. ASSIGNMENT AND SUBLETTING\nTenant shall not assign this Agreement or sublet all or part of the premises\nwithout Landlord's prior written consent, which shall not be unreasonably\nwithheld or delayed.\nNo assignment or sublease releases Tenant from its payment and performance\nobligations unless Landlord expressly agrees in writing.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 1903,
+          "char_end": 2365
+        },
+        {
+          "page_no": 6,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | LEASE-01 | PAGE 6 OF 8\n6. INSURANCE AND INDEMNITY\nTenant shall maintain commercial general liability insurance and property\ninsurance for its personal property in commercially reasonable amounts and\nshall name Landlord as an additional insured.\nTenant shall indemnify Landlord against third-party claims arising from\nTenant's use of the premises, except to the extent caused by Landlord's\nnegligence. Landlord's aggregate liability is limited to fees paid in the\ntwelve (12) months preceding the claim.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 2366,
+          "char_end": 2975
+        },
+        {
+          "page_no": 7,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | LEASE-01 | PAGE 7 OF 8\n7. DEFAULT AND TERMINATION\nIf Tenant fails to pay rent when due and does not cure within 60 days after\nwritten notice, Landlord may terminate this Agreement and pursue available\nremedies.\nIf Landlord fails to perform a material obligation and does not cure within\nthirty (30) days after written notice, Tenant may terminate this Agreement\nwithout penalty.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 2976,
+          "char_end": 3461
+        },
+        {
+          "page_no": 8,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | LEASE-01 | PAGE 8 OF 8\n8. GOVERNING LAW, NOTICES, AND SIGNATURES\nThis Agreement is governed by the laws of the State of California, without\nregard to conflict-of-law rules. Notices must be in writing and delivered to\nthe addresses stated above.\nIN WITNESS WHEREOF, the Parties have executed this synthetic instrument on the\neffective date.\nRedwood Compute Inc. By: ____________________ Name: Synthetic Signatory\nMaple Street Holdings LLC By: ____________________ Name: Synthetic Signatory\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 3462,
+          "char_end": 4057
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "lease_01-parties",
+          "category": "parties",
+          "page_no": 1,
+          "char_start": 56,
+          "char_end": 429
+        },
+        {
+          "clause_id": "lease_01-rent",
+          "category": "rent",
+          "page_no": 2,
+          "char_start": 56,
+          "char_end": 336
+        },
+        {
+          "clause_id": "lease_01-deposit",
+          "category": "deposit",
+          "page_no": 3,
+          "char_start": 56,
+          "char_end": 417
+        },
+        {
+          "clause_id": "lease_01-use",
+          "category": "use",
+          "page_no": 4,
+          "char_start": 56,
+          "char_end": 421
+        },
+        {
+          "clause_id": "lease_01-assignment",
+          "category": "assignment",
+          "page_no": 5,
+          "char_start": 56,
+          "char_end": 388
+        },
+        {
+          "clause_id": "lease_01-insurance",
+          "category": "insurance",
+          "page_no": 6,
+          "char_start": 56,
+          "char_end": 535
+        },
+        {
+          "clause_id": "lease_01-default",
+          "category": "default",
+          "page_no": 7,
+          "char_start": 56,
+          "char_end": 411
+        },
+        {
+          "clause_id": "lease_01-governing-law",
+          "category": "governing_law",
+          "page_no": 8,
+          "char_start": 56,
+          "char_end": 521
+        }
+      ]
+    },
+    {
+      "fixture_id": "lease_02",
+      "fixture_code": "LEASE-02",
+      "contract_type": "lease",
+      "title": "Synthetic Commercial Lease Agreement LEASE-02",
+      "parties": [
+        "Bluewater Platforms Inc.",
+        "Orchard Lane Services LLC"
+      ],
+      "effective_date": "2026-06-18",
+      "governing_law": "Illinois",
+      "filename": "pdfs/lease_02.pdf",
+      "doc_id": "doc_380c9b804f7511fda2872c93a8d76a37954a250f2b047f139d09ad186c52af2d",
+      "sha256": "380c9b804f7511fda2872c93a8d76a37954a250f2b047f139d09ad186c52af2d",
+      "page_count": 8,
+      "pages": [
+        {
+          "page_no": 1,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | LEASE-02 | PAGE 1 OF 8\n1. PARTIES AND PREMISES\nThis synthetic Commercial Lease Agreement is entered into on 2026-06-18\nbetween Bluewater Platforms Inc. (Landlord) and Orchard Lane Services LLC\n(Tenant).\nLandlord leases to Tenant the synthetic premises described as Suite 400, 100\nExample Street, comprising approximately 5,000 rentable square feet, together\nwith non-exclusive access to common areas.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 0,
+          "char_end": 507
+        },
+        {
+          "page_no": 2,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | LEASE-02 | PAGE 2 OF 8\n2. TERM AND RENT ESCALATION\nThe lease term is 4 years beginning on 2026-06-18, with an option to renew for\none additional term of three years on written notice.\nTenant shall pay base rent monthly in advance. On each anniversary of the\ncommencement date, base rent increases by 3%.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 508,
+          "char_end": 918
+        },
+        {
+          "page_no": 3,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | LEASE-02 | PAGE 3 OF 8\n3. SECURITY DEPOSIT AND REPAIRS\nTenant shall deposit a security deposit equal to one month's base rent.\nLandlord may apply the deposit to cure unpaid rent or restore the premises at\nthe end of the term.\nTenant shall keep the premises in good repair, ordinary wear and tear\nexcepted, and shall promptly notify Landlord of conditions requiring\nstructural repairs.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 919,
+          "char_end": 1410
+        },
+        {
+          "page_no": 4,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | LEASE-02 | PAGE 4 OF 8\n4. USE AND ALTERATIONS\nTenant shall use the premises solely for general office purposes and shall\ncomply with all applicable laws and building rules.\nTenant shall not make structural alterations without Landlord's prior written\nconsent. Non-structural alterations may be made with notice, provided Tenant\nremoves them at the end of the term if required by Landlord.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 1411,
+          "char_end": 1906
+        },
+        {
+          "page_no": 5,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | LEASE-02 | PAGE 5 OF 8\n5. ASSIGNMENT AND SUBLETTING\nTenant shall not assign this Agreement or sublet all or part of the premises\nwithout Landlord's prior written consent, which shall not be unreasonably\nwithheld or delayed.\nNo assignment or sublease releases Tenant from its payment and performance\nobligations unless Landlord expressly agrees in writing.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 1907,
+          "char_end": 2369
+        },
+        {
+          "page_no": 6,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | LEASE-02 | PAGE 6 OF 8\n6. INSURANCE AND INDEMNITY\nTenant shall maintain commercial general liability insurance and property\ninsurance for its personal property in commercially reasonable amounts and\nshall name Landlord as an additional insured.\nTenant shall indemnify Landlord against third-party claims arising from\nTenant's use of the premises, except to the extent caused by Landlord's\nnegligence. Landlord's aggregate liability is limited to fees paid in the six\n(6) months preceding the claim.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 2370,
+          "char_end": 2975
+        },
+        {
+          "page_no": 7,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | LEASE-02 | PAGE 7 OF 8\n7. DEFAULT AND TERMINATION\nIf Tenant fails to pay rent when due and does not cure within 45 days after\nwritten notice, Landlord may terminate this Agreement and pursue available\nremedies.\nIf Landlord fails to perform a material obligation and does not cure within\nthirty (30) days after written notice, Tenant may terminate this Agreement\nwithout penalty.\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 2976,
+          "char_end": 3461
+        },
+        {
+          "page_no": 8,
+          "text": "LEXGROUND SYNTHETIC INSTRUMENT | LEASE-02 | PAGE 8 OF 8\n8. GOVERNING LAW, NOTICES, AND SIGNATURES\nThis Agreement is governed by the laws of the State of Illinois, without\nregard to conflict-of-law rules. Notices must be in writing and delivered to\nthe addresses stated above.\nIN WITNESS WHEREOF, the Parties have executed this synthetic instrument on the\neffective date.\nBluewater Platforms Inc. By: ____________________ Name: Synthetic Signatory\nOrchard Lane Services LLC By: ____________________ Name: Synthetic Signatory\nSynthetic legal document for LexGround evaluation only. Not legal advice.",
+          "char_start": 3462,
+          "char_end": 4059
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "lease_02-parties",
+          "category": "parties",
+          "page_no": 1,
+          "char_start": 56,
+          "char_end": 433
+        },
+        {
+          "clause_id": "lease_02-rent",
+          "category": "rent",
+          "page_no": 2,
+          "char_start": 56,
+          "char_end": 336
+        },
+        {
+          "clause_id": "lease_02-deposit",
+          "category": "deposit",
+          "page_no": 3,
+          "char_start": 56,
+          "char_end": 417
+        },
+        {
+          "clause_id": "lease_02-use",
+          "category": "use",
+          "page_no": 4,
+          "char_start": 56,
+          "char_end": 421
+        },
+        {
+          "clause_id": "lease_02-assignment",
+          "category": "assignment",
+          "page_no": 5,
+          "char_start": 56,
+          "char_end": 388
+        },
+        {
+          "clause_id": "lease_02-insurance",
+          "category": "insurance",
+          "page_no": 6,
+          "char_start": 56,
+          "char_end": 531
+        },
+        {
+          "clause_id": "lease_02-default",
+          "category": "default",
+          "page_no": 7,
+          "char_start": 56,
+          "char_end": 411
+        },
+        {
+          "clause_id": "lease_02-governing-law",
+          "category": "governing_law",
+          "page_no": 8,
+          "char_start": 56,
+          "char_end": 523
+        }
+      ]
+    }
+  ]
+}

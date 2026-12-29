@@ -1,0 +1,359 @@
+{
+  "report": "r5_hardening_pass",
+  "generated_at": "2026-12-20T22:58:28.283844+00:00",
+  "base_commit": "76a042dfd93f7acdd84c23cda4aa561452775b92",
+  "source_fingerprint": {
+    "algorithm": "sha256_canonical_json_path_hash_map",
+    "files": [
+      {
+        "path": "pyproject.toml",
+        "sha256": "2c006e15ff641802ce385ffc54e4b2b5dc3b86585ef193b682a826cf55c83f08"
+      },
+      {
+        "path": "src/lexground/__init__.py",
+        "sha256": "b4292c8471d13b81148d9b23dcfbf9db863cddcb39b4ddd88c5a166cd14280a2"
+      },
+      {
+        "path": "src/lexground/__main__.py",
+        "sha256": "e9d3267ceadb77d4ac22b70e49cf8af267612153868193ce898a6dcc3f81ef3d"
+      },
+      {
+        "path": "src/lexground/analyze/__init__.py",
+        "sha256": "0131db44b29006323ab79f05d9fd52df34e14bd06c8ae995dd92e0b90c9fba36"
+      },
+      {
+        "path": "src/lexground/analyze/context.py",
+        "sha256": "19b2ef11ef14aeb1ae7ef53bbf503f76d7ad270460136da792c95797661574d2"
+      },
+      {
+        "path": "src/lexground/analyze/models.py",
+        "sha256": "cbc68f42f4736ad506bcf45f53bd6fb5f993cf55e8d07f8a12d82e8121726c17"
+      },
+      {
+        "path": "src/lexground/analyze/omlx.py",
+        "sha256": "dee0bde978855735b38c2a1b6d0ba54898f99678071e74153933fed5febcc1dd"
+      },
+      {
+        "path": "src/lexground/analyze/pipeline.py",
+        "sha256": "f63ed32b3b245053759ff83862ad684cff46b25807d298cd97b39f473d84b207"
+      },
+      {
+        "path": "src/lexground/analyze/prompt.py",
+        "sha256": "075f7abd530c11a9c18f97129832f62c72093b78abbe48dd82fc795e1bea0e5b"
+      },
+      {
+        "path": "src/lexground/analyze/provider.py",
+        "sha256": "320d01479a22b0af538cd0a93dd88ac3c36a1d02ad978a0b4e163f5b26f24da0"
+      },
+      {
+        "path": "src/lexground/chunking.py",
+        "sha256": "85d64c64efe4cee1df130149bd434a838f5dacb2a81d35dc2fdc152714ea1163"
+      },
+      {
+        "path": "src/lexground/cli.py",
+        "sha256": "b5a5694dfa3450149b873d27c579fa75c9344d7c8aed9e742ccc5c8c987d43a6"
+      },
+      {
+        "path": "src/lexground/config.py",
+        "sha256": "6ac01db645ac8e3c0a7a3150861d4b4ed3a2d567c5d7e58fa45dd702e036c2ac"
+      },
+      {
+        "path": "src/lexground/embeddings.py",
+        "sha256": "34e068dc505650f9d8740d4ca2d1ff07b7480b73578aee3593a79bbfee66ea00"
+      },
+      {
+        "path": "src/lexground/index/__init__.py",
+        "sha256": "0a1f9a2f2f80518dbf2dfacc519c553f0a8723f06b4c743afa6a10e6b9880672"
+      },
+      {
+        "path": "src/lexground/index/lifecycle.py",
+        "sha256": "9dd57e29b07dc1a1133863f603e1f7a777ef3bb5bafa8853fade4ee89e045fc9"
+      },
+      {
+        "path": "src/lexground/index/qdrant.py",
+        "sha256": "6e7649e696ac60f4732736317bb488f13c18271d124311fd01e1ccca967a23ab"
+      },
+      {
+        "path": "src/lexground/index/vector_index.py",
+        "sha256": "14413fb0343fba82b44a07b77b1c65998260529c09c395f50f85cc696a8f187d"
+      },
+      {
+        "path": "src/lexground/models.py",
+        "sha256": "29e1931643c690167112428e1dcc0f70f45a4ad73deb3ce9b03b27a129d1ffde"
+      },
+      {
+        "path": "src/lexground/pdf.py",
+        "sha256": "82cb5abe8ea54ac8544c0ba6dbc20fe47a58d78545f9ab0e0c73685980e56709"
+      },
+      {
+        "path": "src/lexground/pdf_subprocess.py",
+        "sha256": "b65bf37dae9317f02c692dd3d699d36cc02190fc6f623b501c2f5333e7385079"
+      },
+      {
+        "path": "src/lexground/pdf_worker.py",
+        "sha256": "d01c765445aab027cc8669cf27a6c79ffa1b1e4b03697e448d445fe55f1b7240"
+      },
+      {
+        "path": "src/lexground/retrieval_models.py",
+        "sha256": "e57967f268e3f91422d0ac45e5a23453835bec9b63ba273fd8f844661db22d19"
+      },
+      {
+        "path": "src/lexground/retrieve.py",
+        "sha256": "082ef61de3f9a056cf4456dfd324f9c142c5c88e823875fe6204055d7f7390b7"
+      },
+      {
+        "path": "src/lexground/service.py",
+        "sha256": "5a5a188d013cbb8728020157dee6f850b4d8191de0e3b3255bf27e5d279c7c86"
+      },
+      {
+        "path": "src/lexground/storage.py",
+        "sha256": "bf34aea01188b3c5ab10ba461aa14ee046a7232b60b2dcaec95df944702aa728"
+      },
+      {
+        "path": "src/lexground/verify/__init__.py",
+        "sha256": "eac475d3fbcd7f3cf39ffbde5d7a8ed7de26da1245409ad9374d2c4bb0b20ea1"
+      },
+      {
+        "path": "src/lexground/verify/abstain.py",
+        "sha256": "ecbfa836dcb9eb0e8bac63bc11e80927d4b36da306bde1bd3ae451cb40db53cc"
+      },
+      {
+        "path": "src/lexground/verify/citations.py",
+        "sha256": "cb18a08c97f94010dbde594451d159a82c971a53fd0218573ad10321a91b5ae2"
+      },
+      {
+        "path": "src/lexground/workflow.py",
+        "sha256": "9a1a5d140a85d31ebb239f78be9f3007c6578d18bfdb1e959b658051c54cc18c"
+      },
+      {
+        "path": "src/lexground/workflow_models.py",
+        "sha256": "147c18e301a7b8e040abea96a65b61507edc0951a82761a48ea4ed18cd18f537"
+      },
+      {
+        "path": "src/lexground/workflow_store.py",
+        "sha256": "c4d2222cb42115a572630c44df81ec15515d94fe00203d3079ee09a70c153bdd"
+      },
+      {
+        "path": "tools/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "tools/analysis_metrics.py",
+        "sha256": "95617abd78bc593ba753029a614425c583890038fd3b1df270bfcc766f24386f"
+      },
+      {
+        "path": "tools/check_licenses.py",
+        "sha256": "8a5168349ad9731ebdc7f6aa3df20d399c5f1a2c253f11bc82f68e03ac007497"
+      },
+      {
+        "path": "tools/eval_analysis.py",
+        "sha256": "ae4e8db511c0d4decbe229cb9eecfdd1fad2fd7bd44e7b7e31d6aae793ddd664"
+      },
+      {
+        "path": "tools/eval_ingest.py",
+        "sha256": "f698f2e23e001e4b3ba7cf86130d446d13b07556437dec0fddfc2873df8bface"
+      },
+      {
+        "path": "tools/eval_omlx.py",
+        "sha256": "a553d8130dc653e551f2068c640774198760fa82154467ee6a3f6e779a3d5e6c"
+      },
+      {
+        "path": "tools/eval_retrieval.py",
+        "sha256": "c8f4d8434e1e69a589971cca53bf86cd8b29cdc84e2e50837c0a3cfe76f7ff09"
+      },
+      {
+        "path": "tools/fingerprint_omlx_model.py",
+        "sha256": "3c8b2eeb26270e5cd8e6afdd2817e3da25ac94605c696c73ebdd5ab477e13e67"
+      },
+      {
+        "path": "tools/gen_analysis_fixtures.py",
+        "sha256": "ccc850be2d9d0685cb024716ee62076db94f7d6e4e4436c3c32ddf2f872176c6"
+      },
+      {
+        "path": "tools/gen_analysis_questions.py",
+        "sha256": "1ae8323e999379538f3334e520e0e4de24ca13990cd5925dff25a6f292bb1428"
+      },
+      {
+        "path": "tools/gen_corpus.py",
+        "sha256": "92efbae50d4894ca0c8893cb8bd2b5b2047a43ac6de38e07f4f9b0e4ea20168d"
+      },
+      {
+        "path": "tools/gen_golden.py",
+        "sha256": "32bc4636f64154c1af51dc8fdb5a8140f3f312d4a19ba345546cc23772deaee4"
+      },
+      {
+        "path": "tools/gen_retrieval_queries.py",
+        "sha256": "97a2aeecbe156398675f920751b37767d62d694b44d7fb832b83a4d76f62b643"
+      },
+      {
+        "path": "tools/pdf_writer.py",
+        "sha256": "b566b368e0104f64b0d11c7b4ad6326e850a9154c1760e008f72768c19a0b319"
+      },
+      {
+        "path": "tools/report_r5.py",
+        "sha256": "633cc6b9c7edde123c514e6d0adc405b122a1f04f20ad0fa2cc0aaa38daa235e"
+      },
+      {
+        "path": "tools/retrieval_metrics.py",
+        "sha256": "5a0039d37ac8e26b17bee3236e859296f2e4829375c075688921b8e5fe84a28f"
+      },
+      {
+        "path": "tools/scan_secrets.py",
+        "sha256": "903b3c3702f345581cf537f4df1b2daf83830942081b2cdbcfa0c0dcda0a2358"
+      },
+      {
+        "path": "tools/verify_opencode.py",
+        "sha256": "8a341504c948a2cd7a343b2d796e63baacd44169252d0081d82a820e5a2a491a"
+      },
+      {
+        "path": "uv.lock",
+        "sha256": "b520d401d33c2ee5e4ccd0a813fdfa0299ea7d35794a38b2041b7804b46b0b1b"
+      }
+    ],
+    "sha256": "76eddaa25709c78a71bf1943285e37065b2df55ee609aba42cd0c324f04f52c0"
+  },
+  "test_source_sha256": {
+    "tests/test_pdf_worker.py": "ce3bc8dfd7001bb08af5f372a6ce3fda5f953d94a32b9491a7c152ac558c4d0c",
+    "tests/test_workflow_process.py": "f4b8a212ee772720f3d7888098063676f1a1ff67f16c9c24d5e1b9f89b7aa1c3"
+  },
+  "uv_lock_sha256": "b520d401d33c2ee5e4ccd0a813fdfa0299ea7d35794a38b2041b7804b46b0b1b",
+  "frozen_reports_sha256": {
+    "evals/reports/ingestion/r1_ingest.json": "dc19f175ac2fbf825ea2a0ee0fd5d2084e1eaf14a3dcffe2b344d562de7245cd",
+    "evals/reports/retrieval/r2_retrieval.json": "037b5f9874e90266956f123f6485b94ce8bf8bea811002ad7efdbe5939c51728",
+    "evals/reports/analysis/r3_analysis.json": "d7e9dd6d4b8a3ecc8f14bc1bfeaca3b9a90dea64acd4ce9769e0f6f8d0cde0f1",
+    "evals/reports/analysis/r3_omlx_qwen4_dev.json": "81f6dc7cf804fcbd3c31b018a918de97fabae7ff7572ba732a014e0985103180"
+  },
+  "offline_tests": {
+    "outcomes": {
+      "passed": 321
+    },
+    "r5_targeted_passes": {
+      "test_pdf_worker": 9,
+      "test_workflow_process": 2
+    },
+    "duration_seconds": 35.614,
+    "junit_sha256": "5ddddc777518738ad74e5f70bdbc2e1246474af3caf65c93ae1f56ce19a34b6e"
+  },
+  "ingestion": {
+    "command": "uv run python tools/eval_ingest.py --corpus evals/datasets/corpus_v1 --golden evals/datasets/golden --output .venv/r5-checks/r1-final.json",
+    "source_regression_sha256": "9f77eb2566ffa5a277aecce4e8c46f7e0bbb69b623686bd81ebe5a07ede03c4e",
+    "parser_versions": {
+      "pypdfium2": "5.15.2",
+      "pdfium": "159.0.8149.0@sourcebuild-toolchained",
+      "pypdf": "6.21.4"
+    },
+    "measurements": {
+      "documents_ingested": 17,
+      "pages_ingested": 123,
+      "documents_file_sha256_matched": 17,
+      "documents_sha256_and_id_matched": 17,
+      "documents_page_count_matched": 17,
+      "documents_page_text_matched": 17,
+      "documents_offsets_matched": 17,
+      "documents_parser_metadata_matched": 17,
+      "documents_metadata_matched": 17,
+      "documents_clauses_valid": 17,
+      "sqlite_provenance_checks_passed": 17,
+      "documents_sqlite_provenance_matched": 17,
+      "documents_idempotent_reingest_matched": 17,
+      "documents_pypdf_page_count_matched": 17,
+      "documents_pypdf_matched_labels": 17,
+      "documents_pypdfium2_matched_labels": 17
+    },
+    "discrepancies": [],
+    "issues": []
+  },
+  "retrieval": {
+    "command": "uv run python tools/eval_retrieval.py --corpus evals/datasets/corpus_v1 --golden evals/datasets/golden --queries-dir evals/queries --splits dev,held_out --methods lexical,semantic --top-k 10 --chunk-max-chars 500 --chunk-overlap-chars 80 --ollama-host http://127.0.0.1:11434 --embedding-batch-size 16 --embedding-timeout-seconds 30.0 --embedding-model nomic-embed-text:latest --document-prefix 'search_document: ' --query-prefix 'search_query: ' --output .venv/r5-checks/r2-final.json",
+    "source_regression_sha256": "9e7d94353902ee50b954c84c51f372880e6025f122e37b56bc8a12a7e9172999",
+    "config": {
+      "evaluated_splits": [
+        "dev",
+        "held_out"
+      ],
+      "methods_requested": [
+        "lexical",
+        "semantic"
+      ],
+      "top_k": 10,
+      "chunking": {
+        "algorithm_version": "page-window-v1",
+        "max_chars": 500,
+        "overlap_chars": 80,
+        "config_fingerprint": "1021d76e90b3813c46607651375c67c0916ad8699579083159b0a992f63617cb"
+      },
+      "embedding": {
+        "provider": "ollama",
+        "model": "nomic-embed-text:latest",
+        "model_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+        "dimensions": 768,
+        "document_prefix": "search_document: ",
+        "query_prefix": "search_query: ",
+        "truncate": false,
+        "config_fingerprint": "45d09e974815a1df71ffab0f217dff77874528dac807d1412cad5cf75fbdfc23",
+        "batch_size": 16,
+        "timeout_seconds": 30.0,
+        "host": "http://127.0.0.1:11434"
+      },
+      "ollama_host": "http://127.0.0.1:11434",
+      "score_interpretation": "Semantic scores are cosine similarities; lexical scores are negated SQLite FTS5 bm25 values. Neither is a calibrated probability."
+    },
+    "security": {
+      "lexical": {
+        "queries": 80,
+        "returns_total": 638,
+        "cross_doc_leaks": 0,
+        "cross_doc_leak_rate": 0.0,
+        "queries_with_cross_doc_leak": 0,
+        "provenance_failures": 0,
+        "queries_with_provenance_failure": 0,
+        "duplicate_hit_chunks": 0,
+        "response_contract_failures": 0,
+        "retrieval_errors": 0
+      },
+      "semantic": {
+        "queries": 80,
+        "returns_total": 708,
+        "cross_doc_leaks": 0,
+        "cross_doc_leak_rate": 0.0,
+        "queries_with_cross_doc_leak": 0,
+        "provenance_failures": 0,
+        "queries_with_provenance_failure": 0,
+        "duplicate_hit_chunks": 0,
+        "response_contract_failures": 0,
+        "retrieval_errors": 0
+      }
+    },
+    "vectors": {
+      "docs_checked": 17,
+      "collection_dimensions": 768,
+      "dimensions_match": true,
+      "expected_total_points": 187,
+      "actual_total_points": 187,
+      "duplicate_point_errors": 0,
+      "point_set_mismatches": 0,
+      "errors": []
+    },
+    "latency_seconds": {
+      "lexical": {
+        "count": 80,
+        "mean": 0.002456467701267684,
+        "median": 0.0024333959736395627,
+        "p95": 0.0028506669914349914,
+        "max": 0.0030507080373354256
+      },
+      "semantic": {
+        "count": 80,
+        "mean": 0.09916126871685264,
+        "median": 0.0962359169498086,
+        "p95": 0.1170263749663718,
+        "max": 0.13274154195096344
+      }
+    },
+    "semantic_indexing_seconds": 2.813947041053325,
+    "held_out_semantic_recall_at_5": 1.0
+  },
+  "analysis_semantic_correctness": "not_measured",
+  "analysis_live_citation_authenticity": "not_measured",
+  "analysis_live_technical_failures": "not_measured"
+}

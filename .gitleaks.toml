@@ -1,0 +1,12 @@
+title = "LexGround secret scanning"
+
+[extend]
+useDefault = true
+
+# Script-generated reports store the source scanner's public file hash.
+[[allowlists]]
+description = "Exact source manifest entry in the frozen R3 and demo reports"
+condition = "AND"
+paths = ['''^evals/reports/(analysis/(r3_analysis|r3_omlx_qwen4_dev)|demo/(r7_demo|v0_1_1))\.json$''']
+regexTarget = "line"
+regexes = ['''^\s*"tools/scan_secrets\.py": "903b3c3702f345581cf537f4df1b2daf83830942081b2cdbcfa0c0dcda0a2358",?\s*$''']

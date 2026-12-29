@@ -1,0 +1,494 @@
+{
+  "schema_version": "lexground.demo_report.v1",
+  "report": "r7_demo",
+  "generated_at": "2026-12-26T14:33:01.130583+00:00",
+  "command": "python -m tools.report_demo --model gpt-oss:20b --output .venv/r7_demo_new.json",
+  "platform": {
+    "system": "Darwin",
+    "machine": "arm64",
+    "release": "27.2.0",
+    "python": "3.13.14"
+  },
+  "git": {
+    "commit": "9690144feb94131a1cd89b78172fae68cc37c2a7",
+    "branch": "main",
+    "dirty": true
+  },
+  "source_fingerprint": {
+    "algorithm": "sha256_canonical_json_path_hash_map",
+    "files": {
+      "pyproject.toml": "9fbf5c3d6110003927bc8e602054e1b60a80a6f1386aacd9ff476b98e356bc55",
+      "src/lexground/__init__.py": "b4292c8471d13b81148d9b23dcfbf9db863cddcb39b4ddd88c5a166cd14280a2",
+      "src/lexground/__main__.py": "e9d3267ceadb77d4ac22b70e49cf8af267612153868193ce898a6dcc3f81ef3d",
+      "src/lexground/analyze/__init__.py": "0131db44b29006323ab79f05d9fd52df34e14bd06c8ae995dd92e0b90c9fba36",
+      "src/lexground/analyze/context.py": "19b2ef11ef14aeb1ae7ef53bbf503f76d7ad270460136da792c95797661574d2",
+      "src/lexground/analyze/models.py": "cbc68f42f4736ad506bcf45f53bd6fb5f993cf55e8d07f8a12d82e8121726c17",
+      "src/lexground/analyze/omlx.py": "dee0bde978855735b38c2a1b6d0ba54898f99678071e74153933fed5febcc1dd",
+      "src/lexground/analyze/pipeline.py": "f63ed32b3b245053759ff83862ad684cff46b25807d298cd97b39f473d84b207",
+      "src/lexground/analyze/prompt.py": "075f7abd530c11a9c18f97129832f62c72093b78abbe48dd82fc795e1bea0e5b",
+      "src/lexground/analyze/provider.py": "320d01479a22b0af538cd0a93dd88ac3c36a1d02ad978a0b4e163f5b26f24da0",
+      "src/lexground/api/__init__.py": "03eda8668981fb0c7aa420074565e589a19bf0d59fe8d9088f614628983eb3ac",
+      "src/lexground/api/app.py": "300943d42641268a49100823f921a01a32cf3ddc8ae8a603ba37b48fe1c26ee4",
+      "src/lexground/api/errors.py": "68d6dc8e32db6f9c7db66c072bfd8698d38a33db74757a7176ee33564761fe19",
+      "src/lexground/api/models.py": "7042d11e9bf1610e23af870d48d0b79557c8ea1e7ca2a6a42d648fe3552d4c8f",
+      "src/lexground/api/routes.py": "b3895bf65bfedb65538c38cb317e2f63501f6786ddd17e90923474b82d8b92fa",
+      "src/lexground/api/security.py": "f64c3e5570de5fe09828aa1a737afcd7782ac4663f84daa82a95f63d40e9708d",
+      "src/lexground/api/tasks.py": "ba348238b40b1d7f89cad1277dd44c98db151f17732c1631f3ba027571e4672b",
+      "src/lexground/chunking.py": "85d64c64efe4cee1df130149bd434a838f5dacb2a81d35dc2fdc152714ea1163",
+      "src/lexground/cli.py": "58d9db5486e6f4e3e062ed67011ea32a8184a72bc52149cb5b52e31d9bcad2ad",
+      "src/lexground/config.py": "3f5a9f4893ec8c157842264ae223adb30ed36a53c8a5909b5c6c027f8aa5a072",
+      "src/lexground/embeddings.py": "34e068dc505650f9d8740d4ca2d1ff07b7480b73578aee3593a79bbfee66ea00",
+      "src/lexground/index/__init__.py": "0a1f9a2f2f80518dbf2dfacc519c553f0a8723f06b4c743afa6a10e6b9880672",
+      "src/lexground/index/lifecycle.py": "9dd57e29b07dc1a1133863f603e1f7a777ef3bb5bafa8853fade4ee89e045fc9",
+      "src/lexground/index/qdrant.py": "6e7649e696ac60f4732736317bb488f13c18271d124311fd01e1ccca967a23ab",
+      "src/lexground/index/vector_index.py": "14413fb0343fba82b44a07b77b1c65998260529c09c395f50f85cc696a8f187d",
+      "src/lexground/models.py": "d66c0200d1a7ea8965b896ee17108274b74448640f2235b40e4021789cdc21b6",
+      "src/lexground/pdf.py": "81d5850d92681dd45573089671d88aaed1fdda7c231278cf00939a7974c7f215",
+      "src/lexground/pdf_sandbox.py": "e90bfd9c1465ba7c3317103d7365cb7114badc835feaedc8126d66e80db1f53a",
+      "src/lexground/pdf_subprocess.py": "30297b39f21783b72720ccd2b587d37bcd48dbe35225904665ee4d2a062d5210",
+      "src/lexground/pdf_worker.py": "3cf78e56379e1855b7d98b5d00d37fcb91133a5ee83d0c1cc7a67ecd5e3f8616",
+      "src/lexground/retrieval_models.py": "e57967f268e3f91422d0ac45e5a23453835bec9b63ba273fd8f844661db22d19",
+      "src/lexground/retrieve.py": "082ef61de3f9a056cf4456dfd324f9c142c5c88e823875fe6204055d7f7390b7",
+      "src/lexground/service.py": "8e2287fedd27a7914f9acb849a0a4418ab5011c3e00b362fa1b4aad4428ba8e3",
+      "src/lexground/storage.py": "d7a43db7ac3a4cb0ef082f9225fb8301c97d048c33f6fe46bec74a9c3b7e3c30",
+      "src/lexground/verify/__init__.py": "eac475d3fbcd7f3cf39ffbde5d7a8ed7de26da1245409ad9374d2c4bb0b20ea1",
+      "src/lexground/verify/abstain.py": "ecbfa836dcb9eb0e8bac63bc11e80927d4b36da306bde1bd3ae451cb40db53cc",
+      "src/lexground/verify/citations.py": "cb18a08c97f94010dbde594451d159a82c971a53fd0218573ad10321a91b5ae2",
+      "src/lexground/workflow.py": "f7d46ef899e4ca02b32f63daccdc8b1d1afa8f1aa3cee02975b13fb209d7260f",
+      "src/lexground/workflow_models.py": "147c18e301a7b8e040abea96a65b61507edc0951a82761a48ea4ed18cd18f537",
+      "src/lexground/workflow_store.py": "c4d2222cb42115a572630c44df81ec15515d94fe00203d3079ee09a70c153bdd",
+      "tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "tools/analysis_metrics.py": "95617abd78bc593ba753029a614425c583890038fd3b1df270bfcc766f24386f",
+      "tools/audit_dependencies.py": "0fc08b5363146cdb3d90dd276a5748f9a73e65194bdd1a3dcc785dd1379a7a2e",
+      "tools/audit_pdf_base.py": "d641295a2cbdd9c93381c4381410d66baec8aadd47b0eab93ba5fd9745ec06a3",
+      "tools/build_pdf_sandbox.py": "ef076ff3413c9ee35c9781a0a0ba9da7839f8c5a751b9145e6faf7d0066c0549",
+      "tools/check_js_licenses.py": "4cf751563f9d57565c5b8af3fc903ce356804b67002e83d3034c422d812edcb7",
+      "tools/check_licenses.py": "8a5168349ad9731ebdc7f6aa3df20d399c5f1a2c253f11bc82f68e03ac007497",
+      "tools/demo.py": "82f165a6dabbb4cdbef029214a5492993ecd1809956c42a4f6b86109853cfbf1",
+      "tools/eval_analysis.py": "ae4e8db511c0d4decbe229cb9eecfdd1fad2fd7bd44e7b7e31d6aae793ddd664",
+      "tools/eval_ingest.py": "f698f2e23e001e4b3ba7cf86130d446d13b07556437dec0fddfc2873df8bface",
+      "tools/eval_omlx.py": "a553d8130dc653e551f2068c640774198760fa82154467ee6a3f6e779a3d5e6c",
+      "tools/eval_retrieval.py": "c8f4d8434e1e69a589971cca53bf86cd8b29cdc84e2e50837c0a3cfe76f7ff09",
+      "tools/fingerprint_omlx_model.py": "3c8b2eeb26270e5cd8e6afdd2817e3da25ac94605c696c73ebdd5ab477e13e67",
+      "tools/gen_analysis_fixtures.py": "ccc850be2d9d0685cb024716ee62076db94f7d6e4e4436c3c32ddf2f872176c6",
+      "tools/gen_analysis_questions.py": "1ae8323e999379538f3334e520e0e4de24ca13990cd5925dff25a6f292bb1428",
+      "tools/gen_corpus.py": "92efbae50d4894ca0c8893cb8bd2b5b2047a43ac6de38e07f4f9b0e4ea20168d",
+      "tools/gen_golden.py": "32bc4636f64154c1af51dc8fdb5a8140f3f312d4a19ba345546cc23772deaee4",
+      "tools/gen_retrieval_queries.py": "97a2aeecbe156398675f920751b37767d62d694b44d7fb832b83a4d76f62b643",
+      "tools/launch.py": "c4bf51180eea14b512e8a92a127ae60d97e0ef153825e6b2b6c232d74c0b0ec3",
+      "tools/pdf_writer.py": "b566b368e0104f64b0d11c7b4ad6326e850a9154c1760e008f72768c19a0b319",
+      "tools/report_demo.py": "eb0cd462b66d71eb7abaa70d5d2c42b3f478a0289e02daa30419e97aad4fd9da",
+      "tools/report_r5.py": "633cc6b9c7edde123c514e6d0adc405b122a1f04f20ad0fa2cc0aaa38daa235e",
+      "tools/retrieval_metrics.py": "5a0039d37ac8e26b17bee3236e859296f2e4829375c075688921b8e5fe84a28f",
+      "tools/scan_secrets.py": "903b3c3702f345581cf537f4df1b2daf83830942081b2cdbcfa0c0dcda0a2358",
+      "tools/verify_clean_install.py": "0f9c77b7de7c747d1518e13db51c88ff6e54c367e3c0cdbd3e09a15bd9244013",
+      "tools/verify_opencode.py": "8a341504c948a2cd7a343b2d796e63baacd44169252d0081d82a820e5a2a491a",
+      "tools/verify_package_contents.py": "7f367d27ea20009f78d3b152df88d34966c43d150f360feaa4c25d077f855c86",
+      "tools/verify_r5_native_linux.py": "3c4e204258392806180d5ef75cad46415959f5100f01f618b2334556bcdc6889",
+      "uv.lock": "02faa45f0a50d7228355513f4a3a8c6f1bed4c7975eeeeb47aabc78ba63d3470"
+    },
+    "sha256": "b983c40ce765cec0bab46f6315181c779a03980d70994c69c08096ef54d02124"
+  },
+  "inputs": {
+    "document": {
+      "path": "evals/datasets/corpus_v1/pdfs/nda_01.pdf",
+      "sha256": "1aa4349aeb4394fa6761f43fce091888ef0c50cbbf94fcc492c267e633041b06",
+      "size_bytes": 6315,
+      "doc_id": "doc_1aa4349aeb4394fa6761f43fce091888ef0c50cbbf94fcc492c267e633041b06",
+      "page_count": 6,
+      "parser": {
+        "name": "pypdfium2",
+        "version": "5.16.0",
+        "pdfium_version": "161.0.8216.0@sourcebuild-toolchained"
+      },
+      "metadata": {
+        "title": "Synthetic Mutual Non-Disclosure Agreement NDA-01",
+        "author": "LexGround synthetic corpus generator",
+        "subject": "Synthetic Mutual Non-Disclosure Agreement fixture NDA-01",
+        "keywords": "synthetic, legal, nda, NDA-01",
+        "creator": "LexGround synthetic fixture writer",
+        "producer": "LexGround deterministic PDF writer",
+        "creation_date": "D:20260101000000Z",
+        "modification_date": "D:20260101000000Z",
+        "original_filename": "nda_01.pdf",
+        "file_size_bytes": 6315
+      }
+    },
+    "corpus_manifest": {
+      "path": "evals/datasets/corpus_v1/manifest.json",
+      "sha256": "180cf5e97a88c0eea72607bacaf5942d397e77f191590f4ed6e5942dba80df03"
+    },
+    "uv_lock_sha256": "02faa45f0a50d7228355513f4a3a8c6f1bed4c7975eeeeb47aabc78ba63d3470",
+    "pyproject_sha256": "9fbf5c3d6110003927bc8e602054e1b60a80a6f1386aacd9ff476b98e356bc55",
+    "web_pnpm_lock_sha256": "3c8d0f7699132b6f002f810973b30636a522538479a625f09a75d8dc98f8a799",
+    "web_package_sha256": "d2fb43ce6757f13fa94b867b013135ada99b2a34481973a138088072aa70ab38",
+    "web_workspace_sha256": "f5825a0cb3e3bf5643279341351e1e5126c280e5d8355a7c34fced8378f9d132"
+  },
+  "environment": {
+    "method": "lexical",
+    "question": "What is the confidentiality period?",
+    "reviewer": "Local demo reviewer",
+    "requested_model": "gpt-oss:20b",
+    "pdf_sandbox_mode": "process-only",
+    "docker_sandbox_runtime_observed": false,
+    "reproduce_command": "LEXGROUND_PDF_SANDBOX_MODE=process-only uv run --offline python -m tools.report_demo --model gpt-oss:20b --question 'What is the confidentiality period?' --reviewer 'Local demo reviewer' --output <new-report-path>"
+  },
+  "model": {
+    "requested": "gpt-oss:20b",
+    "observed": "gpt-oss:20b",
+    "digest": "f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe",
+    "digest_kind": null,
+    "server_version": "0.40.25",
+    "context_length": 131072,
+    "capabilities": [
+      "completion",
+      "tools",
+      "thinking"
+    ],
+    "options": {
+      "temperature": 0.0,
+      "seed": 0,
+      "max_predict": 512,
+      "num_ctx": 8192,
+      "stream": false,
+      "think": false
+    },
+    "prompt_version": "r3-analysis-v1",
+    "prompt_sha256": "755833b31d9b5fd93ef2c5fe1f741f04acd31a5a6fbd938bf4a9175c3a223494",
+    "schema_sha256": "0452b03bb2442bd929a92c1a24efa1f6dc72028a886160967b170d3bdf3de16d"
+  },
+  "workflow": {
+    "doc_id": "doc_1aa4349aeb4394fa6761f43fce091888ef0c50cbbf94fcc492c267e633041b06",
+    "run_id": "run_048e41cd43de4255a76a2600928f4174",
+    "method": "lexical",
+    "question": "What is the confidentiality period?",
+    "question_sha256": "6139e60622284b89c19de6562dbe02c3bfbbc8d789a2b86d757c9b80f990af7f",
+    "reviewer": "Local demo reviewer",
+    "draft_sha256": "2ccbad9759b3bcef3e6527f931424a504265809e6cff710b8af8bbe46eb8628f",
+    "statuses": {
+      "initial": "needs_review",
+      "after_review": "approved",
+      "final": "finalized"
+    },
+    "pre_approval_finalize": {
+      "exit_code": 1,
+      "error": {
+        "code": "approval_required",
+        "message": "Only an approved draft can be finalized."
+      }
+    },
+    "review": {
+      "reviewer": "Local demo reviewer",
+      "decision": "approve",
+      "draft_sha256": "2ccbad9759b3bcef3e6527f931424a504265809e6cff710b8af8bbe46eb8628f",
+      "run_id": "run_048e41cd43de4255a76a2600928f4174",
+      "decided_at": "2026-12-26T14:33:00.431655Z"
+    },
+    "created_at": "2026-12-26T14:32:53.679602+00:00",
+    "finalized_at": "2026-12-26T14:33:01.030218+00:00",
+    "finalized_run": {
+      "schema_version": "lexground.workflow.v1",
+      "run_id": "run_048e41cd43de4255a76a2600928f4174",
+      "doc_id": "doc_1aa4349aeb4394fa6761f43fce091888ef0c50cbbf94fcc492c267e633041b06",
+      "question_sha256": "6139e60622284b89c19de6562dbe02c3bfbbc8d789a2b86d757c9b80f990af7f",
+      "method": "lexical",
+      "status": "finalized",
+      "created_at": "2026-12-26T14:32:53.679602Z",
+      "analysis": {
+        "schema_version": "lexground.analysis.v1",
+        "doc_id": "doc_1aa4349aeb4394fa6761f43fce091888ef0c50cbbf94fcc492c267e633041b06",
+        "question_sha256": "6139e60622284b89c19de6562dbe02c3bfbbc8d789a2b86d757c9b80f990af7f",
+        "status": "answered",
+        "abstained": false,
+        "abstention_reason": null,
+        "answer": "The Agreement begins on 2026-03-10 and continues for 5 years, after which confidentiality obligations survive for information disclosed before expiration.",
+        "claims": [
+          {
+            "claim_id": "claim_1",
+            "text": "The Agreement begins on 2026-03-10 and continues for 5 years, after which confidentiality obligations survive for information disclosed before expiration.",
+            "supported_by_verified_citations": true,
+            "citations": [
+              {
+                "citation_id": "C1",
+                "status": "normalized_match",
+                "verified": true,
+                "review_required": true,
+                "doc_id": "doc_1aa4349aeb4394fa6761f43fce091888ef0c50cbbf94fcc492c267e633041b06",
+                "chunk_id": "chunk_8da20928d2c4e2c143a3b9f1e1e320e304e6d2e4fab5e2f4c46fae467c00f8fd",
+                "page_no": 5,
+                "quote": "This Agreement begins on 2026-03-10 and continues for 5 years, after which confidentiality obligations survive for information disclosed before expiration.",
+                "verified_doc_id": "doc_1aa4349aeb4394fa6761f43fce091888ef0c50cbbf94fcc492c267e633041b06",
+                "match_method": "normalized:unicode_nfkc+quote_dash_fold+soft_hyphen_remove+linebreak_hyphen_join+whitespace_collapse",
+                "page_char_start": 84,
+                "page_char_end": 239,
+                "char_start": 2233,
+                "char_end": 2388,
+                "matched_text": "This Agreement begins on 2026-03-10 and continues for 5 years, after which\nconfidentiality obligations survive for information disclosed before\nexpiration.",
+                "normalized_quote_sha256": "8534ef0bb7634d7dbf21abf358d5d5d4dabc1cea4405e06cc6e2ee3c1ea85b91",
+                "detail_code": "normalized_match",
+                "found_pages": [],
+                "candidate_spans": []
+              }
+            ]
+          }
+        ],
+        "verified_citations": [
+          {
+            "citation_id": "C1",
+            "status": "normalized_match",
+            "verified": true,
+            "review_required": true,
+            "doc_id": "doc_1aa4349aeb4394fa6761f43fce091888ef0c50cbbf94fcc492c267e633041b06",
+            "chunk_id": "chunk_8da20928d2c4e2c143a3b9f1e1e320e304e6d2e4fab5e2f4c46fae467c00f8fd",
+            "page_no": 5,
+            "quote": "This Agreement begins on 2026-03-10 and continues for 5 years, after which confidentiality obligations survive for information disclosed before expiration.",
+            "verified_doc_id": "doc_1aa4349aeb4394fa6761f43fce091888ef0c50cbbf94fcc492c267e633041b06",
+            "match_method": "normalized:unicode_nfkc+quote_dash_fold+soft_hyphen_remove+linebreak_hyphen_join+whitespace_collapse",
+            "page_char_start": 84,
+            "page_char_end": 239,
+            "char_start": 2233,
+            "char_end": 2388,
+            "matched_text": "This Agreement begins on 2026-03-10 and continues for 5 years, after which\nconfidentiality obligations survive for information disclosed before\nexpiration.",
+            "normalized_quote_sha256": "8534ef0bb7634d7dbf21abf358d5d5d4dabc1cea4405e06cc6e2ee3c1ea85b91",
+            "detail_code": "normalized_match",
+            "found_pages": [],
+            "candidate_spans": []
+          }
+        ],
+        "verification_results": [
+          {
+            "citation_id": "C1",
+            "status": "normalized_match",
+            "verified": true,
+            "review_required": true,
+            "doc_id": "doc_1aa4349aeb4394fa6761f43fce091888ef0c50cbbf94fcc492c267e633041b06",
+            "chunk_id": "chunk_8da20928d2c4e2c143a3b9f1e1e320e304e6d2e4fab5e2f4c46fae467c00f8fd",
+            "page_no": 5,
+            "quote": "This Agreement begins on 2026-03-10 and continues for 5 years, after which confidentiality obligations survive for information disclosed before expiration.",
+            "verified_doc_id": "doc_1aa4349aeb4394fa6761f43fce091888ef0c50cbbf94fcc492c267e633041b06",
+            "match_method": "normalized:unicode_nfkc+quote_dash_fold+soft_hyphen_remove+linebreak_hyphen_join+whitespace_collapse",
+            "page_char_start": 84,
+            "page_char_end": 239,
+            "char_start": 2233,
+            "char_end": 2388,
+            "matched_text": "This Agreement begins on 2026-03-10 and continues for 5 years, after which\nconfidentiality obligations survive for information disclosed before\nexpiration.",
+            "normalized_quote_sha256": "8534ef0bb7634d7dbf21abf358d5d5d4dabc1cea4405e06cc6e2ee3c1ea85b91",
+            "detail_code": "normalized_match",
+            "found_pages": [],
+            "candidate_spans": []
+          }
+        ],
+        "rejected_claims": [],
+        "error_code": null,
+        "error_message": null,
+        "generation": {
+          "status": "succeeded",
+          "model": "gpt-oss:20b",
+          "model_digest": "f38aa0c53da5f8c49d08c43a99df24ff53167fe68e24664a7777288e7656fdfe",
+          "server_version": "0.40.25",
+          "context_length": 131072,
+          "capabilities": [
+            "completion",
+            "tools",
+            "thinking"
+          ],
+          "options": {
+            "temperature": 0.0,
+            "seed": 0,
+            "max_predict": 512,
+            "num_ctx": 8192,
+            "stream": false,
+            "think": false
+          },
+          "prompt_version": "r3-analysis-v1",
+          "prompt_sha256": "755833b31d9b5fd93ef2c5fe1f741f04acd31a5a6fbd938bf4a9175c3a223494",
+          "schema_sha256": "0452b03bb2442bd929a92c1a24efa1f6dc72028a886160967b170d3bdf3de16d",
+          "attempts": [
+            {
+              "attempt": 1,
+              "outcome": "success",
+              "error_code": null,
+              "duration_seconds": 5.392041667015292,
+              "eval_count": 254,
+              "prompt_eval_count": 1486,
+              "done_reason": "stop"
+            }
+          ],
+          "parsing_failures": 0,
+          "generation_seconds": 5.392041667015292,
+          "eval_count": 254,
+          "prompt_eval_count": 1486,
+          "done_reason": "stop",
+          "failure_stage": null,
+          "failure_code": null
+        },
+        "retrieval": {
+          "method": "lexical",
+          "top_k": 5,
+          "query_sha256": "6139e60622284b89c19de6562dbe02c3bfbbc8d789a2b86d757c9b80f990af7f",
+          "score_kind": "bm25_negated",
+          "returned_hits": 5,
+          "evidence_included": 5,
+          "evidence_omitted": 0,
+          "budget_chars": 8000,
+          "used_chars": 2170,
+          "remaining_chars": 5830,
+          "evidence": [
+            {
+              "evidence_id": "E1",
+              "chunk_id": "chunk_8da20928d2c4e2c143a3b9f1e1e320e304e6d2e4fab5e2f4c46fae467c00f8fd",
+              "page_no": 5,
+              "page_char_start": 0,
+              "page_char_end": 500,
+              "char_start": 2149,
+              "char_end": 2649,
+              "sha256": "6b19f2fa296ceaffd3e8e379130e136938705f365d34dd8e0bedcb778149569f",
+              "text_chars": 500,
+              "retrieval_rank": 1,
+              "retrieval_score": 1.143548153132367,
+              "retrieval_method": "lexical",
+              "trimmed_chars": 0
+            },
+            {
+              "evidence_id": "E2",
+              "chunk_id": "chunk_5681723ed193ea698a5ba6551feb2d113d3ac129daf99dbc89b28810aab662bb",
+              "page_no": 3,
+              "page_char_start": 0,
+              "page_char_end": 500,
+              "char_start": 1013,
+              "char_end": 1513,
+              "sha256": "156f05a9eb9edde34341369f216969ffa01e116e48a01e029c53d8c468558466",
+              "text_chars": 500,
+              "retrieval_rank": 2,
+              "retrieval_score": 1.1204924464066521,
+              "retrieval_method": "lexical",
+              "trimmed_chars": 0
+            },
+            {
+              "evidence_id": "E3",
+              "chunk_id": "chunk_76ead56a26d91bee81d4affec5ab05c33ea6be627d06a83590be3e75decd30eb",
+              "page_no": 4,
+              "page_char_start": 0,
+              "page_char_end": 500,
+              "char_start": 1542,
+              "char_end": 2042,
+              "sha256": "ddc5e4f3d30a271a376852e4782c70af87c8064380a43f36aa568ac5b92c9f38",
+              "text_chars": 500,
+              "retrieval_rank": 3,
+              "retrieval_score": 0.6237274258762413,
+              "retrieval_method": "lexical",
+              "trimmed_chars": 0
+            },
+            {
+              "evidence_id": "E4",
+              "chunk_id": "chunk_93cd7e1742a72a3fa8870dc6bf3bcb648192de35ff56f172a0a0dee2dbc98686",
+              "page_no": 5,
+              "page_char_start": 500,
+              "page_char_end": 695,
+              "char_start": 2649,
+              "char_end": 2844,
+              "sha256": "92a4008c186e84a807ed0fb040fec1a471e7a7f42ebe0ed094a8b1a717cd8024",
+              "text_chars": 195,
+              "retrieval_rank": 4,
+              "retrieval_score": 0.5655829194709373,
+              "retrieval_method": "lexical",
+              "trimmed_chars": 80
+            },
+            {
+              "evidence_id": "E5",
+              "chunk_id": "chunk_f7fca1daee4d0d3d296d00f28258aeed29d0b216619efaef6c6c7fdd4fe0369d",
+              "page_no": 1,
+              "page_char_start": 0,
+              "page_char_end": 475,
+              "char_start": 0,
+              "char_end": 475,
+              "sha256": "fb37553e15c41fa5687404466932e7084b3e37d9e7a3182bdb0001b516b638f5",
+              "text_chars": 475,
+              "retrieval_rank": 5,
+              "retrieval_score": 0.4345878926875177,
+              "retrieval_method": "lexical",
+              "trimmed_chars": 0
+            }
+          ],
+          "omitted": []
+        },
+        "verification": {
+          "total_citations": 1,
+          "verified_citations": 1,
+          "review_required": 1,
+          "status_counts": {
+            "normalized_match": 1
+          }
+        },
+        "timing": {
+          "retrieval_seconds": 0.0032035420881584287,
+          "generation_seconds": 5.392041667015292,
+          "verification_seconds": 0.004183000070042908,
+          "total_seconds": 5.479800208937377
+        },
+        "analyzed_at": "2026-12-26T14:32:53.690967Z"
+      },
+      "draft_sha256": "2ccbad9759b3bcef3e6527f931424a504265809e6cff710b8af8bbe46eb8628f",
+      "review": {
+        "reviewer": "Local demo reviewer",
+        "decision": "approve",
+        "draft_sha256": "2ccbad9759b3bcef3e6527f931424a504265809e6cff710b8af8bbe46eb8628f",
+        "run_id": "run_048e41cd43de4255a76a2600928f4174",
+        "decided_at": "2026-12-26T14:33:00.431655Z"
+      },
+      "finalized_at": "2026-12-26T14:33:01.030218Z",
+      "error_code": null
+    }
+  },
+  "result": {
+    "analysis_status": "answered",
+    "answer": "The Agreement begins on 2026-03-10 and continues for 5 years, after which confidentiality obligations survive for information disclosed before expiration.",
+    "claim_count": 1,
+    "rejected_claim_count": 0,
+    "verification": {
+      "total_citations": 1,
+      "verified_citations": 1,
+      "review_required": 1,
+      "status_counts": {
+        "normalized_match": 1
+      }
+    },
+    "citations": [
+      {
+        "citation_id": "C1",
+        "status": "normalized_match",
+        "verified": true,
+        "review_required": true,
+        "doc_id": "doc_1aa4349aeb4394fa6761f43fce091888ef0c50cbbf94fcc492c267e633041b06",
+        "chunk_id": "chunk_8da20928d2c4e2c143a3b9f1e1e320e304e6d2e4fab5e2f4c46fae467c00f8fd",
+        "page_no": 5,
+        "quote": "This Agreement begins on 2026-03-10 and continues for 5 years, after which confidentiality obligations survive for information disclosed before expiration.",
+        "verified_doc_id": "doc_1aa4349aeb4394fa6761f43fce091888ef0c50cbbf94fcc492c267e633041b06",
+        "match_method": "normalized:unicode_nfkc+quote_dash_fold+soft_hyphen_remove+linebreak_hyphen_join+whitespace_collapse",
+        "page_char_start": 84,
+        "page_char_end": 239,
+        "char_start": 2233,
+        "char_end": 2388,
+        "matched_text": "This Agreement begins on 2026-03-10 and continues for 5 years, after which\nconfidentiality obligations survive for information disclosed before\nexpiration.",
+        "normalized_quote_sha256": "8534ef0bb7634d7dbf21abf358d5d5d4dabc1cea4405e06cc6e2ee3c1ea85b91",
+        "detail_code": "normalized_match",
+        "found_pages": [],
+        "candidate_spans": []
+      }
+    ]
+  },
+  "bundle_demo_summary": {
+    "status": "finalized",
+    "model": "gpt-oss:20b",
+    "document": "evals/datasets/corpus_v1/pdfs/nda_01.pdf",
+    "doc_id": "doc_1aa4349aeb4394fa6761f43fce091888ef0c50cbbf94fcc492c267e633041b06",
+    "run_id": "run_048e41cd43de4255a76a2600928f4174",
+    "draft_sha256": "2ccbad9759b3bcef3e6527f931424a504265809e6cff710b8af8bbe46eb8628f",
+    "pre_approval_finalize_blocked": true
+  },
+  "limitations": [
+    "Single local synthetic-document demonstration run; not a benchmark or legal advice.",
+    "Model outputs are not deterministic; rerunning may produce a different draft, run ID and timestamps.",
+    "Generated with LEXGROUND_PDF_SANDBOX_MODE=process-only on trusted synthetic data; the default Docker sandbox runtime was not observed in this report."
+  ]
+}

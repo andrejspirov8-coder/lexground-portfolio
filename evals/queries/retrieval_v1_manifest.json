@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "dataset": "retrieval_v1",
+  "description": "Versioned synthetic retrieval benchmark over the R1 corpus_v1 and golden fixtures. Queries are authored because the fixtures are synthetic; qrels resolve source-labelled clause spans and are independent of chunking, embedding, index and retrieval configuration.",
+  "authorship": "Synthetic queries authored for R2 in this repository against the R1 source fixtures; labels are programmatically derived from manifest/label clause spans. No external human review was performed.",
+  "labeling": {
+    "unit": "source clause span (page_no + page-relative end-exclusive span)",
+    "grades": {
+      "2": "target clause answering the query",
+      "1": "supporting related clause that does not by itself answer",
+      "0": "explicit near-domain distractor clause"
+    },
+    "chunk_id": "Not stored: chunk ids and boundaries change with chunking config. The evaluator maps retrieved chunks to qrel spans by page and character-span overlap.",
+    "answerable_queries": "At least one grade-2 target; unanswerable have none."
+  },
+  "styles": {
+    "exact_term": "Uses distinctive terms close to the source clause wording.",
+    "paraphrase": "Expresses the information need without copying clause wording.",
+    "defined_term": "Asks about the meaning or scope of a defined term.",
+    "similar_clause": "Targets boilerplate/twin wording that is near-identical in sibling documents; paired with document-scope leak checks.",
+    "date_money_notice": "Asks for dates, periods, money, percentages or notice/cure terms.",
+    "negation_exception": "Turns on a negation, exclusion, carve-out or unless-provided condition.",
+    "multi_passage": "Requires evidence from two distinct target clauses on different pages.",
+    "unanswerable": "No clause in the target document answers the question."
+  },
+  "splits": {
+    "dev": {
+      "description": "Baseline/configuration inspection split only.",
+      "fixtures": [
+        "nda_01",
+        "nda_02",
+        "msa_01",
+        "msa_02",
+        "saas_01",
+        "saas_02",
+        "employment_01",
+        "lease_01",
+        "golden_msa"
+      ]
+    },
+    "held_out": {
+      "description": "Frozen evaluation split; do not tune on it. Split is document-disjoint, with the MSA twin pair (msa_02 dev, msa_03 held_out) separated to test scope isolation generalization.",
+      "fixtures": [
+        "golden_nda",
+        "msa_03",
+        "saas_03",
+        "golden_saas",
+        "employment_02",
+        "golden_employment",
+        "lease_02",
+        "golden_lease"
+      ]
+    }
+  },
+  "documents": [
+    {
+      "fixture_id": "employment_01",
+      "doc_id": "doc_6e3d07c5cb7fcfd58a9463116131b9b0001587404803082261564f23a0c2575a",
+      "source": "corpus_v1",
+      "contract_type": "employment",
+      "split": "dev",
+      "family": "employment-standard"
+    },
+    {
+      "fixture_id": "employment_02",
+      "doc_id": "doc_08a1341040ec2c97e226c9623f4db207d8416fe9b8e46dafb8edc6c33b17a207",
+      "source": "corpus_v1",
+      "contract_type": "employment",
+      "split": "held_out",
+      "family": "employment-standard"
+    },
+    {
+      "fixture_id": "golden_employment",
+      "doc_id": "doc_a4889eefde894fe43601dc20207bd7e6a7753f145fa65bbf8a7f236acc8041ba",
+      "source": "golden",
+      "contract_type": "employment",
+      "split": "held_out",
+      "family": "employment-golden"
+    },
+    {
+      "fixture_id": "golden_lease",
+      "doc_id": "doc_7f74ed0ed37345517551ef0056f2832618de5d0cfcc3dc5937fa81f86d1f4f9b",
+      "source": "golden",
+      "contract_type": "lease",
+      "split": "held_out",
+      "family": "lease-golden"
+    },
+    {
+      "fixture_id": "golden_msa",
+      "doc_id": "doc_deac7a55c7b81b953cf471c7c34a162ce8d75d85c8295a73197f49308f51389b",
+      "source": "golden",
+      "contract_type": "msa",
+      "split": "dev",
+      "family": "msa-golden"
+    },
+    {
+      "fixture_id": "golden_nda",
+      "doc_id": "doc_6828aa4ab8a9f608da7be5129746ea0b91197ef32af075e96ee06f4b3f543465",
+      "source": "golden",
+      "contract_type": "nda",
+      "split": "held_out",
+      "family": "nda-golden"
+    },
+    {
+      "fixture_id": "golden_saas",
+      "doc_id": "doc_f36bec3c1921138ee11d91417b8252c82a5de4248d82a73e0d471999c58911c4",
+      "source": "golden",
+      "contract_type": "saas",
+      "split": "held_out",
+      "family": "saas-golden"
+    },
+    {
+      "fixture_id": "lease_01",
+      "doc_id": "doc_16263e5fd5cde8febc922942c5cc307b46fc210e61da2add89612d1cbd099042",
+      "source": "corpus_v1",
+      "contract_type": "lease",
+      "split": "dev",
+      "family": "lease-standard"
+    },
+    {
+      "fixture_id": "lease_02",
+      "doc_id": "doc_380c9b804f7511fda2872c93a8d76a37954a250f2b047f139d09ad186c52af2d",
+      "source": "corpus_v1",
+      "contract_type": "lease",
+      "split": "held_out",
+      "family": "lease-standard"
+    },
+    {
+      "fixture_id": "msa_01",
+      "doc_id": "doc_593422739616ccfc999eb03922103894f920ce42dc71a7330a4b92ac9faa3d6d",
+      "source": "corpus_v1",
+      "contract_type": "msa",
+      "split": "dev",
+      "family": "msa-standard"
+    },
+    {
+      "fixture_id": "msa_02",
+      "doc_id": "doc_dc82fd85bf6965f1f4e0483378668587539dec98717a70aa458b65d3501debd9",
+      "source": "corpus_v1",
+      "contract_type": "msa",
+      "split": "dev",
+      "family": "msa-twin-02-03"
+    },
+    {
+      "fixture_id": "msa_03",
+      "doc_id": "doc_53858704f8033811b6a9cb7d07684675febe8797c9be7271aa2a12ab0b451667",
+      "source": "corpus_v1",
+      "contract_type": "msa",
+      "split": "held_out",
+      "family": "msa-twin-02-03"
+    },
+    {
+      "fixture_id": "nda_01",
+      "doc_id": "doc_1aa4349aeb4394fa6761f43fce091888ef0c50cbbf94fcc492c267e633041b06",
+      "source": "corpus_v1",
+      "contract_type": "nda",
+      "split": "dev",
+      "family": "nda-standard"
+    },
+    {
+      "fixture_id": "nda_02",
+      "doc_id": "doc_9a7f8e8a3385927b4c960e9b6745e5932b38b26f8ee9138c73a74b6966a20bb9",
+      "source": "corpus_v1",
+      "contract_type": "nda",
+      "split": "dev",
+      "family": "nda-standard"
+    },
+    {
+      "fixture_id": "saas_01",
+      "doc_id": "doc_2eff5f6087474752fab4d8a71ec832bb9ee1de3e240d5da82c0ea1033006a452",
+      "source": "corpus_v1",
+      "contract_type": "saas",
+      "split": "dev",
+      "family": "saas-standard"
+    },
+    {
+      "fixture_id": "saas_02",
+      "doc_id": "doc_31cf2aa150290743a69ce77caefae0924c3f5070c7812527bb38797481b7a05e",
+      "source": "corpus_v1",
+      "contract_type": "saas",
+      "split": "dev",
+      "family": "saas-standard"
+    },
+    {
+      "fixture_id": "saas_03",
+      "doc_id": "doc_84d5f1d5193eb93cbcc1718bce6df5f9177138cfb1c3a9252cd999f6c7de6210",
+      "source": "corpus_v1",
+      "contract_type": "saas",
+      "split": "held_out",
+      "family": "saas-standard"
+    }
+  ],
+  "counts": {
+    "queries_total": 80,
+    "queries_by_split": {
+      "dev": 40,
+      "held_out": 40
+    },
+    "queries_by_style": {
+      "exact_term": 7,
+      "paraphrase": 8,
+      "defined_term": 7,
+      "similar_clause": 9,
+      "date_money_notice": 23,
+      "negation_exception": 10,
+      "multi_passage": 9,
+      "unanswerable": 7
+    },
+    "queries_by_contract_type": {
+      "employment": 14,
+      "lease": 15,
+      "msa": 16,
+      "nda": 13,
+      "saas": 22
+    },
+    "answerability": {
+      "answerable": 73,
+      "unanswerable": 7
+    },
+    "qrels_by_grade": {
+      "0": 45,
+      "1": 9,
+      "2": 82
+    },
+    "qrels_total": 136
+  },
+  "source_datasets": {
+    "corpus_v1_manifest": "evals/datasets/corpus_v1/manifest.json",
+    "golden_labels": "evals/datasets/golden/labels.json"
+  },
+  "files": {
+    "queries": "retrieval_v1.jsonl",
+    "qrels": "retrieval_v1_qrels.jsonl"
+  },
+  "limitations": [
+    "Tiny synthetic benchmark: 17 short template-based documents and 80 queries.",
+    "Held-out split is document-disjoint but shares synthetic legal templates with dev; it does not establish generalization to unseen real-world drafting.",
+    "Single authored annotation pass without a second human reviewer or inter-annotator agreement measurement.",
+    "Unanswerable queries have no relevance labels; R2 reports them separately and makes no abstention-quality claim (abstention belongs to R3)."
+  ],
+  "file_sha256": {
+    "queries": "9f6277c43e5dab66b63824b5e1b58f4dc0b859c18bbd90510e7794583ffd2d28",
+    "qrels": "478db2a99b8a6a4930aee08c25bc01313fd7fa0fd66652089a1f21b02d212048"
+  }
+}

@@ -1,0 +1,1006 @@
+{
+  "report": "r5_advisory_review",
+  "generated_at": "2026-12-21T06:48:11.416707+00:00",
+  "candidate_report": {
+    "path": "evals/reports/security/r5_release.json",
+    "sha256": "11cfe703d2f3767d40359dd856a4caab9f5870ca123e329cf7ba3a62026f5550"
+  },
+  "base_commit": "43c2afe5399fb67e683d0873b16b7a0a0222c598",
+  "uv_lock_sha256": "6d3c081029b0d809ebe5034c67183d85c57ac47f359406e6413b43ad099af780",
+  "frozen_reports_sha256": {
+    "evals/reports/ingestion/r1_ingest.json": "dc19f175ac2fbf825ea2a0ee0fd5d2084e1eaf14a3dcffe2b344d562de7245cd",
+    "evals/reports/retrieval/r2_retrieval.json": "037b5f9874e90266956f123f6485b94ce8bf8bea811002ad7efdbe5939c51728",
+    "evals/reports/analysis/r3_analysis.json": "d7e9dd6d4b8a3ecc8f14bc1bfeaca3b9a90dea64acd4ce9769e0f6f8d0cde0f1",
+    "evals/reports/analysis/r3_omlx_qwen4_dev.json": "81f6dc7cf804fcbd3c31b018a918de97fabae7ff7572ba732a014e0985103180",
+    "evals/reports/security/r5_hardening.json": "34046b4aa6ab542770dc64f1ad465b68e6a0ef0de5bb11383f63455ccedd9b69"
+  },
+  "debian": {
+    "base_image": "python:3.13-slim-trixie@sha256:608ead88b4be5e5f73e861b3fc7cc07076c9565a907051140a252e4d7be36534",
+    "official_current_tag_digest": "sha256:608ead88b4be5e5f73e861b3fc7cc07076c9565a907051140a252e4d7be36534",
+    "osv_query": "https://api.osv.dev/v1/querybatch",
+    "vendor_tracker": {
+      "url": "https://security-tracker.debian.org/tracker/data/json",
+      "last_modified": "Mon, 21 Dec 2026 06:25:43 GMT",
+      "response_date": "Mon, 21 Dec 2026 06:45:09 GMT"
+    },
+    "audited_source_packages_per_image": 61,
+    "packages_with_matches": 19,
+    "same_matches_as_candidate": true,
+    "vendor_result_counts": {
+      "open": 98,
+      "undetermined": 1
+    },
+    "known_fixed_or_inapplicable_matches": 0,
+    "published_newer_stable_source_versions": 0,
+    "method": "Checked each OSV match against the Debian 13 tracker row and compared installed source package versions to trixie and trixie-security using dpkg --compare-versions.",
+    "release_disposition": "Open and undetermined findings remain. No newer stable package version or vendor fixed-version entry was found for these matches.",
+    "packages": [
+      {
+        "source_package": "acl",
+        "installed_version": "2.3.2-2",
+        "stable_repository_versions": {
+          "trixie": "2.3.2-2"
+        },
+        "newer_stable_versions": [],
+        "advisories": [
+          {
+            "id": "DEBIAN-CVE-2026-54369",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-54370",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          }
+        ]
+      },
+      {
+        "source_package": "apt",
+        "installed_version": "3.0.4",
+        "stable_repository_versions": {
+          "trixie": "3.0.4",
+          "trixie-security": "3.0.4"
+        },
+        "newer_stable_versions": [],
+        "advisories": [
+          {
+            "id": "DEBIAN-CVE-2011-3374",
+            "debian_status": "open",
+            "urgency": "unimportant"
+          }
+        ]
+      },
+      {
+        "source_package": "attr",
+        "installed_version": "1:2.5.2-3",
+        "stable_repository_versions": {
+          "trixie": "1:2.5.2-3"
+        },
+        "newer_stable_versions": [],
+        "advisories": [
+          {
+            "id": "DEBIAN-CVE-2026-54371",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          }
+        ]
+      },
+      {
+        "source_package": "bzip2",
+        "installed_version": "1.0.8-6",
+        "stable_repository_versions": {
+          "trixie": "1.0.8-6"
+        },
+        "newer_stable_versions": [],
+        "advisories": [
+          {
+            "id": "DEBIAN-CVE-2026-42250",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          }
+        ]
+      },
+      {
+        "source_package": "coreutils",
+        "installed_version": "9.7-3",
+        "stable_repository_versions": {
+          "trixie": "9.7-3"
+        },
+        "newer_stable_versions": [],
+        "advisories": [
+          {
+            "id": "DEBIAN-CVE-2017-18018",
+            "debian_status": "open",
+            "urgency": "unimportant"
+          },
+          {
+            "id": "DEBIAN-CVE-2025-5278",
+            "debian_status": "open",
+            "urgency": "unimportant"
+          },
+          {
+            "id": "DEBIAN-CVE-2026-56391",
+            "debian_status": "open",
+            "urgency": "unimportant"
+          },
+          {
+            "id": "DEBIAN-CVE-2026-56392",
+            "debian_status": "open",
+            "urgency": "unimportant"
+          }
+        ]
+      },
+      {
+        "source_package": "dash",
+        "installed_version": "0.5.12-12",
+        "stable_repository_versions": {
+          "trixie": "0.5.12-12"
+        },
+        "newer_stable_versions": [],
+        "advisories": [
+          {
+            "id": "DEBIAN-CVE-2026-102473",
+            "debian_status": "open",
+            "urgency": "unimportant"
+          },
+          {
+            "id": "DEBIAN-CVE-2026-102474",
+            "debian_status": "open",
+            "urgency": "unimportant"
+          }
+        ]
+      },
+      {
+        "source_package": "diffutils",
+        "installed_version": "1:3.10-4",
+        "stable_repository_versions": {
+          "trixie": "1:3.10-4"
+        },
+        "newer_stable_versions": [],
+        "advisories": [
+          {
+            "id": "DEBIAN-CVE-2026-53910",
+            "debian_status": "open",
+            "urgency": "unimportant"
+          }
+        ]
+      },
+      {
+        "source_package": "dpkg",
+        "installed_version": "1.22.22",
+        "stable_repository_versions": {
+          "trixie": "1.22.22"
+        },
+        "newer_stable_versions": [],
+        "advisories": [
+          {
+            "id": "DEBIAN-CVE-2026-91094",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true,
+            "marked_for_point_update": true
+          }
+        ]
+      },
+      {
+        "source_package": "gcc-14",
+        "installed_version": "14.2.0-19",
+        "stable_repository_versions": {
+          "trixie": "14.2.0-19"
+        },
+        "newer_stable_versions": [],
+        "advisories": [
+          {
+            "id": "DEBIAN-CVE-2026-102010",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-114690",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-114691",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-115455",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-115456",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-125709",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-95619",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          }
+        ]
+      },
+      {
+        "source_package": "glibc",
+        "installed_version": "2.41-12+deb13u6",
+        "stable_repository_versions": {
+          "trixie": "2.41-12+deb13u5",
+          "trixie-security": "2.41-12+deb13u6"
+        },
+        "newer_stable_versions": [],
+        "advisories": [
+          {
+            "id": "DEBIAN-CVE-2010-4756",
+            "debian_status": "open",
+            "urgency": "unimportant"
+          },
+          {
+            "id": "DEBIAN-CVE-2018-20796",
+            "debian_status": "open",
+            "urgency": "unimportant"
+          },
+          {
+            "id": "DEBIAN-CVE-2019-1010022",
+            "debian_status": "open",
+            "urgency": "unimportant"
+          },
+          {
+            "id": "DEBIAN-CVE-2019-1010023",
+            "debian_status": "open",
+            "urgency": "unimportant"
+          },
+          {
+            "id": "DEBIAN-CVE-2019-1010024",
+            "debian_status": "open",
+            "urgency": "unimportant"
+          },
+          {
+            "id": "DEBIAN-CVE-2019-1010025",
+            "debian_status": "open",
+            "urgency": "unimportant"
+          },
+          {
+            "id": "DEBIAN-CVE-2019-9192",
+            "debian_status": "open",
+            "urgency": "unimportant"
+          },
+          {
+            "id": "DEBIAN-CVE-2026-145112",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-146837",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-146838",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-148716",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          }
+        ]
+      },
+      {
+        "source_package": "ncurses",
+        "installed_version": "6.5+20250216-2",
+        "stable_repository_versions": {
+          "trixie": "6.5+20250216-2"
+        },
+        "newer_stable_versions": [],
+        "advisories": [
+          {
+            "id": "DEBIAN-CVE-2025-6141",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2025-69720",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          }
+        ]
+      },
+      {
+        "source_package": "openssl",
+        "installed_version": "3.5.10-1~deb13u1",
+        "stable_repository_versions": {
+          "trixie": "3.5.9-1~deb13u1",
+          "trixie-security": "3.5.10-1~deb13u1"
+        },
+        "newer_stable_versions": [],
+        "advisories": [
+          {
+            "id": "DEBIAN-CVE-2026-121481",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true,
+            "debian_release_note": "postponed"
+          },
+          {
+            "id": "DEBIAN-CVE-2026-95690",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true,
+            "debian_release_note": "postponed"
+          }
+        ]
+      },
+      {
+        "source_package": "pam",
+        "installed_version": "1.7.0-5",
+        "stable_repository_versions": {
+          "trixie": "1.7.0-5"
+        },
+        "newer_stable_versions": [],
+        "advisories": [
+          {
+            "id": "DEBIAN-CVE-2025-8941",
+            "debian_status": "undetermined",
+            "urgency": "not yet assigned"
+          },
+          {
+            "id": "DEBIAN-CVE-2026-137898",
+            "debian_status": "open",
+            "urgency": "unimportant"
+          },
+          {
+            "id": "DEBIAN-CVE-2026-54411",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          }
+        ]
+      },
+      {
+        "source_package": "perl",
+        "installed_version": "5.40.1-6+deb13u1",
+        "stable_repository_versions": {
+          "trixie": "5.40.1-6+deb13u1"
+        },
+        "newer_stable_versions": [],
+        "advisories": [
+          {
+            "id": "DEBIAN-CVE-2011-4116",
+            "debian_status": "open",
+            "urgency": "unimportant"
+          },
+          {
+            "id": "DEBIAN-CVE-2026-139841",
+            "debian_status": "open",
+            "urgency": "not yet assigned"
+          },
+          {
+            "id": "DEBIAN-CVE-2026-139842",
+            "debian_status": "open",
+            "urgency": "not yet assigned"
+          },
+          {
+            "id": "DEBIAN-CVE-2026-139843",
+            "debian_status": "open",
+            "urgency": "not yet assigned"
+          },
+          {
+            "id": "DEBIAN-CVE-2026-139845",
+            "debian_status": "open",
+            "urgency": "not yet assigned"
+          },
+          {
+            "id": "DEBIAN-CVE-2026-148636",
+            "debian_status": "open",
+            "urgency": "not yet assigned"
+          },
+          {
+            "id": "DEBIAN-CVE-2026-151128",
+            "debian_status": "open",
+            "urgency": "not yet assigned"
+          },
+          {
+            "id": "DEBIAN-CVE-2026-151129",
+            "debian_status": "open",
+            "urgency": "not yet assigned"
+          },
+          {
+            "id": "DEBIAN-CVE-2026-15534",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true,
+            "debian_release_note": "postponed"
+          },
+          {
+            "id": "DEBIAN-CVE-2026-40558",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-82560",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-9538",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true,
+            "debian_release_note": "postponed"
+          }
+        ]
+      },
+      {
+        "source_package": "shadow",
+        "installed_version": "1:4.17.5-0+deb13u1",
+        "stable_repository_versions": {
+          "trixie": "1:4.17.4-2",
+          "trixie-security": "1:4.17.5-0+deb13u1"
+        },
+        "newer_stable_versions": [],
+        "advisories": [
+          {
+            "id": "DEBIAN-CVE-2007-5686",
+            "debian_status": "open",
+            "urgency": "unimportant"
+          },
+          {
+            "id": "DEBIAN-CVE-2024-56433",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          }
+        ]
+      },
+      {
+        "source_package": "sqlite3",
+        "installed_version": "3.46.1-7+deb13u2",
+        "stable_repository_versions": {
+          "trixie": "3.46.1-7+deb13u2"
+        },
+        "newer_stable_versions": [],
+        "advisories": [
+          {
+            "id": "DEBIAN-CVE-2021-45346",
+            "debian_status": "open",
+            "urgency": "unimportant"
+          },
+          {
+            "id": "DEBIAN-CVE-2025-70873",
+            "debian_status": "open",
+            "urgency": "unimportant"
+          },
+          {
+            "id": "DEBIAN-CVE-2026-119371",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-119372",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-119373",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-119374",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-119375",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-119376",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-119377",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-119378",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-119379",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-119586",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-119591",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-145576",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-145577",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-152923",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-154739",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-154740",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-154741",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-154742",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-156327",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-156328",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-156329",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-156330",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-156331",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-156332",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-156333",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-156334",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-156335",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-50812",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-50813",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          }
+        ]
+      },
+      {
+        "source_package": "systemd",
+        "installed_version": "257.13-1~deb13u1",
+        "stable_repository_versions": {
+          "trixie": "257.13-1~deb13u1"
+        },
+        "newer_stable_versions": [],
+        "advisories": [
+          {
+            "id": "DEBIAN-CVE-2013-4392",
+            "debian_status": "open",
+            "urgency": "unimportant"
+          },
+          {
+            "id": "DEBIAN-CVE-2023-31437",
+            "debian_status": "open",
+            "urgency": "unimportant"
+          },
+          {
+            "id": "DEBIAN-CVE-2023-31438",
+            "debian_status": "open",
+            "urgency": "unimportant"
+          },
+          {
+            "id": "DEBIAN-CVE-2023-31439",
+            "debian_status": "open",
+            "urgency": "unimportant"
+          },
+          {
+            "id": "DEBIAN-CVE-2026-15059",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-16742",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          }
+        ]
+      },
+      {
+        "source_package": "tar",
+        "installed_version": "1.35+dfsg-3.1",
+        "stable_repository_versions": {
+          "trixie": "1.35+dfsg-3.1"
+        },
+        "newer_stable_versions": [],
+        "advisories": [
+          {
+            "id": "DEBIAN-CVE-2005-2541",
+            "debian_status": "open",
+            "urgency": "unimportant"
+          },
+          {
+            "id": "DEBIAN-CVE-2026-18477",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-18508",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-5704",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true
+          }
+        ]
+      },
+      {
+        "source_package": "util-linux",
+        "installed_version": "2.41.5-0+deb13u1",
+        "stable_repository_versions": {
+          "trixie": "2.41.5-0+deb13u1",
+          "trixie-security": "2.41.5-0+deb13u1"
+        },
+        "newer_stable_versions": [],
+        "advisories": [
+          {
+            "id": "DEBIAN-CVE-2022-0563",
+            "debian_status": "open",
+            "urgency": "unimportant"
+          },
+          {
+            "id": "DEBIAN-CVE-2026-3184",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true,
+            "marked_for_point_update": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-76642",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true,
+            "marked_for_point_update": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-78408",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true,
+            "marked_for_point_update": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-78409",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true,
+            "marked_for_point_update": true
+          },
+          {
+            "id": "DEBIAN-CVE-2026-78410",
+            "debian_status": "open",
+            "urgency": "not yet assigned",
+            "no_standalone_debian_security_advisory": true,
+            "marked_for_point_update": true
+          }
+        ]
+      }
+    ]
+  },
+  "pdfium": {
+    "binaries": {
+      "arm64": {
+        "image_id": "sha256:60d7aad694e83e07e5388d1dfdc6a3d3d16562affd4a9a93babc204146bd8fab",
+        "module_version_metadata": {
+          "major": 159,
+          "minor": 0,
+          "build": 8149,
+          "patch": 0,
+          "n_commits": 0,
+          "hash": null,
+          "origin": "sourcebuild-toolchained",
+          "flags": []
+        },
+        "libraries_sha256": {
+          "libpdfium.so": "4378615ad9710397c96c112611be9018629bbfe38805d91a2663a534b99c28ca"
+        }
+      },
+      "amd64": {
+        "image_id": "sha256:a93380c22cc941987d0440b00bc76391de584a430614402dc532a5d9124352cd",
+        "module_version_metadata": {
+          "major": 159,
+          "minor": 0,
+          "build": 8149,
+          "patch": 0,
+          "n_commits": 0,
+          "hash": null,
+          "origin": "sourcebuild-toolchained",
+          "flags": []
+        },
+        "libraries_sha256": {
+          "libpdfium.so": "c76dc0f7839644bfa7c3e3107a6068df714e339c861bb7d4519907b821d427f9"
+        }
+      }
+    },
+    "pypi_latest_release": {
+      "source": "https://pypi.org/pypi/pypdfium2/json",
+      "latest_stable": "5.15.2",
+      "newer_releases": [],
+      "upload_times": [
+        "2026-11-09"
+      ]
+    },
+    "vendor_notices": {
+      "source_pages": [
+        "https://chromereleases.googleblog.com/feeds/posts/default?alt=json&max-results=100",
+        "https://chromereleases.googleblog.com/feeds/posts/default?alt=json&max-results=100&start-index=101"
+      ],
+      "window_start": "2026-11-09",
+      "window_end": "2026-12-21",
+      "entries_available": 157,
+      "oldest_feed_entry": "2026-09-16",
+      "reviewed_posts": [
+        {
+          "published": "2026-12-17",
+          "title": "Stable Channel Update for Desktop",
+          "source": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html",
+          "pdfium_cve_ids": []
+        },
+        {
+          "published": "2026-12-15",
+          "title": "Stable Channel Update for Desktop",
+          "source": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+          "pdfium_cve_ids": [
+            "CVE-2026-153142"
+          ]
+        },
+        {
+          "published": "2026-12-08",
+          "title": "Stable Channel Update for Desktop",
+          "source": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
+          "pdfium_cve_ids": [
+            "CVE-2026-147868",
+            "CVE-2026-147964",
+            "CVE-2026-147995",
+            "CVE-2026-148027"
+          ]
+        },
+        {
+          "published": "2026-12-01",
+          "title": "Stable Channel Update for Desktop",
+          "source": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+          "pdfium_cve_ids": []
+        },
+        {
+          "published": "2026-11-23",
+          "title": "Stable Channel Update for Desktop",
+          "source": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01734282054.html",
+          "pdfium_cve_ids": []
+        }
+      ]
+    },
+    "published_pdfium_cve_ids_without_verified_build_disposition": [
+      "CVE-2026-147868",
+      "CVE-2026-147964",
+      "CVE-2026-147995",
+      "CVE-2026-148027",
+      "CVE-2026-153142"
+    ],
+    "release_disposition": "A Chromium release containing a fix does not establish patch inclusion in the standalone PDFium wheel. No exact source revision or complete fix map was established for either binary. No newer published pypdfium2 version was available."
+  },
+  "locked_python_audit": {
+    "uv_version": "0.14.0",
+    "service": "OSV",
+    "scopes": {
+      "project": {
+        "status": "passed",
+        "audited_packages": 65,
+        "vulnerabilities": 0,
+        "adverse_statuses": 0
+      },
+      "pdf-worker": {
+        "status": "passed",
+        "audited_packages": 6,
+        "vulnerabilities": 0,
+        "adverse_statuses": 0
+      }
+    }
+  },
+  "local_verification": {
+    "host": {
+      "system": "Darwin",
+      "architecture": "arm64"
+    },
+    "docker": "29.10.2",
+    "sandbox": {
+      "arm64": {
+        "execution": "native_architecture_on_apple_silicon",
+        "preflight": {
+          "mode": "required",
+          "sandbox_ready": true,
+          "backend": "docker",
+          "image_id": "sha256:60d7aad694e83e07e5388d1dfdc6a3d3d16562affd4a9a93babc204146bd8fab",
+          "image_architecture": "arm64",
+          "image_lock_sha256": "6d3c081029b0d809ebe5034c67183d85c57ac47f359406e6413b43ad099af780",
+          "memory_bytes": 536870912,
+          "swap_bytes": 0,
+          "pids_limit": 32,
+          "read_only": true,
+          "network": "none"
+        },
+        "tests_passed": 1,
+        "suite_elapsed_seconds": 5.017,
+        "junit_sha256": "7a52cdb888adfec47a776794e86461d96f2049dfd84ed9996db9871105c5c22e",
+        "osv_sha256": "ae855f03d51fbffd80b87ce2fd06735f4129619e57eee3d0c494da5e11c97c95"
+      },
+      "amd64": {
+        "execution": "emulated_on_apple_silicon",
+        "preflight": {
+          "mode": "required",
+          "sandbox_ready": true,
+          "backend": "docker",
+          "image_id": "sha256:a93380c22cc941987d0440b00bc76391de584a430614402dc532a5d9124352cd",
+          "image_architecture": "amd64",
+          "image_lock_sha256": "6d3c081029b0d809ebe5034c67183d85c57ac47f359406e6413b43ad099af780",
+          "memory_bytes": 536870912,
+          "swap_bytes": 0,
+          "pids_limit": 32,
+          "read_only": true,
+          "network": "none"
+        },
+        "tests_passed": 1,
+        "suite_elapsed_seconds": 5.693,
+        "junit_sha256": "7af28a869d867d80a7ab9de4251910c6165a51f8330b7fb4480dc2fe7e7c170e",
+        "osv_sha256": "0a67f014e101eb37a8c6ca8a7b8b0e9fab2f585f29bbc3d207a406a1edbafdd6"
+      }
+    },
+    "focused_offline_tests": {
+      "passed": 10,
+      "deselected": 1
+    },
+    "actionlint_existing_workflow": "passed",
+    "native_linux_x86_64": "not_executed_no_trusted_host_available",
+    "remote_ci": "not_executed"
+  },
+  "commands": [
+    "docker buildx imagetools inspect python:3.13-slim-trixie --format '{{json .Manifest.Digest}}'",
+    "LEXGROUND_PDF_SANDBOX_IMAGE_ID=<image-id> uv run --no-sync python -m tools.audit_pdf_base",
+    "uv run --no-sync python -m tools.audit_dependencies",
+    "uv run --no-sync pytest -q -m 'not e2e' tests/test_audit_dependencies.py tests/test_pdf_sandbox.py",
+    "LEXGROUND_PDF_SANDBOX_IMAGE_ID=<image-id> uv run --no-sync lexground pdf-sandbox-check",
+    "R5_PDF_TEST_IMAGE_ID=<image-id> uv run --no-sync pytest -q -m e2e tests/test_pdf_sandbox.py",
+    "actionlint .github/workflows/ci.yml"
+  ],
+  "independent_review": {
+    "method": "Read-only review by a separate reviewer",
+    "result": "No material discrepancies",
+    "verified": [
+      "OSV inventory and Debian tracker counts",
+      "Debian package version comparisons rerun for all 19 source packages",
+      "Separate upstream PDFium disclosure and binary patch applicability statuses",
+      "Candidate report and all five frozen historical report hashes",
+      "Both local Docker run artifacts and unexecuted native Linux and remote CI gates"
+    ]
+  },
+  "open_release_gates": [
+    "Obtain decisions on outstanding Debian findings and PDFium patch coverage.",
+    "Run the sandbox on a trusted non-emulated Linux x86-64 host.",
+    "Obtain explicit approval for protected workflow edits and separate authorization for remote execution.",
+    "Obtain R5 acceptance and separate authorization for a local commit."
+  ]
+}

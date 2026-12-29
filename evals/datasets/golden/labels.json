@@ -1,0 +1,496 @@
+{
+  "schema_version": 1,
+  "dataset": "golden",
+  "authorship": "Hand-authored page text and clause quotes in tools/gen_golden.py; labels are derived from those strings, never from parser output.",
+  "conventions": {
+    "pages.char_start/char_end": "document-text offsets (inclusive start, exclusive end) where document text is page texts joined by a single newline",
+    "clauses.char_start/char_end": "page-relative offsets (inclusive start, exclusive end) into the page text at page_no"
+  },
+  "documents": [
+    {
+      "fixture_id": "golden_nda",
+      "contract_type": "nda",
+      "title": "Harbor Studio Mutual Non-Disclosure Agreement (Golden Fixture)",
+      "parties": [
+        "Harbor Studio Design Cooperative",
+        "Lantern Query Systems Ltd."
+      ],
+      "effective_date": "2026-09-01",
+      "governing_law": "Oregon",
+      "filename": "pdfs/golden_nda.pdf",
+      "doc_id": "doc_6828aa4ab8a9f608da7be5129746ea0b91197ef32af075e96ee06f4b3f543465",
+      "sha256": "6828aa4ab8a9f608da7be5129746ea0b91197ef32af075e96ee06f4b3f543465",
+      "page_count": 6,
+      "pages": [
+        {
+          "page_no": 1,
+          "text": "HARBOR STUDIO MUTUAL NDA - GOLDEN FIXTURE\nPage 1 of 6\nPARTIES AND EFFECTIVE DATE\nThis Agreement is made on 2026-09-01 between Harbor Studio\nDesign Cooperative and Lantern Query Systems Ltd. (the 'Parties').\nThe Parties will explore a possible joint research project.\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 0,
+          "char_end": 317
+        },
+        {
+          "page_no": 2,
+          "text": "HARBOR STUDIO MUTUAL NDA - GOLDEN FIXTURE\nPage 2 of 6\nCONFIDENTIAL INFORMATION\nConfidential Information includes research notes, datasets, source\ncode, and any information marked confidential at disclosure.\nOral disclosures are confidential if confirmed in writing within\nten (10) business days.\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 318,
+          "char_end": 664
+        },
+        {
+          "page_no": 3,
+          "text": "HARBOR STUDIO MUTUAL NDA - GOLDEN FIXTURE\nPage 3 of 6\nRECEIVING PARTY DUTIES\nEach Receiving Party shall use the Confidential Information only\nfor the joint research project and shall apply reasonable care.\nDisclosure to advisors is permitted only under written confidentiality\nterms no less protective than this Agreement.\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 665,
+          "char_end": 1038
+        },
+        {
+          "page_no": 4,
+          "text": "HARBOR STUDIO MUTUAL NDA - GOLDEN FIXTURE\nPage 4 of 6\nEXCLUSIONS AND LEGALLY REQUIRED DISCLOSURE\nThe duties do not apply to information that is already public\nwithout breach, independently developed, or lawfully received\nfrom a third party without a confidentiality duty.\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 1039,
+          "char_end": 1361
+        },
+        {
+          "page_no": 5,
+          "text": "HARBOR STUDIO MUTUAL NDA - GOLDEN FIXTURE\nPage 5 of 6\nTERM AND RETURN OF MATERIALS\nThis Agreement expires on 2029-09-01. On written request, each\nParty shall return or destroy the other Party's Confidential\nInformation and confirm completion in writing.\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 1362,
+          "char_end": 1666
+        },
+        {
+          "page_no": 6,
+          "text": "HARBOR STUDIO MUTUAL NDA - GOLDEN FIXTURE\nPage 6 of 6\nGOVERNING LAW AND SIGNATURES\nOregon law governs this Agreement. Notices must be written and\ndelivered to the addresses stated in the project charter.\nSigned for Harbor Studio Design Cooperative: ____________________\nSigned for Lantern Query Systems Ltd.: ____________________\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 1667,
+          "char_end": 2047
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "golden-nda-parties",
+          "category": "parties",
+          "page_no": 1,
+          "char_start": 81,
+          "char_end": 206
+        },
+        {
+          "clause_id": "golden-nda-definition",
+          "category": "definitions",
+          "page_no": 2,
+          "char_start": 79,
+          "char_end": 206
+        },
+        {
+          "clause_id": "golden-nda-duties",
+          "category": "confidentiality",
+          "page_no": 3,
+          "char_start": 77,
+          "char_end": 205
+        },
+        {
+          "clause_id": "golden-nda-exclusions",
+          "category": "exclusions",
+          "page_no": 4,
+          "char_start": 97,
+          "char_end": 271
+        },
+        {
+          "clause_id": "golden-nda-term",
+          "category": "term",
+          "page_no": 5,
+          "char_start": 83,
+          "char_end": 253
+        },
+        {
+          "clause_id": "golden-nda-governing-law",
+          "category": "governing_law",
+          "page_no": 6,
+          "char_start": 83,
+          "char_end": 203
+        }
+      ]
+    },
+    {
+      "fixture_id": "golden_msa",
+      "contract_type": "msa",
+      "title": "Willamette Cloud Master Services Agreement (Golden Fixture)",
+      "parties": [
+        "Willamette Cloud Services LLC",
+        "Pioneer Chart Company"
+      ],
+      "effective_date": "2026-10-12",
+      "governing_law": "Washington",
+      "filename": "pdfs/golden_msa.pdf",
+      "doc_id": "doc_deac7a55c7b81b953cf471c7c34a162ce8d75d85c8295a73197f49308f51389b",
+      "sha256": "deac7a55c7b81b953cf471c7c34a162ce8d75d85c8295a73197f49308f51389b",
+      "page_count": 6,
+      "pages": [
+        {
+          "page_no": 1,
+          "text": "WILLAMETTE CLOUD MSA - GOLDEN FIXTURE\nPage 1 of 6\nPARTIES AND EFFECTIVE DATE\nThis Agreement is entered into on 2026-10-12 between Willamette\nCloud Services LLC and Pioneer Chart Company.\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 0,
+          "char_end": 237
+        },
+        {
+          "page_no": 2,
+          "text": "WILLAMETTE CLOUD MSA - GOLDEN FIXTURE\nPage 2 of 6\nSERVICES AND STATEMENTS OF WORK\nWillamette shall perform the implementation services described\nin each signed statement of work. Pioneer shall provide timely\ndecisions and access to subject-matter experts.\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 238,
+          "char_end": 544
+        },
+        {
+          "page_no": 3,
+          "text": "WILLAMETTE CLOUD MSA - GOLDEN FIXTURE\nPage 3 of 6\nFEES AND PAYMENT\nPioneer shall pay invoices within thirty (30) days after receipt.\nPioneer may dispute an invoice in good faith before the due date,\nand Willamette shall not suspend undisputed services during review.\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 545,
+          "char_end": 862
+        },
+        {
+          "page_no": 4,
+          "text": "WILLAMETTE CLOUD MSA - GOLDEN FIXTURE\nPage 4 of 6\nCONFIDENTIALITY AND DATA PROTECTION\nEach Party shall protect the other Party's Confidential Information\nfor five (5) years. Willamette shall process Pioneer data only\nunder documented instructions and shall report security incidents.\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 863,
+          "char_end": 1197
+        },
+        {
+          "page_no": 5,
+          "text": "WILLAMETTE CLOUD MSA - GOLDEN FIXTURE\nPage 5 of 6\nLIABILITY AND INDEMNITY\nWillamette shall indemnify Pioneer against third-party claims that\nthe services infringe copyright or trade secret rights. Except for\nexcluded claims, aggregate liability is capped at fees paid in the\ntwelve (12) months before the claim.\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 1198,
+          "char_end": 1560
+        },
+        {
+          "page_no": 6,
+          "text": "WILLAMETTE CLOUD MSA - GOLDEN FIXTURE\nPage 6 of 6\nTERM, GOVERNING LAW, AND SIGNATURES\nThis Agreement continues for three (3) years and is governed by\nWashington law. Either Party may terminate for uncured material\nbreach after thirty (30) days' written notice.\nSigned for Willamette Cloud Services LLC: ____________________\nSigned for Pioneer Chart Company: ____________________\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 1561,
+          "char_end": 1990
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "golden-msa-parties",
+          "category": "parties",
+          "page_no": 1,
+          "char_start": 77,
+          "char_end": 186
+        },
+        {
+          "clause_id": "golden-msa-services",
+          "category": "services",
+          "page_no": 2,
+          "char_start": 82,
+          "char_end": 178
+        },
+        {
+          "clause_id": "golden-msa-fees",
+          "category": "fees",
+          "page_no": 3,
+          "char_start": 67,
+          "char_end": 266
+        },
+        {
+          "clause_id": "golden-msa-confidentiality",
+          "category": "confidentiality",
+          "page_no": 4,
+          "char_start": 86,
+          "char_end": 283
+        },
+        {
+          "clause_id": "golden-msa-liability",
+          "category": "liability",
+          "page_no": 5,
+          "char_start": 74,
+          "char_end": 311
+        },
+        {
+          "clause_id": "golden-msa-governing-law",
+          "category": "governing_law",
+          "page_no": 6,
+          "char_start": 86,
+          "char_end": 260
+        }
+      ]
+    },
+    {
+      "fixture_id": "golden_saas",
+      "contract_type": "saas",
+      "title": "Sundial Metrics Subscription Agreement (Golden Fixture)",
+      "parties": [
+        "Sundial Metrics Inc.",
+        "Cedar Valley Freight Cooperative"
+      ],
+      "effective_date": "2026-11-03",
+      "governing_law": "Colorado",
+      "filename": "pdfs/golden_saas.pdf",
+      "doc_id": "doc_f36bec3c1921138ee11d91417b8252c82a5de4248d82a73e0d471999c58911c4",
+      "sha256": "f36bec3c1921138ee11d91417b8252c82a5de4248d82a73e0d471999c58911c4",
+      "page_count": 6,
+      "pages": [
+        {
+          "page_no": 1,
+          "text": "SUNDIAL METRICS SUBSCRIPTION - GOLDEN FIXTURE\nPage 1 of 6\nPARTIES AND SUBSCRIPTION\nThis Agreement is made on 2026-11-03 between Sundial Metrics Inc.\nand Cedar Valley Freight Cooperative. Sundial grants a subscription\nto its hosted analytics platform for internal business use.\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 0,
+          "char_end": 327
+        },
+        {
+          "page_no": 2,
+          "text": "SUNDIAL METRICS SUBSCRIPTION - GOLDEN FIXTURE\nPage 2 of 6\nSERVICE LEVELS\nSundial shall make the platform available at least 99.9% of the\ntime each calendar month, excluding scheduled maintenance.\nService credits are the sole remedy for missed availability.\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 328,
+          "char_end": 635
+        },
+        {
+          "page_no": 3,
+          "text": "SUNDIAL METRICS SUBSCRIPTION - GOLDEN FIXTURE\nPage 3 of 6\nFEES AND RENEWAL\nCedar Valley shall pay annual subscription fees within forty-five\n(45) days of invoice. The initial term is two (2) years and renews\nfor one-year periods unless either Party gives sixty (60) days' notice.\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 636,
+          "char_end": 966
+        },
+        {
+          "page_no": 4,
+          "text": "SUNDIAL METRICS SUBSCRIPTION - GOLDEN FIXTURE\nPage 4 of 6\nSECURITY AND DATA PROCESSING\nSundial shall encrypt customer data in transit and at rest, limit\npersonnel access, and notify Cedar Valley of a confirmed breach\nwithin seventy-two (72) hours after discovery.\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 967,
+          "char_end": 1281
+        },
+        {
+          "page_no": 5,
+          "text": "SUNDIAL METRICS SUBSCRIPTION - GOLDEN FIXTURE\nPage 5 of 6\nINTELLECTUAL PROPERTY AND LIABILITY\nSundial retains ownership of the platform. Cedar Valley retains\nownership of its shipment data. Sundial's aggregate liability is\nlimited to fees paid in the six (6) months before the claim.\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 1282,
+          "char_end": 1616
+        },
+        {
+          "page_no": 6,
+          "text": "SUNDIAL METRICS SUBSCRIPTION - GOLDEN FIXTURE\nPage 6 of 6\nTERMINATION AND GOVERNING LAW\nColorado law governs this Agreement. Cedar Valley may terminate\nfor convenience with thirty (30) days' written notice and receive\na pro-rata refund of prepaid fees.\nSigned for Sundial Metrics Inc.: ____________________\nSigned for Cedar Valley Freight Cooperative: ____________________\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 1617,
+          "char_end": 2040
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "golden-saas-subscription",
+          "category": "subscription",
+          "page_no": 1,
+          "char_start": 187,
+          "char_end": 276
+        },
+        {
+          "clause_id": "golden-saas-sla",
+          "category": "sla",
+          "page_no": 2,
+          "char_start": 73,
+          "char_end": 195
+        },
+        {
+          "clause_id": "golden-saas-fees",
+          "category": "fees",
+          "page_no": 3,
+          "char_start": 75,
+          "char_end": 279
+        },
+        {
+          "clause_id": "golden-saas-security",
+          "category": "data_protection",
+          "page_no": 4,
+          "char_start": 87,
+          "char_end": 263
+        },
+        {
+          "clause_id": "golden-saas-liability",
+          "category": "liability",
+          "page_no": 5,
+          "char_start": 190,
+          "char_end": 283
+        },
+        {
+          "clause_id": "golden-saas-termination",
+          "category": "termination",
+          "page_no": 6,
+          "char_start": 88,
+          "char_end": 252
+        }
+      ]
+    },
+    {
+      "fixture_id": "golden_employment",
+      "contract_type": "employment",
+      "title": "Pinecrest Instruments Employment Agreement (Golden Fixture)",
+      "parties": [
+        "Pinecrest Instruments Corp.",
+        "Morgan Sample"
+      ],
+      "effective_date": "2026-12-01",
+      "governing_law": "Minnesota",
+      "filename": "pdfs/golden_employment.pdf",
+      "doc_id": "doc_a4889eefde894fe43601dc20207bd7e6a7753f145fa65bbf8a7f236acc8041ba",
+      "sha256": "a4889eefde894fe43601dc20207bd7e6a7753f145fa65bbf8a7f236acc8041ba",
+      "page_count": 6,
+      "pages": [
+        {
+          "page_no": 1,
+          "text": "PINECREST INSTRUMENTS EMPLOYMENT - GOLDEN FIXTURE\nPage 1 of 6\nPARTIES AND POSITION\nThis Agreement is made on 2026-12-01 between Pinecrest Instruments\nCorp. and Morgan Sample. Morgan accepts the role of Quality Systems\nCoordinator and reports to the Director of Compliance.\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 0,
+          "char_end": 323
+        },
+        {
+          "page_no": 2,
+          "text": "PINECREST INSTRUMENTS EMPLOYMENT - GOLDEN FIXTURE\nPage 2 of 6\nCOMPENSATION\nPinecrest shall pay an annual salary of 120,000 synthetic currency\nunits, payable twice monthly. Morgan may participate in the standard\nretirement plan subject to its terms.\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 324,
+          "char_end": 623
+        },
+        {
+          "page_no": 3,
+          "text": "PINECREST INSTRUMENTS EMPLOYMENT - GOLDEN FIXTURE\nPage 3 of 6\nDUTIES AND CONFIDENTIALITY\nMorgan shall perform assigned quality audits, maintain accurate\nrecords, and protect trade secrets during and after employment.\nMorgan shall not disclose confidential test methods to third parties.\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 624,
+          "char_end": 961
+        },
+        {
+          "page_no": 4,
+          "text": "PINECREST INSTRUMENTS EMPLOYMENT - GOLDEN FIXTURE\nPage 4 of 6\nINVENTIONS AND COMPANY PROPERTY\nInventions created within the scope of employment belong to\nPinecrest. Morgan assigns all rights and shall return company\nproperty and records upon termination.\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 962,
+          "char_end": 1267
+        },
+        {
+          "page_no": 5,
+          "text": "PINECREST INSTRUMENTS EMPLOYMENT - GOLDEN FIXTURE\nPage 5 of 6\nTERMINATION AND RESTRICTED DUTIES\nEither Party may end employment with fourteen (14) days' written\nnotice. For six (6) months, Morgan shall not work for a competing\nmedical device calibration business in the same sales region.\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 1268,
+          "char_end": 1607
+        },
+        {
+          "page_no": 6,
+          "text": "PINECREST INSTRUMENTS EMPLOYMENT - GOLDEN FIXTURE\nPage 6 of 6\nGOVERNING LAW AND SIGNATURES\nMinnesota law governs this Agreement. Notices must be delivered to\nthe Human Resources office or Morgan's last recorded address.\nSigned for Pinecrest Instruments Corp.: ____________________\nSigned by Morgan Sample: ____________________\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 1608,
+          "char_end": 1985
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "golden-employment-position",
+          "category": "parties",
+          "page_no": 1,
+          "char_start": 175,
+          "char_end": 272
+        },
+        {
+          "clause_id": "golden-employment-compensation",
+          "category": "compensation",
+          "page_no": 2,
+          "char_start": 75,
+          "char_end": 171
+        },
+        {
+          "clause_id": "golden-employment-duties",
+          "category": "duties",
+          "page_no": 3,
+          "char_start": 89,
+          "char_end": 216
+        },
+        {
+          "clause_id": "golden-employment-ip",
+          "category": "ip",
+          "page_no": 4,
+          "char_start": 94,
+          "char_end": 254
+        },
+        {
+          "clause_id": "golden-employment-restrictions",
+          "category": "non_compete",
+          "page_no": 5,
+          "char_start": 169,
+          "char_end": 288
+        },
+        {
+          "clause_id": "golden-employment-governing-law",
+          "category": "governing_law",
+          "page_no": 6,
+          "char_start": 91,
+          "char_end": 219
+        }
+      ]
+    },
+    {
+      "fixture_id": "golden_lease",
+      "contract_type": "lease",
+      "title": "Chestnut Row Commercial Lease (Golden Fixture)",
+      "parties": [
+        "Chestnut Row Properties LP",
+        "Tidepool Mapping Studio LLC"
+      ],
+      "effective_date": "2027-01-05",
+      "governing_law": "Georgia",
+      "filename": "pdfs/golden_lease.pdf",
+      "doc_id": "doc_7f74ed0ed37345517551ef0056f2832618de5d0cfcc3dc5937fa81f86d1f4f9b",
+      "sha256": "7f74ed0ed37345517551ef0056f2832618de5d0cfcc3dc5937fa81f86d1f4f9b",
+      "page_count": 6,
+      "pages": [
+        {
+          "page_no": 1,
+          "text": "CHESTNUT ROW COMMERCIAL LEASE - GOLDEN FIXTURE\nPage 1 of 6\nPARTIES AND PREMISES\nThis Lease is made on 2027-01-05 between Chestnut Row Properties LP\nand Tidepool Mapping Studio LLC. Landlord leases Suite 210,\n450 Chestnut Row, containing approximately 3,200 square feet.\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 0,
+          "char_end": 320
+        },
+        {
+          "page_no": 2,
+          "text": "CHESTNUT ROW COMMERCIAL LEASE - GOLDEN FIXTURE\nPage 2 of 6\nTERM AND RENT\nThe term is five (5) years beginning on 2027-02-01. Monthly base\nrent is 8,000 synthetic currency units, increasing by four percent\n(4%) on each anniversary of the commencement date.\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 321,
+          "char_end": 627
+        },
+        {
+          "page_no": 3,
+          "text": "CHESTNUT ROW COMMERCIAL LEASE - GOLDEN FIXTURE\nPage 3 of 6\nUSE AND ALTERATIONS\nTenant shall use the premises only as a cartography and design\nstudio. Non-structural alterations require Landlord's written\napproval before construction begins.\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 628,
+          "char_end": 919
+        },
+        {
+          "page_no": 4,
+          "text": "CHESTNUT ROW COMMERCIAL LEASE - GOLDEN FIXTURE\nPage 4 of 6\nASSIGNMENT AND INSURANCE\nTenant shall not assign the Lease without Landlord's consent. Tenant\nshall carry commercial liability insurance of at least 1,000,000\nsynthetic currency units and name Landlord as additional insured.\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 920,
+          "char_end": 1254
+        },
+        {
+          "page_no": 5,
+          "text": "CHESTNUT ROW COMMERCIAL LEASE - GOLDEN FIXTURE\nPage 5 of 6\nDEFAULT AND REMEDIES\nIf Tenant does not pay rent within ten (10) days after written\nnotice, Landlord may terminate the Lease and apply the security\ndeposit to unpaid amounts and restoration costs.\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 1255,
+          "char_end": 1561
+        },
+        {
+          "page_no": 6,
+          "text": "CHESTNUT ROW COMMERCIAL LEASE - GOLDEN FIXTURE\nPage 6 of 6\nGOVERNING LAW AND SIGNATURES\nGeorgia law governs this Lease. Notices must be sent by certified mail\nto the addresses listed in the parties section above.\nSigned for Chestnut Row Properties LP: ____________________\nSigned for Tidepool Mapping Studio LLC: ____________________\nHand-authored synthetic fixture. Not legal advice.",
+          "char_start": 1562,
+          "char_end": 1946
+        }
+      ],
+      "clauses": [
+        {
+          "clause_id": "golden-lease-premises",
+          "category": "parties",
+          "page_no": 1,
+          "char_start": 181,
+          "char_end": 269
+        },
+        {
+          "clause_id": "golden-lease-rent",
+          "category": "rent",
+          "page_no": 2,
+          "char_start": 125,
+          "char_end": 255
+        },
+        {
+          "clause_id": "golden-lease-use",
+          "category": "use",
+          "page_no": 3,
+          "char_start": 79,
+          "char_end": 240
+        },
+        {
+          "clause_id": "golden-lease-insurance",
+          "category": "insurance",
+          "page_no": 4,
+          "char_start": 146,
+          "char_end": 283
+        },
+        {
+          "clause_id": "golden-lease-default",
+          "category": "default",
+          "page_no": 5,
+          "char_start": 80,
+          "char_end": 255
+        },
+        {
+          "clause_id": "golden-lease-governing-law",
+          "category": "governing_law",
+          "page_no": 6,
+          "char_start": 88,
+          "char_end": 212
+        }
+      ]
+    }
+  ]
+}

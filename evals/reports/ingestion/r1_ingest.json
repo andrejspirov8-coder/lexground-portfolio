@@ -1,0 +1,617 @@
+{
+  "schema_version": 1,
+  "report": "r1_ingest",
+  "command": "uv run python tools/eval_ingest.py --corpus evals/datasets/corpus_v1 --golden evals/datasets/golden --output evals/reports/ingestion/r1_ingest.json",
+  "generated_at": "2026-12-18T18:43:11.519267+00:00",
+  "git_commit": "3cb8102d0e9c1d87978cf31ecb9487ec7f02c7ee",
+  "git_branch": "main",
+  "git_dirty": true,
+  "source_fingerprint": {
+    "algorithm": "SHA-256 over concatenated entries sorted by ascending relative POSIX path: path.encode('utf-8') + b'\\x00' + sha256(file_bytes).hexdigest().encode('ascii') + b'\\n'",
+    "ordering": "ascending relative POSIX path string sort",
+    "include_rules": [
+      "src/lexground/**/*.py",
+      "pyproject.toml",
+      "uv.lock",
+      "tools/eval_ingest.py",
+      "tools/gen_corpus.py",
+      "tools/gen_golden.py",
+      "tools/pdf_writer.py",
+      "evals/datasets/corpus_v1/**",
+      "evals/datasets/golden/**"
+    ],
+    "exclude_rules": [
+      "evals/reports/** (including the generated evaluation report itself)",
+      ".git/**",
+      ".env, .env.* (local environment files and secrets, including .env.example; runtime configuration schema/defaults live in src/lexground/config.py)",
+      "data/**, .venv/**, __pycache__/**, .pytest_cache/**, .mypy_cache/**, .ruff_cache/**, *.sqlite3* (runtime state and caches)",
+      "opencode.jsonc, .opencode/** (OpenCode permission configuration unrelated to evaluation)",
+      "docs/**, tests/**, .github/** (not runtime/evaluation inputs)",
+      "tools/*.py other than the four evaluation/fixture scripts listed above"
+    ],
+    "file_count": 33,
+    "fingerprint": "278f807e3d832c4d0dbb048eeb085f2fc268b26bbe0d1c00e8dec86f37b4f0fb",
+    "files": [
+      {
+        "path": "evals/datasets/corpus_v1/manifest.json",
+        "sha256": "180cf5e97a88c0eea72607bacaf5942d397e77f191590f4ed6e5942dba80df03",
+        "size_bytes": 86267
+      },
+      {
+        "path": "evals/datasets/corpus_v1/pdfs/employment_01.pdf",
+        "sha256": "6e3d07c5cb7fcfd58a9463116131b9b0001587404803082261564f23a0c2575a",
+        "size_bytes": 6766
+      },
+      {
+        "path": "evals/datasets/corpus_v1/pdfs/employment_02.pdf",
+        "sha256": "08a1341040ec2c97e226c9623f4db207d8416fe9b8e46dafb8edc6c33b17a207",
+        "size_bytes": 6809
+      },
+      {
+        "path": "evals/datasets/corpus_v1/pdfs/lease_01.pdf",
+        "sha256": "16263e5fd5cde8febc922942c5cc307b46fc210e61da2add89612d1cbd099042",
+        "size_bytes": 7518
+      },
+      {
+        "path": "evals/datasets/corpus_v1/pdfs/lease_02.pdf",
+        "sha256": "380c9b804f7511fda2872c93a8d76a37954a250f2b047f139d09ad186c52af2d",
+        "size_bytes": 7520
+      },
+      {
+        "path": "evals/datasets/corpus_v1/pdfs/msa_01.pdf",
+        "sha256": "593422739616ccfc999eb03922103894f920ce42dc71a7330a4b92ac9faa3d6d",
+        "size_bytes": 8467
+      },
+      {
+        "path": "evals/datasets/corpus_v1/pdfs/msa_02.pdf",
+        "sha256": "dc82fd85bf6965f1f4e0483378668587539dec98717a70aa458b65d3501debd9",
+        "size_bytes": 8469
+      },
+      {
+        "path": "evals/datasets/corpus_v1/pdfs/msa_03.pdf",
+        "sha256": "53858704f8033811b6a9cb7d07684675febe8797c9be7271aa2a12ab0b451667",
+        "size_bytes": 8475
+      },
+      {
+        "path": "evals/datasets/corpus_v1/pdfs/nda_01.pdf",
+        "sha256": "1aa4349aeb4394fa6761f43fce091888ef0c50cbbf94fcc492c267e633041b06",
+        "size_bytes": 6315
+      },
+      {
+        "path": "evals/datasets/corpus_v1/pdfs/nda_02.pdf",
+        "sha256": "9a7f8e8a3385927b4c960e9b6745e5932b38b26f8ee9138c73a74b6966a20bb9",
+        "size_bytes": 6325
+      },
+      {
+        "path": "evals/datasets/corpus_v1/pdfs/saas_01.pdf",
+        "sha256": "2eff5f6087474752fab4d8a71ec832bb9ee1de3e240d5da82c0ea1033006a452",
+        "size_bytes": 7716
+      },
+      {
+        "path": "evals/datasets/corpus_v1/pdfs/saas_02.pdf",
+        "sha256": "31cf2aa150290743a69ce77caefae0924c3f5070c7812527bb38797481b7a05e",
+        "size_bytes": 7736
+      },
+      {
+        "path": "evals/datasets/corpus_v1/pdfs/saas_03.pdf",
+        "sha256": "84d5f1d5193eb93cbcc1718bce6df5f9177138cfb1c3a9252cd999f6c7de6210",
+        "size_bytes": 7749
+      },
+      {
+        "path": "evals/datasets/golden/labels.json",
+        "sha256": "7ad52095958a3c93a22fba0857cbd93b0a92a0cf09e6cf333a65b24657332a21",
+        "size_bytes": 22937
+      },
+      {
+        "path": "evals/datasets/golden/pdfs/golden_employment.pdf",
+        "sha256": "a4889eefde894fe43601dc20207bd7e6a7753f145fa65bbf8a7f236acc8041ba",
+        "size_bytes": 4708
+      },
+      {
+        "path": "evals/datasets/golden/pdfs/golden_lease.pdf",
+        "sha256": "7f74ed0ed37345517551ef0056f2832618de5d0cfcc3dc5937fa81f86d1f4f9b",
+        "size_bytes": 4649
+      },
+      {
+        "path": "evals/datasets/golden/pdfs/golden_msa.pdf",
+        "sha256": "deac7a55c7b81b953cf471c7c34a162ce8d75d85c8295a73197f49308f51389b",
+        "size_bytes": 4725
+      },
+      {
+        "path": "evals/datasets/golden/pdfs/golden_nda.pdf",
+        "sha256": "6828aa4ab8a9f608da7be5129746ea0b91197ef32af075e96ee06f4b3f543465",
+        "size_bytes": 4772
+      },
+      {
+        "path": "evals/datasets/golden/pdfs/golden_saas.pdf",
+        "sha256": "f36bec3c1921138ee11d91417b8252c82a5de4248d82a73e0d471999c58911c4",
+        "size_bytes": 4776
+      },
+      {
+        "path": "pyproject.toml",
+        "sha256": "2f2c70f2127bd766e6293cd3664ce40a44bf45a1dafedd0917bd8fb2d83b682c",
+        "size_bytes": 1326
+      },
+      {
+        "path": "src/lexground/__init__.py",
+        "sha256": "b4292c8471d13b81148d9b23dcfbf9db863cddcb39b4ddd88c5a166cd14280a2",
+        "size_bytes": 98
+      },
+      {
+        "path": "src/lexground/__main__.py",
+        "sha256": "e9d3267ceadb77d4ac22b70e49cf8af267612153868193ce898a6dcc3f81ef3d",
+        "size_bytes": 143
+      },
+      {
+        "path": "src/lexground/cli.py",
+        "sha256": "351522e693098adf7476a317c0bc6f5bde0bb63492ab204cf7ccb96708b4f9bd",
+        "size_bytes": 3162
+      },
+      {
+        "path": "src/lexground/config.py",
+        "sha256": "cf8b47148c9ccffba8b1662b46316f99476abf5c67b1998ad21fd9df6e70a73b",
+        "size_bytes": 1618
+      },
+      {
+        "path": "src/lexground/models.py",
+        "sha256": "15b006538c3c2e2e5f08d39d27e6043254620c5bf5bbd220388bed51e5630bfb",
+        "size_bytes": 4344
+      },
+      {
+        "path": "src/lexground/pdf.py",
+        "sha256": "82cb5abe8ea54ac8544c0ba6dbc20fe47a58d78545f9ab0e0c73685980e56709",
+        "size_bytes": 10590
+      },
+      {
+        "path": "src/lexground/service.py",
+        "sha256": "478a50c475d1efec3282fe7571fd0910aa4840dbf6f3eb735bc63bd397853bc3",
+        "size_bytes": 1561
+      },
+      {
+        "path": "src/lexground/storage.py",
+        "sha256": "259db972d16879ba9c5ed9573931cde22eb8d7c1e606307009154e76e46203b5",
+        "size_bytes": 18840
+      },
+      {
+        "path": "tools/eval_ingest.py",
+        "sha256": "f698f2e23e001e4b3ba7cf86130d446d13b07556437dec0fddfc2873df8bface",
+        "size_bytes": 31840
+      },
+      {
+        "path": "tools/gen_corpus.py",
+        "sha256": "92efbae50d4894ca0c8893cb8bd2b5b2047a43ac6de38e07f4f9b0e4ea20168d",
+        "size_bytes": 43470
+      },
+      {
+        "path": "tools/gen_golden.py",
+        "sha256": "32bc4636f64154c1af51dc8fdb5a8140f3f312d4a19ba345546cc23772deaee4",
+        "size_bytes": 40076
+      },
+      {
+        "path": "tools/pdf_writer.py",
+        "sha256": "b566b368e0104f64b0d11c7b4ad6326e850a9154c1760e008f72768c19a0b319",
+        "size_bytes": 5735
+      },
+      {
+        "path": "uv.lock",
+        "sha256": "10be7673facc63ca9132fb9340111ab6ff64163457d64eccc7f6a1d0a57fd9a2",
+        "size_bytes": 52269
+      }
+    ]
+  },
+  "uv_lock_sha256": "10be7673facc63ca9132fb9340111ab6ff64163457d64eccc7f6a1d0a57fd9a2",
+  "corpus_hash": "672ba4aa531d174ec74ffb0b6d48e7f9e2d0a5a3b035760f439693a5ba91c74d",
+  "corpus_manifest_sha256": "180cf5e97a88c0eea72607bacaf5942d397e77f191590f4ed6e5942dba80df03",
+  "golden_hash": "434e9b45836aef836ca42ac9a69b04fa08d9c93bbe183e70d1ba104905910e5c",
+  "golden_labels_sha256": "7ad52095958a3c93a22fba0857cbd93b0a92a0cf09e6cf333a65b24657332a21",
+  "datasets": {
+    "corpus_v1": {
+      "path": "evals/datasets/corpus_v1",
+      "corpus_version": "corpus_v1",
+      "seed": 42,
+      "hash": "672ba4aa531d174ec74ffb0b6d48e7f9e2d0a5a3b035760f439693a5ba91c74d",
+      "stats": {
+        "documents_declared": 12,
+        "pages_declared": 93,
+        "clauses_declared": 93,
+        "documents_manifest_spans_valid": 12,
+        "documents_clause_spans_valid": 12
+      }
+    },
+    "golden": {
+      "path": "evals/datasets/golden",
+      "hash": "434e9b45836aef836ca42ac9a69b04fa08d9c93bbe183e70d1ba104905910e5c",
+      "stats": {
+        "documents_declared": 5,
+        "pages_declared": 30,
+        "clauses_declared": 30,
+        "documents_manifest_spans_valid": 5,
+        "documents_clause_spans_valid": 5
+      }
+    }
+  },
+  "parser_versions": {
+    "pypdfium2": "5.15.2",
+    "pdfium": "159.0.8149.0@sourcebuild-toolchained",
+    "pypdf": "6.21.4"
+  },
+  "runtime": {
+    "python": "3.13.14",
+    "platform": "darwin",
+    "machine": "arm64"
+  },
+  "measurements": {
+    "documents_ingested": 17,
+    "pages_ingested": 123,
+    "documents_file_sha256_matched": 17,
+    "documents_sha256_and_id_matched": 17,
+    "documents_page_count_matched": 17,
+    "documents_page_text_matched": 17,
+    "documents_offsets_matched": 17,
+    "documents_parser_metadata_matched": 17,
+    "documents_metadata_matched": 17,
+    "documents_clauses_valid": 17,
+    "sqlite_provenance_checks_passed": 17,
+    "documents_sqlite_provenance_matched": 17,
+    "documents_idempotent_reingest_matched": 17,
+    "documents_pypdf_page_count_matched": 17,
+    "documents_pypdf_matched_labels": 17,
+    "documents_pypdfium2_matched_labels": 17
+  },
+  "database": {
+    "documents_expected": 17,
+    "pages_expected": 123,
+    "documents_rows": 17,
+    "pages_rows": 123,
+    "stored_pdf_files": 17,
+    "integrity_check": "ok",
+    "journal_mode": "wal",
+    "permissions_ok": true,
+    "counts_ok": true
+  },
+  "evaluated_documents": [
+    {
+      "dataset": "corpus_v1",
+      "fixture_id": "nda_01",
+      "contract_type": "nda",
+      "doc_id": "doc_1aa4349aeb4394fa6761f43fce091888ef0c50cbbf94fcc492c267e633041b06",
+      "sha256": "1aa4349aeb4394fa6761f43fce091888ef0c50cbbf94fcc492c267e633041b06",
+      "page_count": 6,
+      "clauses": 6,
+      "checks": {
+        "sha256_and_id": true,
+        "page_count": true,
+        "pypdfium2_matches_labels": true,
+        "offsets": true,
+        "clauses": true,
+        "metadata": true,
+        "sqlite_provenance": true,
+        "idempotent_reingest": true,
+        "pypdf_matches_labels": true
+      }
+    },
+    {
+      "dataset": "corpus_v1",
+      "fixture_id": "nda_02",
+      "contract_type": "nda",
+      "doc_id": "doc_9a7f8e8a3385927b4c960e9b6745e5932b38b26f8ee9138c73a74b6966a20bb9",
+      "sha256": "9a7f8e8a3385927b4c960e9b6745e5932b38b26f8ee9138c73a74b6966a20bb9",
+      "page_count": 6,
+      "clauses": 6,
+      "checks": {
+        "sha256_and_id": true,
+        "page_count": true,
+        "pypdfium2_matches_labels": true,
+        "offsets": true,
+        "clauses": true,
+        "metadata": true,
+        "sqlite_provenance": true,
+        "idempotent_reingest": true,
+        "pypdf_matches_labels": true
+      }
+    },
+    {
+      "dataset": "corpus_v1",
+      "fixture_id": "msa_01",
+      "contract_type": "msa",
+      "doc_id": "doc_593422739616ccfc999eb03922103894f920ce42dc71a7330a4b92ac9faa3d6d",
+      "sha256": "593422739616ccfc999eb03922103894f920ce42dc71a7330a4b92ac9faa3d6d",
+      "page_count": 9,
+      "clauses": 9,
+      "checks": {
+        "sha256_and_id": true,
+        "page_count": true,
+        "pypdfium2_matches_labels": true,
+        "offsets": true,
+        "clauses": true,
+        "metadata": true,
+        "sqlite_provenance": true,
+        "idempotent_reingest": true,
+        "pypdf_matches_labels": true
+      }
+    },
+    {
+      "dataset": "corpus_v1",
+      "fixture_id": "msa_02",
+      "contract_type": "msa",
+      "doc_id": "doc_dc82fd85bf6965f1f4e0483378668587539dec98717a70aa458b65d3501debd9",
+      "sha256": "dc82fd85bf6965f1f4e0483378668587539dec98717a70aa458b65d3501debd9",
+      "page_count": 9,
+      "clauses": 9,
+      "checks": {
+        "sha256_and_id": true,
+        "page_count": true,
+        "pypdfium2_matches_labels": true,
+        "offsets": true,
+        "clauses": true,
+        "metadata": true,
+        "sqlite_provenance": true,
+        "idempotent_reingest": true,
+        "pypdf_matches_labels": true
+      }
+    },
+    {
+      "dataset": "corpus_v1",
+      "fixture_id": "msa_03",
+      "contract_type": "msa",
+      "doc_id": "doc_53858704f8033811b6a9cb7d07684675febe8797c9be7271aa2a12ab0b451667",
+      "sha256": "53858704f8033811b6a9cb7d07684675febe8797c9be7271aa2a12ab0b451667",
+      "page_count": 9,
+      "clauses": 9,
+      "checks": {
+        "sha256_and_id": true,
+        "page_count": true,
+        "pypdfium2_matches_labels": true,
+        "offsets": true,
+        "clauses": true,
+        "metadata": true,
+        "sqlite_provenance": true,
+        "idempotent_reingest": true,
+        "pypdf_matches_labels": true
+      }
+    },
+    {
+      "dataset": "corpus_v1",
+      "fixture_id": "saas_01",
+      "contract_type": "saas",
+      "doc_id": "doc_2eff5f6087474752fab4d8a71ec832bb9ee1de3e240d5da82c0ea1033006a452",
+      "sha256": "2eff5f6087474752fab4d8a71ec832bb9ee1de3e240d5da82c0ea1033006a452",
+      "page_count": 8,
+      "clauses": 8,
+      "checks": {
+        "sha256_and_id": true,
+        "page_count": true,
+        "pypdfium2_matches_labels": true,
+        "offsets": true,
+        "clauses": true,
+        "metadata": true,
+        "sqlite_provenance": true,
+        "idempotent_reingest": true,
+        "pypdf_matches_labels": true
+      }
+    },
+    {
+      "dataset": "corpus_v1",
+      "fixture_id": "saas_02",
+      "contract_type": "saas",
+      "doc_id": "doc_31cf2aa150290743a69ce77caefae0924c3f5070c7812527bb38797481b7a05e",
+      "sha256": "31cf2aa150290743a69ce77caefae0924c3f5070c7812527bb38797481b7a05e",
+      "page_count": 8,
+      "clauses": 8,
+      "checks": {
+        "sha256_and_id": true,
+        "page_count": true,
+        "pypdfium2_matches_labels": true,
+        "offsets": true,
+        "clauses": true,
+        "metadata": true,
+        "sqlite_provenance": true,
+        "idempotent_reingest": true,
+        "pypdf_matches_labels": true
+      }
+    },
+    {
+      "dataset": "corpus_v1",
+      "fixture_id": "saas_03",
+      "contract_type": "saas",
+      "doc_id": "doc_84d5f1d5193eb93cbcc1718bce6df5f9177138cfb1c3a9252cd999f6c7de6210",
+      "sha256": "84d5f1d5193eb93cbcc1718bce6df5f9177138cfb1c3a9252cd999f6c7de6210",
+      "page_count": 8,
+      "clauses": 8,
+      "checks": {
+        "sha256_and_id": true,
+        "page_count": true,
+        "pypdfium2_matches_labels": true,
+        "offsets": true,
+        "clauses": true,
+        "metadata": true,
+        "sqlite_provenance": true,
+        "idempotent_reingest": true,
+        "pypdf_matches_labels": true
+      }
+    },
+    {
+      "dataset": "corpus_v1",
+      "fixture_id": "employment_01",
+      "contract_type": "employment",
+      "doc_id": "doc_6e3d07c5cb7fcfd58a9463116131b9b0001587404803082261564f23a0c2575a",
+      "sha256": "6e3d07c5cb7fcfd58a9463116131b9b0001587404803082261564f23a0c2575a",
+      "page_count": 7,
+      "clauses": 7,
+      "checks": {
+        "sha256_and_id": true,
+        "page_count": true,
+        "pypdfium2_matches_labels": true,
+        "offsets": true,
+        "clauses": true,
+        "metadata": true,
+        "sqlite_provenance": true,
+        "idempotent_reingest": true,
+        "pypdf_matches_labels": true
+      }
+    },
+    {
+      "dataset": "corpus_v1",
+      "fixture_id": "employment_02",
+      "contract_type": "employment",
+      "doc_id": "doc_08a1341040ec2c97e226c9623f4db207d8416fe9b8e46dafb8edc6c33b17a207",
+      "sha256": "08a1341040ec2c97e226c9623f4db207d8416fe9b8e46dafb8edc6c33b17a207",
+      "page_count": 7,
+      "clauses": 7,
+      "checks": {
+        "sha256_and_id": true,
+        "page_count": true,
+        "pypdfium2_matches_labels": true,
+        "offsets": true,
+        "clauses": true,
+        "metadata": true,
+        "sqlite_provenance": true,
+        "idempotent_reingest": true,
+        "pypdf_matches_labels": true
+      }
+    },
+    {
+      "dataset": "corpus_v1",
+      "fixture_id": "lease_01",
+      "contract_type": "lease",
+      "doc_id": "doc_16263e5fd5cde8febc922942c5cc307b46fc210e61da2add89612d1cbd099042",
+      "sha256": "16263e5fd5cde8febc922942c5cc307b46fc210e61da2add89612d1cbd099042",
+      "page_count": 8,
+      "clauses": 8,
+      "checks": {
+        "sha256_and_id": true,
+        "page_count": true,
+        "pypdfium2_matches_labels": true,
+        "offsets": true,
+        "clauses": true,
+        "metadata": true,
+        "sqlite_provenance": true,
+        "idempotent_reingest": true,
+        "pypdf_matches_labels": true
+      }
+    },
+    {
+      "dataset": "corpus_v1",
+      "fixture_id": "lease_02",
+      "contract_type": "lease",
+      "doc_id": "doc_380c9b804f7511fda2872c93a8d76a37954a250f2b047f139d09ad186c52af2d",
+      "sha256": "380c9b804f7511fda2872c93a8d76a37954a250f2b047f139d09ad186c52af2d",
+      "page_count": 8,
+      "clauses": 8,
+      "checks": {
+        "sha256_and_id": true,
+        "page_count": true,
+        "pypdfium2_matches_labels": true,
+        "offsets": true,
+        "clauses": true,
+        "metadata": true,
+        "sqlite_provenance": true,
+        "idempotent_reingest": true,
+        "pypdf_matches_labels": true
+      }
+    },
+    {
+      "dataset": "golden",
+      "fixture_id": "golden_nda",
+      "contract_type": "nda",
+      "doc_id": "doc_6828aa4ab8a9f608da7be5129746ea0b91197ef32af075e96ee06f4b3f543465",
+      "sha256": "6828aa4ab8a9f608da7be5129746ea0b91197ef32af075e96ee06f4b3f543465",
+      "page_count": 6,
+      "clauses": 6,
+      "checks": {
+        "sha256_and_id": true,
+        "page_count": true,
+        "pypdfium2_matches_labels": true,
+        "offsets": true,
+        "clauses": true,
+        "metadata": true,
+        "sqlite_provenance": true,
+        "idempotent_reingest": true,
+        "pypdf_matches_labels": true
+      }
+    },
+    {
+      "dataset": "golden",
+      "fixture_id": "golden_msa",
+      "contract_type": "msa",
+      "doc_id": "doc_deac7a55c7b81b953cf471c7c34a162ce8d75d85c8295a73197f49308f51389b",
+      "sha256": "deac7a55c7b81b953cf471c7c34a162ce8d75d85c8295a73197f49308f51389b",
+      "page_count": 6,
+      "clauses": 6,
+      "checks": {
+        "sha256_and_id": true,
+        "page_count": true,
+        "pypdfium2_matches_labels": true,
+        "offsets": true,
+        "clauses": true,
+        "metadata": true,
+        "sqlite_provenance": true,
+        "idempotent_reingest": true,
+        "pypdf_matches_labels": true
+      }
+    },
+    {
+      "dataset": "golden",
+      "fixture_id": "golden_saas",
+      "contract_type": "saas",
+      "doc_id": "doc_f36bec3c1921138ee11d91417b8252c82a5de4248d82a73e0d471999c58911c4",
+      "sha256": "f36bec3c1921138ee11d91417b8252c82a5de4248d82a73e0d471999c58911c4",
+      "page_count": 6,
+      "clauses": 6,
+      "checks": {
+        "sha256_and_id": true,
+        "page_count": true,
+        "pypdfium2_matches_labels": true,
+        "offsets": true,
+        "clauses": true,
+        "metadata": true,
+        "sqlite_provenance": true,
+        "idempotent_reingest": true,
+        "pypdf_matches_labels": true
+      }
+    },
+    {
+      "dataset": "golden",
+      "fixture_id": "golden_employment",
+      "contract_type": "employment",
+      "doc_id": "doc_a4889eefde894fe43601dc20207bd7e6a7753f145fa65bbf8a7f236acc8041ba",
+      "sha256": "a4889eefde894fe43601dc20207bd7e6a7753f145fa65bbf8a7f236acc8041ba",
+      "page_count": 6,
+      "clauses": 6,
+      "checks": {
+        "sha256_and_id": true,
+        "page_count": true,
+        "pypdfium2_matches_labels": true,
+        "offsets": true,
+        "clauses": true,
+        "metadata": true,
+        "sqlite_provenance": true,
+        "idempotent_reingest": true,
+        "pypdf_matches_labels": true
+      }
+    },
+    {
+      "dataset": "golden",
+      "fixture_id": "golden_lease",
+      "contract_type": "lease",
+      "doc_id": "doc_7f74ed0ed37345517551ef0056f2832618de5d0cfcc3dc5937fa81f86d1f4f9b",
+      "sha256": "7f74ed0ed37345517551ef0056f2832618de5d0cfcc3dc5937fa81f86d1f4f9b",
+      "page_count": 6,
+      "clauses": 6,
+      "checks": {
+        "sha256_and_id": true,
+        "page_count": true,
+        "pypdfium2_matches_labels": true,
+        "offsets": true,
+        "clauses": true,
+        "metadata": true,
+        "sqlite_provenance": true,
+        "idempotent_reingest": true,
+        "pypdf_matches_labels": true
+      }
+    }
+  ],
+  "discrepancies": [],
+  "issues": [],
+  "all_checks_passed": true
+}

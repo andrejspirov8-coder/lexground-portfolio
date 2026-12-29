@@ -1,0 +1,13 @@
+#!/bin/sh
+# Local LexGround launcher: sync the locked environment once, prepare the
+# default Docker PDF sandbox, and dispatch CLI or bundled demo commands.
+set -eu
+
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+cd "$ROOT"
+
+if [ ! -x .venv/bin/python ]; then
+    uv sync --locked --no-progress >&2
+fi
+
+exec .venv/bin/python -m tools.launch "$@"

@@ -1,0 +1,783 @@
+{
+  "report": "r5_release_candidate",
+  "generated_at": "2026-12-21T06:41:36.876605+00:00",
+  "base_commit": "43c2afe5399fb67e683d0873b16b7a0a0222c598",
+  "source_fingerprint": {
+    "algorithm": "sha256_canonical_json_path_hash_map",
+    "files": [
+      {
+        "path": "pyproject.toml",
+        "sha256": "766b0bf9012360f7cd313d202dc4103dfbe5e3df8c856d56d876b81fe3b3f165"
+      },
+      {
+        "path": "src/lexground/__init__.py",
+        "sha256": "b4292c8471d13b81148d9b23dcfbf9db863cddcb39b4ddd88c5a166cd14280a2"
+      },
+      {
+        "path": "src/lexground/__main__.py",
+        "sha256": "e9d3267ceadb77d4ac22b70e49cf8af267612153868193ce898a6dcc3f81ef3d"
+      },
+      {
+        "path": "src/lexground/analyze/__init__.py",
+        "sha256": "0131db44b29006323ab79f05d9fd52df34e14bd06c8ae995dd92e0b90c9fba36"
+      },
+      {
+        "path": "src/lexground/analyze/context.py",
+        "sha256": "19b2ef11ef14aeb1ae7ef53bbf503f76d7ad270460136da792c95797661574d2"
+      },
+      {
+        "path": "src/lexground/analyze/models.py",
+        "sha256": "cbc68f42f4736ad506bcf45f53bd6fb5f993cf55e8d07f8a12d82e8121726c17"
+      },
+      {
+        "path": "src/lexground/analyze/omlx.py",
+        "sha256": "dee0bde978855735b38c2a1b6d0ba54898f99678071e74153933fed5febcc1dd"
+      },
+      {
+        "path": "src/lexground/analyze/pipeline.py",
+        "sha256": "f63ed32b3b245053759ff83862ad684cff46b25807d298cd97b39f473d84b207"
+      },
+      {
+        "path": "src/lexground/analyze/prompt.py",
+        "sha256": "075f7abd530c11a9c18f97129832f62c72093b78abbe48dd82fc795e1bea0e5b"
+      },
+      {
+        "path": "src/lexground/analyze/provider.py",
+        "sha256": "320d01479a22b0af538cd0a93dd88ac3c36a1d02ad978a0b4e163f5b26f24da0"
+      },
+      {
+        "path": "src/lexground/chunking.py",
+        "sha256": "85d64c64efe4cee1df130149bd434a838f5dacb2a81d35dc2fdc152714ea1163"
+      },
+      {
+        "path": "src/lexground/cli.py",
+        "sha256": "eb61609ff2f8a243a73a2eab8fd027b3d16660d435aa9efa7135d17ebcffc883"
+      },
+      {
+        "path": "src/lexground/config.py",
+        "sha256": "c3aa34ee574ddc78d956a9e0d1b63c48f9ab604ba8cb0b78bd307920e6e38822"
+      },
+      {
+        "path": "src/lexground/embeddings.py",
+        "sha256": "34e068dc505650f9d8740d4ca2d1ff07b7480b73578aee3593a79bbfee66ea00"
+      },
+      {
+        "path": "src/lexground/index/__init__.py",
+        "sha256": "0a1f9a2f2f80518dbf2dfacc519c553f0a8723f06b4c743afa6a10e6b9880672"
+      },
+      {
+        "path": "src/lexground/index/lifecycle.py",
+        "sha256": "9dd57e29b07dc1a1133863f603e1f7a777ef3bb5bafa8853fade4ee89e045fc9"
+      },
+      {
+        "path": "src/lexground/index/qdrant.py",
+        "sha256": "6e7649e696ac60f4732736317bb488f13c18271d124311fd01e1ccca967a23ab"
+      },
+      {
+        "path": "src/lexground/index/vector_index.py",
+        "sha256": "14413fb0343fba82b44a07b77b1c65998260529c09c395f50f85cc696a8f187d"
+      },
+      {
+        "path": "src/lexground/models.py",
+        "sha256": "d253d13eeb33026aafe6d6687efcb655ac538265a719b54170f62fb1952edd11"
+      },
+      {
+        "path": "src/lexground/pdf.py",
+        "sha256": "82cb5abe8ea54ac8544c0ba6dbc20fe47a58d78545f9ab0e0c73685980e56709"
+      },
+      {
+        "path": "src/lexground/pdf_sandbox.py",
+        "sha256": "e90bfd9c1465ba7c3317103d7365cb7114badc835feaedc8126d66e80db1f53a"
+      },
+      {
+        "path": "src/lexground/pdf_subprocess.py",
+        "sha256": "30297b39f21783b72720ccd2b587d37bcd48dbe35225904665ee4d2a062d5210"
+      },
+      {
+        "path": "src/lexground/pdf_worker.py",
+        "sha256": "3cf78e56379e1855b7d98b5d00d37fcb91133a5ee83d0c1cc7a67ecd5e3f8616"
+      },
+      {
+        "path": "src/lexground/retrieval_models.py",
+        "sha256": "e57967f268e3f91422d0ac45e5a23453835bec9b63ba273fd8f844661db22d19"
+      },
+      {
+        "path": "src/lexground/retrieve.py",
+        "sha256": "082ef61de3f9a056cf4456dfd324f9c142c5c88e823875fe6204055d7f7390b7"
+      },
+      {
+        "path": "src/lexground/service.py",
+        "sha256": "563d3f632da3c6b82b4c7fbeaa96a684e4a3f902ba9a06ab2a3dc67c3589cb89"
+      },
+      {
+        "path": "src/lexground/storage.py",
+        "sha256": "bf34aea01188b3c5ab10ba461aa14ee046a7232b60b2dcaec95df944702aa728"
+      },
+      {
+        "path": "src/lexground/verify/__init__.py",
+        "sha256": "eac475d3fbcd7f3cf39ffbde5d7a8ed7de26da1245409ad9374d2c4bb0b20ea1"
+      },
+      {
+        "path": "src/lexground/verify/abstain.py",
+        "sha256": "ecbfa836dcb9eb0e8bac63bc11e80927d4b36da306bde1bd3ae451cb40db53cc"
+      },
+      {
+        "path": "src/lexground/verify/citations.py",
+        "sha256": "cb18a08c97f94010dbde594451d159a82c971a53fd0218573ad10321a91b5ae2"
+      },
+      {
+        "path": "src/lexground/workflow.py",
+        "sha256": "9a1a5d140a85d31ebb239f78be9f3007c6578d18bfdb1e959b658051c54cc18c"
+      },
+      {
+        "path": "src/lexground/workflow_models.py",
+        "sha256": "147c18e301a7b8e040abea96a65b61507edc0951a82761a48ea4ed18cd18f537"
+      },
+      {
+        "path": "src/lexground/workflow_store.py",
+        "sha256": "c4d2222cb42115a572630c44df81ec15515d94fe00203d3079ee09a70c153bdd"
+      },
+      {
+        "path": "tools/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "tools/analysis_metrics.py",
+        "sha256": "95617abd78bc593ba753029a614425c583890038fd3b1df270bfcc766f24386f"
+      },
+      {
+        "path": "tools/audit_dependencies.py",
+        "sha256": "0fc08b5363146cdb3d90dd276a5748f9a73e65194bdd1a3dcc785dd1379a7a2e"
+      },
+      {
+        "path": "tools/audit_pdf_base.py",
+        "sha256": "295dc4e372a2216521d6eaf116ee4ef43b356c1989c75bdd4e20e37dd55c31b7"
+      },
+      {
+        "path": "tools/build_pdf_sandbox.py",
+        "sha256": "ef076ff3413c9ee35c9781a0a0ba9da7839f8c5a751b9145e6faf7d0066c0549"
+      },
+      {
+        "path": "tools/check_licenses.py",
+        "sha256": "8a5168349ad9731ebdc7f6aa3df20d399c5f1a2c253f11bc82f68e03ac007497"
+      },
+      {
+        "path": "tools/eval_analysis.py",
+        "sha256": "ae4e8db511c0d4decbe229cb9eecfdd1fad2fd7bd44e7b7e31d6aae793ddd664"
+      },
+      {
+        "path": "tools/eval_ingest.py",
+        "sha256": "f698f2e23e001e4b3ba7cf86130d446d13b07556437dec0fddfc2873df8bface"
+      },
+      {
+        "path": "tools/eval_omlx.py",
+        "sha256": "a553d8130dc653e551f2068c640774198760fa82154467ee6a3f6e779a3d5e6c"
+      },
+      {
+        "path": "tools/eval_retrieval.py",
+        "sha256": "c8f4d8434e1e69a589971cca53bf86cd8b29cdc84e2e50837c0a3cfe76f7ff09"
+      },
+      {
+        "path": "tools/fingerprint_omlx_model.py",
+        "sha256": "3c8b2eeb26270e5cd8e6afdd2817e3da25ac94605c696c73ebdd5ab477e13e67"
+      },
+      {
+        "path": "tools/gen_analysis_fixtures.py",
+        "sha256": "ccc850be2d9d0685cb024716ee62076db94f7d6e4e4436c3c32ddf2f872176c6"
+      },
+      {
+        "path": "tools/gen_analysis_questions.py",
+        "sha256": "1ae8323e999379538f3334e520e0e4de24ca13990cd5925dff25a6f292bb1428"
+      },
+      {
+        "path": "tools/gen_corpus.py",
+        "sha256": "92efbae50d4894ca0c8893cb8bd2b5b2047a43ac6de38e07f4f9b0e4ea20168d"
+      },
+      {
+        "path": "tools/gen_golden.py",
+        "sha256": "32bc4636f64154c1af51dc8fdb5a8140f3f312d4a19ba345546cc23772deaee4"
+      },
+      {
+        "path": "tools/gen_retrieval_queries.py",
+        "sha256": "97a2aeecbe156398675f920751b37767d62d694b44d7fb832b83a4d76f62b643"
+      },
+      {
+        "path": "tools/pdf_writer.py",
+        "sha256": "b566b368e0104f64b0d11c7b4ad6326e850a9154c1760e008f72768c19a0b319"
+      },
+      {
+        "path": "tools/report_r5.py",
+        "sha256": "633cc6b9c7edde123c514e6d0adc405b122a1f04f20ad0fa2cc0aaa38daa235e"
+      },
+      {
+        "path": "tools/retrieval_metrics.py",
+        "sha256": "5a0039d37ac8e26b17bee3236e859296f2e4829375c075688921b8e5fe84a28f"
+      },
+      {
+        "path": "tools/scan_secrets.py",
+        "sha256": "903b3c3702f345581cf537f4df1b2daf83830942081b2cdbcfa0c0dcda0a2358"
+      },
+      {
+        "path": "tools/verify_opencode.py",
+        "sha256": "8a341504c948a2cd7a343b2d796e63baacd44169252d0081d82a820e5a2a491a"
+      },
+      {
+        "path": "uv.lock",
+        "sha256": "6d3c081029b0d809ebe5034c67183d85c57ac47f359406e6413b43ad099af780"
+      }
+    ],
+    "sha256": "7ab9b2d4a986e75dae2c8253c9430ed2cc79adcca7316f5a786aec4c63e155c5"
+  },
+  "test_source_sha256": {
+    "tests/test_pdf_worker.py": "ce3bc8dfd7001bb08af5f372a6ce3fda5f953d94a32b9491a7c152ac558c4d0c",
+    "tests/test_workflow_process.py": "f4b8a212ee772720f3d7888098063676f1a1ff67f16c9c24d5e1b9f89b7aa1c3"
+  },
+  "uv_lock_sha256": "6d3c081029b0d809ebe5034c67183d85c57ac47f359406e6413b43ad099af780",
+  "frozen_reports_sha256": {
+    "evals/reports/ingestion/r1_ingest.json": "dc19f175ac2fbf825ea2a0ee0fd5d2084e1eaf14a3dcffe2b344d562de7245cd",
+    "evals/reports/retrieval/r2_retrieval.json": "037b5f9874e90266956f123f6485b94ce8bf8bea811002ad7efdbe5939c51728",
+    "evals/reports/analysis/r3_analysis.json": "d7e9dd6d4b8a3ecc8f14bc1bfeaca3b9a90dea64acd4ce9769e0f6f8d0cde0f1",
+    "evals/reports/analysis/r3_omlx_qwen4_dev.json": "81f6dc7cf804fcbd3c31b018a918de97fabae7ff7572ba732a014e0985103180",
+    "evals/reports/security/r5_hardening.json": "34046b4aa6ab542770dc64f1ad465b68e6a0ef0de5bb11383f63455ccedd9b69"
+  },
+  "offline_tests": {
+    "outcomes": {
+      "passed": 331
+    },
+    "r5_targeted_passes": {
+      "test_pdf_worker": 9,
+      "test_workflow_process": 2
+    },
+    "duration_seconds": 41.439,
+    "junit_sha256": "976c6b3a051cc9a659fd1e81c8c39dfe96b6d8af6aaa1f4809bff2d10e6750c5",
+    "full": {
+      "passed": 331,
+      "opt_in_skipped": 2,
+      "elapsed_seconds": 41.45
+    },
+    "ci_selection": {
+      "passed": 331,
+      "deselected": 2,
+      "warnings": [
+        "Pytest reported a temporary-directory cleanup warning during concurrent suites."
+      ]
+    },
+    "commands": [
+      "uv run --no-sync pytest -q",
+      "uv run --no-sync pytest -q -m 'not llm and not e2e and not slow' --junitxml=.venv/r5-release-checks/offline.xml"
+    ]
+  },
+  "ingestion": {
+    "command": "uv run python tools/eval_ingest.py --corpus evals/datasets/corpus_v1 --golden evals/datasets/golden --output .venv/r5-release-checks/r1-final.json",
+    "source_regression_sha256": "966eb5b82257c631eb20ec69fa8daea3d60d502c6d6da0b762233c1f1ef4ff9d",
+    "parser_versions": {
+      "pypdfium2": "5.15.2",
+      "pdfium": "159.0.8149.0@sourcebuild-toolchained",
+      "pypdf": "6.21.4"
+    },
+    "measurements": {
+      "documents_ingested": 17,
+      "pages_ingested": 123,
+      "documents_file_sha256_matched": 17,
+      "documents_sha256_and_id_matched": 17,
+      "documents_page_count_matched": 17,
+      "documents_page_text_matched": 17,
+      "documents_offsets_matched": 17,
+      "documents_parser_metadata_matched": 17,
+      "documents_metadata_matched": 17,
+      "documents_clauses_valid": 17,
+      "sqlite_provenance_checks_passed": 17,
+      "documents_sqlite_provenance_matched": 17,
+      "documents_idempotent_reingest_matched": 17,
+      "documents_pypdf_page_count_matched": 17,
+      "documents_pypdf_matched_labels": 17,
+      "documents_pypdfium2_matched_labels": 17
+    },
+    "discrepancies": [],
+    "issues": []
+  },
+  "retrieval": {
+    "command": "uv run python tools/eval_retrieval.py --corpus evals/datasets/corpus_v1 --golden evals/datasets/golden --queries-dir evals/queries --splits dev,held_out --methods lexical,semantic --top-k 10 --chunk-max-chars 500 --chunk-overlap-chars 80 --ollama-host http://127.0.0.1:11434 --embedding-batch-size 16 --embedding-timeout-seconds 30.0 --embedding-model nomic-embed-text:latest --document-prefix 'search_document: ' --query-prefix 'search_query: ' --output .venv/r5-release-checks/r2-final.json",
+    "source_regression_sha256": "ada30d539ceee46d2d43fee6ddf771d147352f43f2803859b784cf628d4b095e",
+    "config": {
+      "evaluated_splits": [
+        "dev",
+        "held_out"
+      ],
+      "methods_requested": [
+        "lexical",
+        "semantic"
+      ],
+      "top_k": 10,
+      "chunking": {
+        "algorithm_version": "page-window-v1",
+        "max_chars": 500,
+        "overlap_chars": 80,
+        "config_fingerprint": "1021d76e90b3813c46607651375c67c0916ad8699579083159b0a992f63617cb"
+      },
+      "embedding": {
+        "provider": "ollama",
+        "model": "nomic-embed-text:latest",
+        "model_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+        "dimensions": 768,
+        "document_prefix": "search_document: ",
+        "query_prefix": "search_query: ",
+        "truncate": false,
+        "config_fingerprint": "45d09e974815a1df71ffab0f217dff77874528dac807d1412cad5cf75fbdfc23",
+        "batch_size": 16,
+        "timeout_seconds": 30.0,
+        "host": "http://127.0.0.1:11434"
+      },
+      "ollama_host": "http://127.0.0.1:11434",
+      "score_interpretation": "Semantic scores are cosine similarities; lexical scores are negated SQLite FTS5 bm25 values. Neither is a calibrated probability."
+    },
+    "security": {
+      "lexical": {
+        "queries": 80,
+        "returns_total": 638,
+        "cross_doc_leaks": 0,
+        "cross_doc_leak_rate": 0.0,
+        "queries_with_cross_doc_leak": 0,
+        "provenance_failures": 0,
+        "queries_with_provenance_failure": 0,
+        "duplicate_hit_chunks": 0,
+        "response_contract_failures": 0,
+        "retrieval_errors": 0
+      },
+      "semantic": {
+        "queries": 80,
+        "returns_total": 708,
+        "cross_doc_leaks": 0,
+        "cross_doc_leak_rate": 0.0,
+        "queries_with_cross_doc_leak": 0,
+        "provenance_failures": 0,
+        "queries_with_provenance_failure": 0,
+        "duplicate_hit_chunks": 0,
+        "response_contract_failures": 0,
+        "retrieval_errors": 0
+      }
+    },
+    "vectors": {
+      "docs_checked": 17,
+      "collection_dimensions": 768,
+      "dimensions_match": true,
+      "expected_total_points": 187,
+      "actual_total_points": 187,
+      "duplicate_point_errors": 0,
+      "point_set_mismatches": 0,
+      "errors": []
+    },
+    "latency_seconds": {
+      "lexical": {
+        "count": 80,
+        "mean": 0.0029296765904291535,
+        "median": 0.0028455624997150153,
+        "p95": 0.0033470839844085276,
+        "max": 0.006862250040285289
+      },
+      "semantic": {
+        "count": 80,
+        "mean": 0.09681283547542989,
+        "median": 0.09559814599924721,
+        "p95": 0.10894399997778237,
+        "max": 0.1263140409719199
+      }
+    },
+    "semantic_indexing_seconds": 3.174267458030954,
+    "held_out_semantic_recall_at_5": 1.0
+  },
+  "analysis_semantic_correctness": "not_measured",
+  "analysis_live_citation_authenticity": "not_measured",
+  "analysis_live_technical_failures": "not_measured",
+  "git_dirty": true,
+  "additional_sources": [
+    {
+      "path": "tools/pdf-worker.Dockerfile",
+      "sha256": "9ff247fbe9d05edfd711d0b5b60fb6d51ca4e509e8a3af9c0ad23fd9376b2ebd"
+    },
+    {
+      "path": "tools/build_pdf_sandbox.py",
+      "sha256": "ef076ff3413c9ee35c9781a0a0ba9da7839f8c5a751b9145e6faf7d0066c0549"
+    },
+    {
+      "path": "tools/audit_dependencies.py",
+      "sha256": "0fc08b5363146cdb3d90dd276a5748f9a73e65194bdd1a3dcc785dd1379a7a2e"
+    },
+    {
+      "path": "tools/audit_pdf_base.py",
+      "sha256": "295dc4e372a2216521d6eaf116ee4ef43b356c1989c75bdd4e20e37dd55c31b7"
+    },
+    {
+      "path": "tests/test_audit_dependencies.py",
+      "sha256": "d8cad9c48aa765bc9bf0d94bcfe0fe6f27f44b3e0fcdbdc0815c222d1a8a4512"
+    },
+    {
+      "path": "tests/test_pdf_sandbox.py",
+      "sha256": "901616eadf069696f029a647753ab84db4bc96157bbcc329c6808ea91bb7897b"
+    }
+  ],
+  "sandbox": {
+    "docker_server_version": "29.10.2",
+    "host": "macOS 27.2.1 arm64 with Docker Desktop",
+    "base": "python:3.13-slim-trixie@sha256:608ead88b4be5e5f73e861b3fc7cc07076c9565a907051140a252e4d7be36534",
+    "checks": [
+      "non-root and no effective capabilities",
+      "default seccomp and no-new-privileges",
+      "no external route, accessible host sentinel, injected environment, or mounted daemon socket",
+      "read-only root and writable private tmpfs",
+      "effective kernel limits: 512 MiB memory, zero swap, 32 processes",
+      "memory breach, worker watchdog, host deadline, and output bound are enforced",
+      "invalid PDF leaves no partial store, cleanup succeeds, valid retry parses"
+    ],
+    "build_command": "uv run --no-sync python -m tools.build_pdf_sandbox --platform linux/<arch>",
+    "preflight_command": "LEXGROUND_PDF_SANDBOX_IMAGE_ID=<image-id> uv run --no-sync lexground pdf-sandbox-check",
+    "test_command": "R5_PDF_TEST_IMAGE_ID=<image-id> uv run --no-sync pytest -q -m e2e tests/test_pdf_sandbox.py",
+    "images": {
+      "arm64": {
+        "execution": "native_architecture",
+        "preflight": {
+          "mode": "required",
+          "sandbox_ready": true,
+          "backend": "docker",
+          "image_id": "sha256:60d7aad694e83e07e5388d1dfdc6a3d3d16562affd4a9a93babc204146bd8fab",
+          "image_architecture": "arm64",
+          "image_lock_sha256": "6d3c081029b0d809ebe5034c67183d85c57ac47f359406e6413b43ad099af780",
+          "memory_bytes": 536870912,
+          "swap_bytes": 0,
+          "pids_limit": 32,
+          "read_only": true,
+          "network": "none"
+        },
+        "tests_passed": 1,
+        "suite_elapsed_seconds": 4.983,
+        "junit_sha256": "6d76aea7090beed5baefb8a6e2245295d4247acb6bb9079296b78628f4e59c40"
+      },
+      "amd64": {
+        "execution": "emulated_on_apple_silicon",
+        "preflight": {
+          "mode": "required",
+          "sandbox_ready": true,
+          "backend": "docker",
+          "image_id": "sha256:a93380c22cc941987d0440b00bc76391de584a430614402dc532a5d9124352cd",
+          "image_architecture": "amd64",
+          "image_lock_sha256": "6d3c081029b0d809ebe5034c67183d85c57ac47f359406e6413b43ad099af780",
+          "memory_bytes": 536870912,
+          "swap_bytes": 0,
+          "pids_limit": 32,
+          "read_only": true,
+          "network": "none"
+        },
+        "tests_passed": 1,
+        "suite_elapsed_seconds": 5.725,
+        "junit_sha256": "2007fe2c46bc9fe2a45c178968e59fdacf5f15fca7ed22b8f1addcfabea753d8"
+      }
+    },
+    "native_linux_host": "not_executed"
+  },
+  "cli_demonstration": {
+    "command": "uv run --no-sync lexground ingest evals/datasets/corpus_v1/pdfs/nda_01.pdf",
+    "doc_id": "doc_1aa4349aeb4394fa6761f43fce091888ef0c50cbbf94fcc492c267e633041b06",
+    "pages": 6,
+    "parser": {
+      "name": "pypdfium2",
+      "version": "5.15.2",
+      "pdfium_version": "159.0.8149.0@sourcebuild-toolchained"
+    },
+    "source_fixture": "synthetic NDA-01"
+  },
+  "dependency_audits": {
+    "locked_python_command": "uv run --no-sync python -m tools.audit_dependencies",
+    "locked_python": {
+      "uv_version": "0.14.0",
+      "service": "OSV",
+      "scopes": {
+        "project": {
+          "status": "passed",
+          "audited_packages": 65,
+          "vulnerabilities": 0,
+          "adverse_statuses": 0
+        },
+        "pdf-worker": {
+          "status": "passed",
+          "audited_packages": 6,
+          "vulnerabilities": 0,
+          "adverse_statuses": 0
+        }
+      }
+    },
+    "debian_command": "LEXGROUND_PDF_SANDBOX_IMAGE_ID=<image-id> uv run --no-sync python -m tools.audit_pdf_base",
+    "debian": {
+      "arm64": {
+        "status": "findings",
+        "service": "OSV",
+        "ecosystem": "Debian:13",
+        "image_id": "sha256:60d7aad694e83e07e5388d1dfdc6a3d3d16562affd4a9a93babc204146bd8fab",
+        "audited_source_packages": 61,
+        "packages_with_matches": 19,
+        "package_advisory_matches": 99,
+        "summary_sha256": "ae855f03d51fbffd80b87ce2fd06735f4129619e57eee3d0c494da5e11c97c95"
+      },
+      "amd64": {
+        "status": "findings",
+        "service": "OSV",
+        "ecosystem": "Debian:13",
+        "image_id": "sha256:a93380c22cc941987d0440b00bc76391de584a430614402dc532a5d9124352cd",
+        "audited_source_packages": 61,
+        "packages_with_matches": 19,
+        "package_advisory_matches": 99,
+        "summary_sha256": "0a67f014e101eb37a8c6ca8a7b8b0e9fab2f585f29bbc3d207a406a1edbafdd6"
+      }
+    },
+    "pdfium_binary_advisory_assessment": "not_measured",
+    "base_advisory_disposition": "pending_review",
+    "debian_advisories_by_package": [
+      {
+        "package": "acl",
+        "version": "2.3.2-2",
+        "advisory_ids": [
+          "DEBIAN-CVE-2026-54369",
+          "DEBIAN-CVE-2026-54370"
+        ]
+      },
+      {
+        "package": "apt",
+        "version": "3.0.4",
+        "advisory_ids": [
+          "DEBIAN-CVE-2011-3374"
+        ]
+      },
+      {
+        "package": "attr",
+        "version": "1:2.5.2-3",
+        "advisory_ids": [
+          "DEBIAN-CVE-2026-54371"
+        ]
+      },
+      {
+        "package": "bzip2",
+        "version": "1.0.8-6",
+        "advisory_ids": [
+          "DEBIAN-CVE-2026-42250"
+        ]
+      },
+      {
+        "package": "coreutils",
+        "version": "9.7-3",
+        "advisory_ids": [
+          "DEBIAN-CVE-2017-18018",
+          "DEBIAN-CVE-2025-5278",
+          "DEBIAN-CVE-2026-56391",
+          "DEBIAN-CVE-2026-56392"
+        ]
+      },
+      {
+        "package": "dash",
+        "version": "0.5.12-12",
+        "advisory_ids": [
+          "DEBIAN-CVE-2026-102473",
+          "DEBIAN-CVE-2026-102474"
+        ]
+      },
+      {
+        "package": "diffutils",
+        "version": "1:3.10-4",
+        "advisory_ids": [
+          "DEBIAN-CVE-2026-53910"
+        ]
+      },
+      {
+        "package": "dpkg",
+        "version": "1.22.22",
+        "advisory_ids": [
+          "DEBIAN-CVE-2026-91094"
+        ]
+      },
+      {
+        "package": "gcc-14",
+        "version": "14.2.0-19",
+        "advisory_ids": [
+          "DEBIAN-CVE-2026-102010",
+          "DEBIAN-CVE-2026-114690",
+          "DEBIAN-CVE-2026-114691",
+          "DEBIAN-CVE-2026-115455",
+          "DEBIAN-CVE-2026-115456",
+          "DEBIAN-CVE-2026-125709",
+          "DEBIAN-CVE-2026-95619"
+        ]
+      },
+      {
+        "package": "glibc",
+        "version": "2.41-12+deb13u6",
+        "advisory_ids": [
+          "DEBIAN-CVE-2010-4756",
+          "DEBIAN-CVE-2018-20796",
+          "DEBIAN-CVE-2019-1010022",
+          "DEBIAN-CVE-2019-1010023",
+          "DEBIAN-CVE-2019-1010024",
+          "DEBIAN-CVE-2019-1010025",
+          "DEBIAN-CVE-2019-9192",
+          "DEBIAN-CVE-2026-145112",
+          "DEBIAN-CVE-2026-146837",
+          "DEBIAN-CVE-2026-146838",
+          "DEBIAN-CVE-2026-148716"
+        ]
+      },
+      {
+        "package": "ncurses",
+        "version": "6.5+20250216-2",
+        "advisory_ids": [
+          "DEBIAN-CVE-2025-6141",
+          "DEBIAN-CVE-2025-69720"
+        ]
+      },
+      {
+        "package": "openssl",
+        "version": "3.5.10-1~deb13u1",
+        "advisory_ids": [
+          "DEBIAN-CVE-2026-121481",
+          "DEBIAN-CVE-2026-95690"
+        ]
+      },
+      {
+        "package": "pam",
+        "version": "1.7.0-5",
+        "advisory_ids": [
+          "DEBIAN-CVE-2025-8941",
+          "DEBIAN-CVE-2026-137898",
+          "DEBIAN-CVE-2026-54411"
+        ]
+      },
+      {
+        "package": "perl",
+        "version": "5.40.1-6+deb13u1",
+        "advisory_ids": [
+          "DEBIAN-CVE-2011-4116",
+          "DEBIAN-CVE-2026-139841",
+          "DEBIAN-CVE-2026-139842",
+          "DEBIAN-CVE-2026-139843",
+          "DEBIAN-CVE-2026-139845",
+          "DEBIAN-CVE-2026-148636",
+          "DEBIAN-CVE-2026-151128",
+          "DEBIAN-CVE-2026-151129",
+          "DEBIAN-CVE-2026-15534",
+          "DEBIAN-CVE-2026-40558",
+          "DEBIAN-CVE-2026-82560",
+          "DEBIAN-CVE-2026-9538"
+        ]
+      },
+      {
+        "package": "shadow",
+        "version": "1:4.17.5-0+deb13u1",
+        "advisory_ids": [
+          "DEBIAN-CVE-2007-5686",
+          "DEBIAN-CVE-2024-56433"
+        ]
+      },
+      {
+        "package": "sqlite3",
+        "version": "3.46.1-7+deb13u2",
+        "advisory_ids": [
+          "DEBIAN-CVE-2021-45346",
+          "DEBIAN-CVE-2025-70873",
+          "DEBIAN-CVE-2026-119371",
+          "DEBIAN-CVE-2026-119372",
+          "DEBIAN-CVE-2026-119373",
+          "DEBIAN-CVE-2026-119374",
+          "DEBIAN-CVE-2026-119375",
+          "DEBIAN-CVE-2026-119376",
+          "DEBIAN-CVE-2026-119377",
+          "DEBIAN-CVE-2026-119378",
+          "DEBIAN-CVE-2026-119379",
+          "DEBIAN-CVE-2026-119586",
+          "DEBIAN-CVE-2026-119591",
+          "DEBIAN-CVE-2026-145576",
+          "DEBIAN-CVE-2026-145577",
+          "DEBIAN-CVE-2026-152923",
+          "DEBIAN-CVE-2026-154739",
+          "DEBIAN-CVE-2026-154740",
+          "DEBIAN-CVE-2026-154741",
+          "DEBIAN-CVE-2026-154742",
+          "DEBIAN-CVE-2026-156327",
+          "DEBIAN-CVE-2026-156328",
+          "DEBIAN-CVE-2026-156329",
+          "DEBIAN-CVE-2026-156330",
+          "DEBIAN-CVE-2026-156331",
+          "DEBIAN-CVE-2026-156332",
+          "DEBIAN-CVE-2026-156333",
+          "DEBIAN-CVE-2026-156334",
+          "DEBIAN-CVE-2026-156335",
+          "DEBIAN-CVE-2026-50812",
+          "DEBIAN-CVE-2026-50813"
+        ]
+      },
+      {
+        "package": "systemd",
+        "version": "257.13-1~deb13u1",
+        "advisory_ids": [
+          "DEBIAN-CVE-2013-4392",
+          "DEBIAN-CVE-2023-31437",
+          "DEBIAN-CVE-2023-31438",
+          "DEBIAN-CVE-2023-31439",
+          "DEBIAN-CVE-2026-15059",
+          "DEBIAN-CVE-2026-16742"
+        ]
+      },
+      {
+        "package": "tar",
+        "version": "1.35+dfsg-3.1",
+        "advisory_ids": [
+          "DEBIAN-CVE-2005-2541",
+          "DEBIAN-CVE-2026-18477",
+          "DEBIAN-CVE-2026-18508",
+          "DEBIAN-CVE-2026-5704"
+        ]
+      },
+      {
+        "package": "util-linux",
+        "version": "2.41.5-0+deb13u1",
+        "advisory_ids": [
+          "DEBIAN-CVE-2022-0563",
+          "DEBIAN-CVE-2026-3184",
+          "DEBIAN-CVE-2026-76642",
+          "DEBIAN-CVE-2026-78408",
+          "DEBIAN-CVE-2026-78409",
+          "DEBIAN-CVE-2026-78410"
+        ]
+      }
+    ],
+    "pdfium_binary_identity": {
+      "observed_version": "159.0.8149.0@sourcebuild-toolchained",
+      "upstream_branch": "https://pdfium.googlesource.com/pdfium.git/+/refs/heads/chromium/8149",
+      "upstream_security_reference": "https://www.chromium.org/Home/chromium-security/pdfium-security/",
+      "coverage": "Version and upstream branch identified. Complete binary advisory mapping not measured."
+    }
+  },
+  "quality_gates": {
+    "uv lock --check": "passed",
+    "uv sync --locked": "passed",
+    "uv run --no-sync ruff check .": "passed",
+    "uv run --no-sync ruff format --check .": "passed",
+    "uv run --no-sync mypy": "passed",
+    "uv run --no-sync python tools/scan_secrets.py": "passed",
+    "uv run --no-sync python tools/check_licenses.py": "passed",
+    "uv run --no-sync python tools/verify_opencode.py": "passed",
+    "git diff --check": "passed",
+    "gitleaks dir . --no-banner --redact=100 --config .gitleaks.toml (candidate snapshot)": "passed"
+  },
+  "independent_review": {
+    "reviewed": true,
+    "findings_addressed": [
+      "preserve redacted config-check compatibility",
+      "exercise PDFium and the strict response protocol in readiness",
+      "redact setup failures, bound detached parsing, and fail closed on uncertain cleanup",
+      "classify a deadline exhausted before Docker creation as a timeout",
+      "describe the lock label as build provenance and distinguish emulated AMD64"
+    ]
+  },
+  "release_gates_remaining": [
+    "native Linux sandbox check",
+    "Debian base advisory disposition and native PDFium advisory assessment",
+    "protected GitHub Actions audit change approval and remote execution",
+    "R5 acceptance and separate local commit authorization"
+  ]
+}

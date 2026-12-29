@@ -1,0 +1,1539 @@
+{
+  "report": "r5_acceptance_candidate",
+  "status": "accepted_locally_final_commit_authorized",
+  "generated_at": "2026-12-22T02:09:28.971828+00:00",
+  "base_commit": "43c2afe5399fb67e683d0873b16b7a0a0222c598",
+  "prior_evidence": [
+    {
+      "path": "evals/reports/security/r5_release.json",
+      "sha256": "11cfe703d2f3767d40359dd856a4caab9f5870ca123e329cf7ba3a62026f5550"
+    },
+    {
+      "path": "evals/reports/security/r5_advisory_review.json",
+      "sha256": "afdea7d27634f7a0e10db062ca9ad276b6a64ca836d5d743c81f037f8adcf2a6"
+    }
+  ],
+  "frozen_reports_sha256": {
+    "evals/reports/ingestion/r1_ingest.json": "dc19f175ac2fbf825ea2a0ee0fd5d2084e1eaf14a3dcffe2b344d562de7245cd",
+    "evals/reports/retrieval/r2_retrieval.json": "037b5f9874e90266956f123f6485b94ce8bf8bea811002ad7efdbe5939c51728",
+    "evals/reports/analysis/r3_analysis.json": "d7e9dd6d4b8a3ecc8f14bc1bfeaca3b9a90dea64acd4ce9769e0f6f8d0cde0f1",
+    "evals/reports/analysis/r3_omlx_qwen4_dev.json": "81f6dc7cf804fcbd3c31b018a918de97fabae7ff7572ba732a014e0985103180",
+    "evals/reports/security/r5_hardening.json": "34046b4aa6ab542770dc64f1ad465b68e6a0ef0de5bb11383f63455ccedd9b69"
+  },
+  "upgrade": {
+    "package": "pypdfium2",
+    "from_version": "5.15.2",
+    "to_version": "5.16.0",
+    "lock_only_package_change_verified": true,
+    "previous_lock_sha256": "6d3c081029b0d809ebe5034c67183d85c57ac47f359406e6413b43ad099af780",
+    "lock_sha256": "6f1aaa83fccb00c7c33b89cadc62544903f3391fe5472c64e5f654b333290f80",
+    "base_image": "python:3.13-slim-trixie@sha256:608ead88b4be5e5f73e861b3fc7cc07076c9565a907051140a252e4d7be36534",
+    "source_fingerprint": {
+      "algorithm": "sha256_canonical_json_path_hash_map",
+      "files": [
+        {
+          "path": "pyproject.toml",
+          "sha256": "766b0bf9012360f7cd313d202dc4103dfbe5e3df8c856d56d876b81fe3b3f165"
+        },
+        {
+          "path": "src/lexground/__init__.py",
+          "sha256": "b4292c8471d13b81148d9b23dcfbf9db863cddcb39b4ddd88c5a166cd14280a2"
+        },
+        {
+          "path": "src/lexground/__main__.py",
+          "sha256": "e9d3267ceadb77d4ac22b70e49cf8af267612153868193ce898a6dcc3f81ef3d"
+        },
+        {
+          "path": "src/lexground/analyze/__init__.py",
+          "sha256": "0131db44b29006323ab79f05d9fd52df34e14bd06c8ae995dd92e0b90c9fba36"
+        },
+        {
+          "path": "src/lexground/analyze/context.py",
+          "sha256": "19b2ef11ef14aeb1ae7ef53bbf503f76d7ad270460136da792c95797661574d2"
+        },
+        {
+          "path": "src/lexground/analyze/models.py",
+          "sha256": "cbc68f42f4736ad506bcf45f53bd6fb5f993cf55e8d07f8a12d82e8121726c17"
+        },
+        {
+          "path": "src/lexground/analyze/omlx.py",
+          "sha256": "dee0bde978855735b38c2a1b6d0ba54898f99678071e74153933fed5febcc1dd"
+        },
+        {
+          "path": "src/lexground/analyze/pipeline.py",
+          "sha256": "f63ed32b3b245053759ff83862ad684cff46b25807d298cd97b39f473d84b207"
+        },
+        {
+          "path": "src/lexground/analyze/prompt.py",
+          "sha256": "075f7abd530c11a9c18f97129832f62c72093b78abbe48dd82fc795e1bea0e5b"
+        },
+        {
+          "path": "src/lexground/analyze/provider.py",
+          "sha256": "320d01479a22b0af538cd0a93dd88ac3c36a1d02ad978a0b4e163f5b26f24da0"
+        },
+        {
+          "path": "src/lexground/chunking.py",
+          "sha256": "85d64c64efe4cee1df130149bd434a838f5dacb2a81d35dc2fdc152714ea1163"
+        },
+        {
+          "path": "src/lexground/cli.py",
+          "sha256": "eb61609ff2f8a243a73a2eab8fd027b3d16660d435aa9efa7135d17ebcffc883"
+        },
+        {
+          "path": "src/lexground/config.py",
+          "sha256": "c3aa34ee574ddc78d956a9e0d1b63c48f9ab604ba8cb0b78bd307920e6e38822"
+        },
+        {
+          "path": "src/lexground/embeddings.py",
+          "sha256": "34e068dc505650f9d8740d4ca2d1ff07b7480b73578aee3593a79bbfee66ea00"
+        },
+        {
+          "path": "src/lexground/index/__init__.py",
+          "sha256": "0a1f9a2f2f80518dbf2dfacc519c553f0a8723f06b4c743afa6a10e6b9880672"
+        },
+        {
+          "path": "src/lexground/index/lifecycle.py",
+          "sha256": "9dd57e29b07dc1a1133863f603e1f7a777ef3bb5bafa8853fade4ee89e045fc9"
+        },
+        {
+          "path": "src/lexground/index/qdrant.py",
+          "sha256": "6e7649e696ac60f4732736317bb488f13c18271d124311fd01e1ccca967a23ab"
+        },
+        {
+          "path": "src/lexground/index/vector_index.py",
+          "sha256": "14413fb0343fba82b44a07b77b1c65998260529c09c395f50f85cc696a8f187d"
+        },
+        {
+          "path": "src/lexground/models.py",
+          "sha256": "d253d13eeb33026aafe6d6687efcb655ac538265a719b54170f62fb1952edd11"
+        },
+        {
+          "path": "src/lexground/pdf.py",
+          "sha256": "82cb5abe8ea54ac8544c0ba6dbc20fe47a58d78545f9ab0e0c73685980e56709"
+        },
+        {
+          "path": "src/lexground/pdf_sandbox.py",
+          "sha256": "e90bfd9c1465ba7c3317103d7365cb7114badc835feaedc8126d66e80db1f53a"
+        },
+        {
+          "path": "src/lexground/pdf_subprocess.py",
+          "sha256": "30297b39f21783b72720ccd2b587d37bcd48dbe35225904665ee4d2a062d5210"
+        },
+        {
+          "path": "src/lexground/pdf_worker.py",
+          "sha256": "3cf78e56379e1855b7d98b5d00d37fcb91133a5ee83d0c1cc7a67ecd5e3f8616"
+        },
+        {
+          "path": "src/lexground/retrieval_models.py",
+          "sha256": "e57967f268e3f91422d0ac45e5a23453835bec9b63ba273fd8f844661db22d19"
+        },
+        {
+          "path": "src/lexground/retrieve.py",
+          "sha256": "082ef61de3f9a056cf4456dfd324f9c142c5c88e823875fe6204055d7f7390b7"
+        },
+        {
+          "path": "src/lexground/service.py",
+          "sha256": "563d3f632da3c6b82b4c7fbeaa96a684e4a3f902ba9a06ab2a3dc67c3589cb89"
+        },
+        {
+          "path": "src/lexground/storage.py",
+          "sha256": "bf34aea01188b3c5ab10ba461aa14ee046a7232b60b2dcaec95df944702aa728"
+        },
+        {
+          "path": "src/lexground/verify/__init__.py",
+          "sha256": "eac475d3fbcd7f3cf39ffbde5d7a8ed7de26da1245409ad9374d2c4bb0b20ea1"
+        },
+        {
+          "path": "src/lexground/verify/abstain.py",
+          "sha256": "ecbfa836dcb9eb0e8bac63bc11e80927d4b36da306bde1bd3ae451cb40db53cc"
+        },
+        {
+          "path": "src/lexground/verify/citations.py",
+          "sha256": "cb18a08c97f94010dbde594451d159a82c971a53fd0218573ad10321a91b5ae2"
+        },
+        {
+          "path": "src/lexground/workflow.py",
+          "sha256": "9a1a5d140a85d31ebb239f78be9f3007c6578d18bfdb1e959b658051c54cc18c"
+        },
+        {
+          "path": "src/lexground/workflow_models.py",
+          "sha256": "147c18e301a7b8e040abea96a65b61507edc0951a82761a48ea4ed18cd18f537"
+        },
+        {
+          "path": "src/lexground/workflow_store.py",
+          "sha256": "c4d2222cb42115a572630c44df81ec15515d94fe00203d3079ee09a70c153bdd"
+        },
+        {
+          "path": "tools/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "tools/analysis_metrics.py",
+          "sha256": "95617abd78bc593ba753029a614425c583890038fd3b1df270bfcc766f24386f"
+        },
+        {
+          "path": "tools/audit_dependencies.py",
+          "sha256": "0fc08b5363146cdb3d90dd276a5748f9a73e65194bdd1a3dcc785dd1379a7a2e"
+        },
+        {
+          "path": "tools/audit_pdf_base.py",
+          "sha256": "d641295a2cbdd9c93381c4381410d66baec8aadd47b0eab93ba5fd9745ec06a3"
+        },
+        {
+          "path": "tools/build_pdf_sandbox.py",
+          "sha256": "ef076ff3413c9ee35c9781a0a0ba9da7839f8c5a751b9145e6faf7d0066c0549"
+        },
+        {
+          "path": "tools/check_licenses.py",
+          "sha256": "8a5168349ad9731ebdc7f6aa3df20d399c5f1a2c253f11bc82f68e03ac007497"
+        },
+        {
+          "path": "tools/demo.py",
+          "sha256": "82f165a6dabbb4cdbef029214a5492993ecd1809956c42a4f6b86109853cfbf1"
+        },
+        {
+          "path": "tools/eval_analysis.py",
+          "sha256": "ae4e8db511c0d4decbe229cb9eecfdd1fad2fd7bd44e7b7e31d6aae793ddd664"
+        },
+        {
+          "path": "tools/eval_ingest.py",
+          "sha256": "f698f2e23e001e4b3ba7cf86130d446d13b07556437dec0fddfc2873df8bface"
+        },
+        {
+          "path": "tools/eval_omlx.py",
+          "sha256": "a553d8130dc653e551f2068c640774198760fa82154467ee6a3f6e779a3d5e6c"
+        },
+        {
+          "path": "tools/eval_retrieval.py",
+          "sha256": "c8f4d8434e1e69a589971cca53bf86cd8b29cdc84e2e50837c0a3cfe76f7ff09"
+        },
+        {
+          "path": "tools/fingerprint_omlx_model.py",
+          "sha256": "3c8b2eeb26270e5cd8e6afdd2817e3da25ac94605c696c73ebdd5ab477e13e67"
+        },
+        {
+          "path": "tools/gen_analysis_fixtures.py",
+          "sha256": "ccc850be2d9d0685cb024716ee62076db94f7d6e4e4436c3c32ddf2f872176c6"
+        },
+        {
+          "path": "tools/gen_analysis_questions.py",
+          "sha256": "1ae8323e999379538f3334e520e0e4de24ca13990cd5925dff25a6f292bb1428"
+        },
+        {
+          "path": "tools/gen_corpus.py",
+          "sha256": "92efbae50d4894ca0c8893cb8bd2b5b2047a43ac6de38e07f4f9b0e4ea20168d"
+        },
+        {
+          "path": "tools/gen_golden.py",
+          "sha256": "32bc4636f64154c1af51dc8fdb5a8140f3f312d4a19ba345546cc23772deaee4"
+        },
+        {
+          "path": "tools/gen_retrieval_queries.py",
+          "sha256": "97a2aeecbe156398675f920751b37767d62d694b44d7fb832b83a4d76f62b643"
+        },
+        {
+          "path": "tools/launch.py",
+          "sha256": "c4bf51180eea14b512e8a92a127ae60d97e0ef153825e6b2b6c232d74c0b0ec3"
+        },
+        {
+          "path": "tools/pdf_writer.py",
+          "sha256": "b566b368e0104f64b0d11c7b4ad6326e850a9154c1760e008f72768c19a0b319"
+        },
+        {
+          "path": "tools/report_r5.py",
+          "sha256": "633cc6b9c7edde123c514e6d0adc405b122a1f04f20ad0fa2cc0aaa38daa235e"
+        },
+        {
+          "path": "tools/retrieval_metrics.py",
+          "sha256": "5a0039d37ac8e26b17bee3236e859296f2e4829375c075688921b8e5fe84a28f"
+        },
+        {
+          "path": "tools/scan_secrets.py",
+          "sha256": "903b3c3702f345581cf537f4df1b2daf83830942081b2cdbcfa0c0dcda0a2358"
+        },
+        {
+          "path": "tools/verify_clean_install.py",
+          "sha256": "0f9c77b7de7c747d1518e13db51c88ff6e54c367e3c0cdbd3e09a15bd9244013"
+        },
+        {
+          "path": "tools/verify_opencode.py",
+          "sha256": "8a341504c948a2cd7a343b2d796e63baacd44169252d0081d82a820e5a2a491a"
+        },
+        {
+          "path": "tools/verify_package_contents.py",
+          "sha256": "4740164e09a1cc42392f187635e143690e171513ca228ac673c7c637a4e9cae0"
+        },
+        {
+          "path": "tools/verify_r5_native_linux.py",
+          "sha256": "3c4e204258392806180d5ef75cad46415959f5100f01f618b2334556bcdc6889"
+        },
+        {
+          "path": "uv.lock",
+          "sha256": "6f1aaa83fccb00c7c33b89cadc62544903f3391fe5472c64e5f654b333290f80"
+        }
+      ],
+      "sha256": "93f459ff9f9f3d0a5a61455451cd513a8bfb293c0789cf254e4dd92204c85c55"
+    }
+  },
+  "local_docker": {
+    "host": "Darwin",
+    "architecture": "arm64",
+    "engine": "29.10.2",
+    "images": {
+      "arm64": {
+        "wheel_release": "5.16.0",
+        "source": {
+          "major": 161,
+          "minor": 0,
+          "build": 8216,
+          "patch": 0,
+          "n_commits": 0,
+          "hash": "g5f9b5daac01fad24c0d6604d120922ce10a7b910",
+          "origin": "sourcebuild-toolchained",
+          "flags": []
+        },
+        "libraries_sha256": {
+          "libpdfium.so": "3d49b1f6b424a03b8bde5a467172d27f5750551ceafe6ff9e9d104cea3e8603c"
+        },
+        "image_id": "sha256:aec8c08b6ed2b32c999958622ce26c36969ed2c768585d514c38a04f4f2ed598",
+        "wheel": {
+          "url": "https://files.pythonhosted.org/packages/40/26/c1983631a34b24cef15ac1176300e0d2fad4f4de18501c6396e80fdf57fe/pypdfium2-5.16.0-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+          "hash": "sha256:eed3dcd8ca89a4333ba55900ff3ffa69489a09baf36a508828754b1f913134a9",
+          "size": 3972955,
+          "upload-time": "2026-12-21T18:23:26.199Z"
+        },
+        "runtime": "Apple Silicon Docker Desktop",
+        "preflight": {
+          "mode": "required",
+          "sandbox_ready": true,
+          "backend": "docker",
+          "image_id": "sha256:aec8c08b6ed2b32c999958622ce26c36969ed2c768585d514c38a04f4f2ed598",
+          "image_architecture": "arm64",
+          "image_lock_sha256": "6f1aaa83fccb00c7c33b89cadc62544903f3391fe5472c64e5f654b333290f80",
+          "memory_bytes": 536870912,
+          "swap_bytes": 0,
+          "pids_limit": 32,
+          "read_only": true,
+          "network": "none"
+        },
+        "sandbox_test": {
+          "passed": 1,
+          "skipped": 0,
+          "elapsed_seconds": 5.139,
+          "sha256": "9184edf437adcb77841d9ba21f221c0c4560a29e98c06ca17b3a3a415450a72b"
+        },
+        "osv_sha256": "ab4b633e645691de16dabe327bcf9f729a6580dabe0a9f149f0038b7141be291",
+        "binary_packages_by_matched_source": {
+          "acl": [
+            {
+              "name": "libacl1",
+              "version": "2.3.2-2+b1"
+            }
+          ],
+          "apt": [
+            {
+              "name": "apt",
+              "version": "3.0.4"
+            },
+            {
+              "name": "libapt-pkg7.0",
+              "version": "3.0.4"
+            }
+          ],
+          "attr": [
+            {
+              "name": "libattr1",
+              "version": "1:2.5.2-3"
+            }
+          ],
+          "bzip2": [
+            {
+              "name": "libbz2-1.0",
+              "version": "1.0.8-6"
+            }
+          ],
+          "coreutils": [
+            {
+              "name": "coreutils",
+              "version": "9.7-3"
+            }
+          ],
+          "dash": [
+            {
+              "name": "dash",
+              "version": "0.5.12-12"
+            }
+          ],
+          "diffutils": [
+            {
+              "name": "diffutils",
+              "version": "1:3.10-4"
+            }
+          ],
+          "dpkg": [
+            {
+              "name": "dpkg",
+              "version": "1.22.22"
+            }
+          ],
+          "gcc-14": [
+            {
+              "name": "gcc-14-base",
+              "version": "14.2.0-19"
+            },
+            {
+              "name": "libgcc-s1",
+              "version": "14.2.0-19"
+            },
+            {
+              "name": "libstdc++6",
+              "version": "14.2.0-19"
+            }
+          ],
+          "glibc": [
+            {
+              "name": "libc-bin",
+              "version": "2.41-12+deb13u6"
+            },
+            {
+              "name": "libc6",
+              "version": "2.41-12+deb13u6"
+            }
+          ],
+          "ncurses": [
+            {
+              "name": "libncursesw6",
+              "version": "6.5+20250216-2"
+            },
+            {
+              "name": "libtinfo6",
+              "version": "6.5+20250216-2"
+            },
+            {
+              "name": "ncurses-base",
+              "version": "6.5+20250216-2"
+            },
+            {
+              "name": "ncurses-bin",
+              "version": "6.5+20250216-2"
+            }
+          ],
+          "openssl": [
+            {
+              "name": "libssl3t64",
+              "version": "3.5.10-1~deb13u1"
+            },
+            {
+              "name": "openssl",
+              "version": "3.5.10-1~deb13u1"
+            },
+            {
+              "name": "openssl-provider-legacy",
+              "version": "3.5.10-1~deb13u1"
+            }
+          ],
+          "pam": [
+            {
+              "name": "libpam-modules",
+              "version": "1.7.0-5"
+            },
+            {
+              "name": "libpam-modules-bin",
+              "version": "1.7.0-5"
+            },
+            {
+              "name": "libpam-runtime",
+              "version": "1.7.0-5"
+            },
+            {
+              "name": "libpam0g",
+              "version": "1.7.0-5"
+            }
+          ],
+          "perl": [
+            {
+              "name": "perl-base",
+              "version": "5.40.1-6+deb13u1"
+            }
+          ],
+          "shadow": [
+            {
+              "name": "login.defs",
+              "version": "1:4.17.5-0+deb13u1"
+            },
+            {
+              "name": "passwd",
+              "version": "1:4.17.5-0+deb13u1"
+            }
+          ],
+          "sqlite3": [
+            {
+              "name": "libsqlite3-0",
+              "version": "3.46.1-7+deb13u2"
+            }
+          ],
+          "systemd": [
+            {
+              "name": "libsystemd0",
+              "version": "257.13-1~deb13u1"
+            },
+            {
+              "name": "libudev1",
+              "version": "257.13-1~deb13u1"
+            }
+          ],
+          "tar": [
+            {
+              "name": "tar",
+              "version": "1.35+dfsg-3.1"
+            }
+          ],
+          "util-linux": [
+            {
+              "name": "bsdutils",
+              "version": "1:2.41.5-0+deb13u1"
+            },
+            {
+              "name": "libblkid1",
+              "version": "2.41.5-0+deb13u1"
+            },
+            {
+              "name": "liblastlog2-2",
+              "version": "2.41.5-0+deb13u1"
+            },
+            {
+              "name": "libmount1",
+              "version": "2.41.5-0+deb13u1"
+            },
+            {
+              "name": "libsmartcols1",
+              "version": "2.41.5-0+deb13u1"
+            },
+            {
+              "name": "libuuid1",
+              "version": "2.41.5-0+deb13u1"
+            },
+            {
+              "name": "login",
+              "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
+            },
+            {
+              "name": "mount",
+              "version": "2.41.5-0+deb13u1"
+            },
+            {
+              "name": "util-linux",
+              "version": "2.41.5-0+deb13u1"
+            }
+          ]
+        }
+      },
+      "amd64": {
+        "wheel_release": "5.16.0",
+        "source": {
+          "major": 161,
+          "minor": 0,
+          "build": 8216,
+          "patch": 0,
+          "n_commits": 0,
+          "hash": "g5f9b5daac01fad24c0d6604d120922ce10a7b910",
+          "origin": "sourcebuild-toolchained",
+          "flags": []
+        },
+        "libraries_sha256": {
+          "libpdfium.so": "4c90e31276e9a7121ebe4c2a36b24d24cc18fea30ea1012e42e4e07ba138a2b0"
+        },
+        "image_id": "sha256:419e04d7e396a6ef3e3399c15ee220a9a553c695299d66fd9304cd653d8d14a0",
+        "wheel": {
+          "url": "https://files.pythonhosted.org/packages/20/28/d021e6719da9ebceb75703cf14f7a497aca52e6540061cee6c3194108fd5/pypdfium2-5.16.0-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+          "hash": "sha256:0e3db86fab2a61f32fee081bad893fd7935bf2ff48f1dadd4d38d53d27058e75",
+          "size": 4119012,
+          "upload-time": "2026-12-21T18:23:32.828Z"
+        },
+        "runtime": "AMD64 emulated on Apple Silicon Docker Desktop",
+        "preflight": {
+          "mode": "required",
+          "sandbox_ready": true,
+          "backend": "docker",
+          "image_id": "sha256:419e04d7e396a6ef3e3399c15ee220a9a553c695299d66fd9304cd653d8d14a0",
+          "image_architecture": "amd64",
+          "image_lock_sha256": "6f1aaa83fccb00c7c33b89cadc62544903f3391fe5472c64e5f654b333290f80",
+          "memory_bytes": 536870912,
+          "swap_bytes": 0,
+          "pids_limit": 32,
+          "read_only": true,
+          "network": "none"
+        },
+        "sandbox_test": {
+          "passed": 1,
+          "skipped": 0,
+          "elapsed_seconds": 5.859,
+          "sha256": "4b7ad22592d9bc62b38df1871a276a0222474e46b32caa23561dcc7d6a852838"
+        },
+        "osv_sha256": "6b420bc9f9d827a341e28c78dc1da614c950fc483d86fd9f0c646e55a902f708",
+        "binary_packages_by_matched_source": {
+          "acl": [
+            {
+              "name": "libacl1",
+              "version": "2.3.2-2+b1"
+            }
+          ],
+          "apt": [
+            {
+              "name": "apt",
+              "version": "3.0.4"
+            },
+            {
+              "name": "libapt-pkg7.0",
+              "version": "3.0.4"
+            }
+          ],
+          "attr": [
+            {
+              "name": "libattr1",
+              "version": "1:2.5.2-3"
+            }
+          ],
+          "bzip2": [
+            {
+              "name": "libbz2-1.0",
+              "version": "1.0.8-6"
+            }
+          ],
+          "coreutils": [
+            {
+              "name": "coreutils",
+              "version": "9.7-3"
+            }
+          ],
+          "dash": [
+            {
+              "name": "dash",
+              "version": "0.5.12-12"
+            }
+          ],
+          "diffutils": [
+            {
+              "name": "diffutils",
+              "version": "1:3.10-4"
+            }
+          ],
+          "dpkg": [
+            {
+              "name": "dpkg",
+              "version": "1.22.22"
+            }
+          ],
+          "gcc-14": [
+            {
+              "name": "gcc-14-base",
+              "version": "14.2.0-19"
+            },
+            {
+              "name": "libgcc-s1",
+              "version": "14.2.0-19"
+            },
+            {
+              "name": "libstdc++6",
+              "version": "14.2.0-19"
+            }
+          ],
+          "glibc": [
+            {
+              "name": "libc-bin",
+              "version": "2.41-12+deb13u6"
+            },
+            {
+              "name": "libc6",
+              "version": "2.41-12+deb13u6"
+            }
+          ],
+          "ncurses": [
+            {
+              "name": "libncursesw6",
+              "version": "6.5+20250216-2"
+            },
+            {
+              "name": "libtinfo6",
+              "version": "6.5+20250216-2"
+            },
+            {
+              "name": "ncurses-base",
+              "version": "6.5+20250216-2"
+            },
+            {
+              "name": "ncurses-bin",
+              "version": "6.5+20250216-2"
+            }
+          ],
+          "openssl": [
+            {
+              "name": "libssl3t64",
+              "version": "3.5.10-1~deb13u1"
+            },
+            {
+              "name": "openssl",
+              "version": "3.5.10-1~deb13u1"
+            },
+            {
+              "name": "openssl-provider-legacy",
+              "version": "3.5.10-1~deb13u1"
+            }
+          ],
+          "pam": [
+            {
+              "name": "libpam-modules",
+              "version": "1.7.0-5"
+            },
+            {
+              "name": "libpam-modules-bin",
+              "version": "1.7.0-5"
+            },
+            {
+              "name": "libpam-runtime",
+              "version": "1.7.0-5"
+            },
+            {
+              "name": "libpam0g",
+              "version": "1.7.0-5"
+            }
+          ],
+          "perl": [
+            {
+              "name": "perl-base",
+              "version": "5.40.1-6+deb13u1"
+            }
+          ],
+          "shadow": [
+            {
+              "name": "login.defs",
+              "version": "1:4.17.5-0+deb13u1"
+            },
+            {
+              "name": "passwd",
+              "version": "1:4.17.5-0+deb13u1"
+            }
+          ],
+          "sqlite3": [
+            {
+              "name": "libsqlite3-0",
+              "version": "3.46.1-7+deb13u2"
+            }
+          ],
+          "systemd": [
+            {
+              "name": "libsystemd0",
+              "version": "257.13-1~deb13u1"
+            },
+            {
+              "name": "libudev1",
+              "version": "257.13-1~deb13u1"
+            }
+          ],
+          "tar": [
+            {
+              "name": "tar",
+              "version": "1.35+dfsg-3.1"
+            }
+          ],
+          "util-linux": [
+            {
+              "name": "bsdutils",
+              "version": "1:2.41.5-0+deb13u1"
+            },
+            {
+              "name": "libblkid1",
+              "version": "2.41.5-0+deb13u1"
+            },
+            {
+              "name": "liblastlog2-2",
+              "version": "2.41.5-0+deb13u1"
+            },
+            {
+              "name": "libmount1",
+              "version": "2.41.5-0+deb13u1"
+            },
+            {
+              "name": "libsmartcols1",
+              "version": "2.41.5-0+deb13u1"
+            },
+            {
+              "name": "libuuid1",
+              "version": "2.41.5-0+deb13u1"
+            },
+            {
+              "name": "login",
+              "version": "1:4.16.0-2+really2.41.5-0+deb13u1"
+            },
+            {
+              "name": "mount",
+              "version": "2.41.5-0+deb13u1"
+            },
+            {
+              "name": "util-linux",
+              "version": "2.41.5-0+deb13u1"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "advisories": {
+    "locked_python": {
+      "uv_version": "0.14.0",
+      "service": "OSV",
+      "scopes": {
+        "project": {
+          "status": "passed",
+          "audited_packages": 65,
+          "vulnerabilities": 0,
+          "adverse_statuses": 0
+        },
+        "pdf-worker": {
+          "status": "passed",
+          "audited_packages": 6,
+          "vulnerabilities": 0,
+          "adverse_statuses": 0
+        }
+      }
+    },
+    "pdfium": {
+      "package_release": "https://github.com/pypdfium2-team/pypdfium2/releases/tag/5.16.0",
+      "ancestry_query": "https://pdfium.googlesource.com/pdfium.git/+log/5f9b5daac01fad24c0d6604d120922ce10a7b910",
+      "commits_checked": 300,
+      "oldest_commit_in_checked_history": "Wed Oct 14 10:53:00 2026 -0700",
+      "reviewed_stable_notices": [
+        {
+          "source": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html",
+          "published": "2026-12-17",
+          "pdfium_cve_issues": {}
+        },
+        {
+          "source": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html",
+          "published": "2026-12-15",
+          "pdfium_cve_issues": {
+            "CVE-2026-153142": "591529584"
+          }
+        },
+        {
+          "source": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html",
+          "published": "2026-12-08",
+          "pdfium_cve_issues": {
+            "CVE-2026-147964": "575091549",
+            "CVE-2026-147995": "581323820",
+            "CVE-2026-147868": "574304407",
+            "CVE-2026-148027": "580846890"
+          }
+        },
+        {
+          "source": "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html",
+          "published": "2026-12-01",
+          "pdfium_cve_issues": {}
+        },
+        {
+          "source": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_01734282054.html",
+          "published": "2026-11-23",
+          "pdfium_cve_issues": {}
+        }
+      ],
+      "published_advisories_checked": {
+        "CVE-2026-147868": {
+          "source_status": "vendor_linked_fixes_in_candidate_ancestry",
+          "chromium_issue_id": "574304407",
+          "vendor_release_notes": [
+            "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html"
+          ],
+          "direct_fix": {
+            "change": 162030,
+            "revision": "f47593101fd538060484147c65ac88e42bec4e99",
+            "branch": "main",
+            "commit_metadata_kind": "merged_change",
+            "reverted_by_in_checked_history": [],
+            "vendor_review_url": "https://pdfium-review.googlesource.com/c/pdfium/+/162030",
+            "evidence": "Official commit metadata links this fix to the published Chromium issue."
+          },
+          "related_changes": [
+            {
+              "change": 162050,
+              "revision": "ba50ddfbcf94a234f9658ba29678004b45bdb22e",
+              "branch": "main",
+              "commit_metadata_kind": "merged_change",
+              "reverted_by_in_checked_history": [],
+              "vendor_review_url": "https://pdfium-review.googlesource.com/c/pdfium/+/162050"
+            }
+          ]
+        },
+        "CVE-2026-147964": {
+          "source_status": "vendor_linked_fixes_in_candidate_ancestry",
+          "chromium_issue_id": "575091549",
+          "vendor_release_notes": [
+            "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html"
+          ],
+          "direct_fix": {
+            "change": 163151,
+            "revision": "02829e813fdc1b4c521611b70c27c616b510cb4b",
+            "branch": "main",
+            "commit_metadata_kind": "merged_change",
+            "reverted_by_in_checked_history": [],
+            "vendor_review_url": "https://pdfium-review.googlesource.com/c/pdfium/+/163151",
+            "evidence": "Official commit metadata links this fix to the published Chromium issue."
+          }
+        },
+        "CVE-2026-147995": {
+          "source_status": "vendor_linked_fixes_in_candidate_ancestry",
+          "chromium_issue_id": "581323820",
+          "vendor_release_notes": [
+            "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html"
+          ],
+          "direct_fix": {
+            "change": 163094,
+            "revision": "1799c8d533c83a39ffb1af7a25e6a4463c685ed4",
+            "branch": "main",
+            "commit_metadata_kind": "merged_change",
+            "reverted_by_in_checked_history": [],
+            "vendor_review_url": "https://pdfium-review.googlesource.com/c/pdfium/+/163094",
+            "evidence": "Official commit metadata links this fix to the published Chromium issue."
+          }
+        },
+        "CVE-2026-148027": {
+          "source_status": "vendor_linked_fixes_in_candidate_ancestry",
+          "chromium_issue_id": "580846890",
+          "vendor_release_notes": [
+            "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01009249016.html"
+          ],
+          "direct_fix": {
+            "change": 163170,
+            "revision": "4f93283fe3564aa8e5ef77f1b98969b1d9e2e5ac",
+            "branch": "main",
+            "commit_metadata_kind": "merged_change",
+            "reverted_by_in_checked_history": [],
+            "vendor_review_url": "https://pdfium-review.googlesource.com/c/pdfium/+/163170",
+            "evidence": "Official commit metadata links this fix to the published Chromium issue."
+          }
+        },
+        "CVE-2026-153142": {
+          "source_status": "vendor_linked_fixes_in_candidate_ancestry",
+          "chromium_issue_id": "591529584",
+          "vendor_release_notes": [
+            "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_0515809033.html"
+          ],
+          "direct_fix": {
+            "change": 165810,
+            "revision": "2a42d28da20eafbe9d80f36a5eef12446d2e4630",
+            "branch": "main",
+            "commit_metadata_kind": "merged_change",
+            "reverted_by_in_checked_history": [],
+            "vendor_review_url": "https://pdfium-review.googlesource.com/c/pdfium/+/165810",
+            "evidence": "Official commit metadata links this fix to the published Chromium issue."
+          }
+        }
+      },
+      "scope": "Coverage is limited to the five previously tracked notices and their explicitly linked fixes in the observed candidate source history."
+    },
+    "debian": {
+      "vendor_tracker": {
+        "url": "https://security-tracker.debian.org/tracker/data/json",
+        "last_modified": "Tue, 22 Dec 2026 01:45:16 GMT"
+      },
+      "same_advisory_statuses_as_prior_review": true,
+      "source_packages_audited_per_image": 61,
+      "source_packages_with_matches": 19,
+      "vendor_result_counts": {
+        "open": 98,
+        "undetermined": 1
+      },
+      "scanner_exit_code": 1,
+      "remaining_advisories_by_installed_source": [
+        {
+          "package": "acl",
+          "version": "2.3.2-2",
+          "advisory_statuses": {
+            "DEBIAN-CVE-2026-54369": "open",
+            "DEBIAN-CVE-2026-54370": "open"
+          }
+        },
+        {
+          "package": "apt",
+          "version": "3.0.4",
+          "advisory_statuses": {
+            "DEBIAN-CVE-2011-3374": "open"
+          }
+        },
+        {
+          "package": "attr",
+          "version": "1:2.5.2-3",
+          "advisory_statuses": {
+            "DEBIAN-CVE-2026-54371": "open"
+          }
+        },
+        {
+          "package": "bzip2",
+          "version": "1.0.8-6",
+          "advisory_statuses": {
+            "DEBIAN-CVE-2026-42250": "open"
+          }
+        },
+        {
+          "package": "coreutils",
+          "version": "9.7-3",
+          "advisory_statuses": {
+            "DEBIAN-CVE-2017-18018": "open",
+            "DEBIAN-CVE-2025-5278": "open",
+            "DEBIAN-CVE-2026-56391": "open",
+            "DEBIAN-CVE-2026-56392": "open"
+          }
+        },
+        {
+          "package": "dash",
+          "version": "0.5.12-12",
+          "advisory_statuses": {
+            "DEBIAN-CVE-2026-102473": "open",
+            "DEBIAN-CVE-2026-102474": "open"
+          }
+        },
+        {
+          "package": "diffutils",
+          "version": "1:3.10-4",
+          "advisory_statuses": {
+            "DEBIAN-CVE-2026-53910": "open"
+          }
+        },
+        {
+          "package": "dpkg",
+          "version": "1.22.22",
+          "advisory_statuses": {
+            "DEBIAN-CVE-2026-91094": "open"
+          }
+        },
+        {
+          "package": "gcc-14",
+          "version": "14.2.0-19",
+          "advisory_statuses": {
+            "DEBIAN-CVE-2026-102010": "open",
+            "DEBIAN-CVE-2026-114690": "open",
+            "DEBIAN-CVE-2026-114691": "open",
+            "DEBIAN-CVE-2026-115455": "open",
+            "DEBIAN-CVE-2026-115456": "open",
+            "DEBIAN-CVE-2026-125709": "open",
+            "DEBIAN-CVE-2026-95619": "open"
+          }
+        },
+        {
+          "package": "glibc",
+          "version": "2.41-12+deb13u6",
+          "advisory_statuses": {
+            "DEBIAN-CVE-2010-4756": "open",
+            "DEBIAN-CVE-2018-20796": "open",
+            "DEBIAN-CVE-2019-1010022": "open",
+            "DEBIAN-CVE-2019-1010023": "open",
+            "DEBIAN-CVE-2019-1010024": "open",
+            "DEBIAN-CVE-2019-1010025": "open",
+            "DEBIAN-CVE-2019-9192": "open",
+            "DEBIAN-CVE-2026-145112": "open",
+            "DEBIAN-CVE-2026-146837": "open",
+            "DEBIAN-CVE-2026-146838": "open",
+            "DEBIAN-CVE-2026-148716": "open"
+          }
+        },
+        {
+          "package": "ncurses",
+          "version": "6.5+20250216-2",
+          "advisory_statuses": {
+            "DEBIAN-CVE-2025-6141": "open",
+            "DEBIAN-CVE-2025-69720": "open"
+          }
+        },
+        {
+          "package": "openssl",
+          "version": "3.5.10-1~deb13u1",
+          "advisory_statuses": {
+            "DEBIAN-CVE-2026-121481": "open",
+            "DEBIAN-CVE-2026-95690": "open"
+          }
+        },
+        {
+          "package": "pam",
+          "version": "1.7.0-5",
+          "advisory_statuses": {
+            "DEBIAN-CVE-2025-8941": "undetermined",
+            "DEBIAN-CVE-2026-137898": "open",
+            "DEBIAN-CVE-2026-54411": "open"
+          }
+        },
+        {
+          "package": "perl",
+          "version": "5.40.1-6+deb13u1",
+          "advisory_statuses": {
+            "DEBIAN-CVE-2011-4116": "open",
+            "DEBIAN-CVE-2026-139841": "open",
+            "DEBIAN-CVE-2026-139842": "open",
+            "DEBIAN-CVE-2026-139843": "open",
+            "DEBIAN-CVE-2026-139845": "open",
+            "DEBIAN-CVE-2026-148636": "open",
+            "DEBIAN-CVE-2026-151128": "open",
+            "DEBIAN-CVE-2026-151129": "open",
+            "DEBIAN-CVE-2026-15534": "open",
+            "DEBIAN-CVE-2026-40558": "open",
+            "DEBIAN-CVE-2026-82560": "open",
+            "DEBIAN-CVE-2026-9538": "open"
+          }
+        },
+        {
+          "package": "shadow",
+          "version": "1:4.17.5-0+deb13u1",
+          "advisory_statuses": {
+            "DEBIAN-CVE-2007-5686": "open",
+            "DEBIAN-CVE-2024-56433": "open"
+          }
+        },
+        {
+          "package": "sqlite3",
+          "version": "3.46.1-7+deb13u2",
+          "advisory_statuses": {
+            "DEBIAN-CVE-2021-45346": "open",
+            "DEBIAN-CVE-2025-70873": "open",
+            "DEBIAN-CVE-2026-119371": "open",
+            "DEBIAN-CVE-2026-119372": "open",
+            "DEBIAN-CVE-2026-119373": "open",
+            "DEBIAN-CVE-2026-119374": "open",
+            "DEBIAN-CVE-2026-119375": "open",
+            "DEBIAN-CVE-2026-119376": "open",
+            "DEBIAN-CVE-2026-119377": "open",
+            "DEBIAN-CVE-2026-119378": "open",
+            "DEBIAN-CVE-2026-119379": "open",
+            "DEBIAN-CVE-2026-119586": "open",
+            "DEBIAN-CVE-2026-119591": "open",
+            "DEBIAN-CVE-2026-145576": "open",
+            "DEBIAN-CVE-2026-145577": "open",
+            "DEBIAN-CVE-2026-152923": "open",
+            "DEBIAN-CVE-2026-154739": "open",
+            "DEBIAN-CVE-2026-154740": "open",
+            "DEBIAN-CVE-2026-154741": "open",
+            "DEBIAN-CVE-2026-154742": "open",
+            "DEBIAN-CVE-2026-156327": "open",
+            "DEBIAN-CVE-2026-156328": "open",
+            "DEBIAN-CVE-2026-156329": "open",
+            "DEBIAN-CVE-2026-156330": "open",
+            "DEBIAN-CVE-2026-156331": "open",
+            "DEBIAN-CVE-2026-156332": "open",
+            "DEBIAN-CVE-2026-156333": "open",
+            "DEBIAN-CVE-2026-156334": "open",
+            "DEBIAN-CVE-2026-156335": "open",
+            "DEBIAN-CVE-2026-50812": "open",
+            "DEBIAN-CVE-2026-50813": "open"
+          }
+        },
+        {
+          "package": "systemd",
+          "version": "257.13-1~deb13u1",
+          "advisory_statuses": {
+            "DEBIAN-CVE-2013-4392": "open",
+            "DEBIAN-CVE-2023-31437": "open",
+            "DEBIAN-CVE-2023-31438": "open",
+            "DEBIAN-CVE-2023-31439": "open",
+            "DEBIAN-CVE-2026-15059": "open",
+            "DEBIAN-CVE-2026-16742": "open"
+          }
+        },
+        {
+          "package": "tar",
+          "version": "1.35+dfsg-3.1",
+          "advisory_statuses": {
+            "DEBIAN-CVE-2005-2541": "open",
+            "DEBIAN-CVE-2026-18477": "open",
+            "DEBIAN-CVE-2026-18508": "open",
+            "DEBIAN-CVE-2026-5704": "open"
+          }
+        },
+        {
+          "package": "util-linux",
+          "version": "2.41.5-0+deb13u1",
+          "advisory_statuses": {
+            "DEBIAN-CVE-2022-0563": "open",
+            "DEBIAN-CVE-2026-3184": "open",
+            "DEBIAN-CVE-2026-76642": "open",
+            "DEBIAN-CVE-2026-78408": "open",
+            "DEBIAN-CVE-2026-78409": "open",
+            "DEBIAN-CVE-2026-78410": "open"
+          }
+        }
+      ]
+    }
+  },
+  "regressions": {
+    "ingestion": {
+      "command": "uv run python tools/eval_ingest.py --corpus evals/datasets/corpus_v1 --golden evals/datasets/golden --output .venv/r5-pdfium-516/r1.json",
+      "source_regression_sha256": "6418fa3de79b79546608bd9c19feb926388d7a361cc347fdcb9933a73f01d408",
+      "parser_versions": {
+        "pypdfium2": "5.16.0",
+        "pdfium": "161.0.8216.0@sourcebuild-toolchained",
+        "pypdf": "6.21.4"
+      },
+      "measurements": {
+        "documents_ingested": 17,
+        "pages_ingested": 123,
+        "documents_file_sha256_matched": 17,
+        "documents_sha256_and_id_matched": 17,
+        "documents_page_count_matched": 17,
+        "documents_page_text_matched": 17,
+        "documents_offsets_matched": 17,
+        "documents_parser_metadata_matched": 17,
+        "documents_metadata_matched": 17,
+        "documents_clauses_valid": 17,
+        "sqlite_provenance_checks_passed": 17,
+        "documents_sqlite_provenance_matched": 17,
+        "documents_idempotent_reingest_matched": 17,
+        "documents_pypdf_page_count_matched": 17,
+        "documents_pypdf_matched_labels": 17,
+        "documents_pypdfium2_matched_labels": 17
+      },
+      "discrepancies": [],
+      "issues": []
+    },
+    "prior_evaluated_document_checks_identical": true,
+    "retrieval": {
+      "command": "uv run python tools/eval_retrieval.py --corpus evals/datasets/corpus_v1 --golden evals/datasets/golden --queries-dir evals/queries --splits dev,held_out --methods lexical,semantic --top-k 10 --chunk-max-chars 500 --chunk-overlap-chars 80 --ollama-host http://127.0.0.1:11434 --embedding-batch-size 16 --embedding-timeout-seconds 30.0 --embedding-model nomic-embed-text:latest --document-prefix 'search_document: ' --query-prefix 'search_query: ' --output .venv/r5-pdfium-516/r2.json",
+      "source_regression_sha256": "ebe23865a37c8a812a1acb1bcc19e4e6b4a51856b39e3ea285fedb7be2807dcc",
+      "config": {
+        "evaluated_splits": [
+          "dev",
+          "held_out"
+        ],
+        "methods_requested": [
+          "lexical",
+          "semantic"
+        ],
+        "top_k": 10,
+        "chunking": {
+          "algorithm_version": "page-window-v1",
+          "max_chars": 500,
+          "overlap_chars": 80,
+          "config_fingerprint": "1021d76e90b3813c46607651375c67c0916ad8699579083159b0a992f63617cb"
+        },
+        "embedding": {
+          "provider": "ollama",
+          "model": "nomic-embed-text:latest",
+          "model_digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+          "dimensions": 768,
+          "document_prefix": "search_document: ",
+          "query_prefix": "search_query: ",
+          "truncate": false,
+          "config_fingerprint": "45d09e974815a1df71ffab0f217dff77874528dac807d1412cad5cf75fbdfc23",
+          "batch_size": 16,
+          "timeout_seconds": 30.0,
+          "host": "http://127.0.0.1:11434"
+        },
+        "ollama_host": "http://127.0.0.1:11434",
+        "score_interpretation": "Semantic scores are cosine similarities; lexical scores are negated SQLite FTS5 bm25 values. Neither is a calibrated probability."
+      },
+      "security": {
+        "lexical": {
+          "queries": 80,
+          "returns_total": 638,
+          "cross_doc_leaks": 0,
+          "cross_doc_leak_rate": 0.0,
+          "queries_with_cross_doc_leak": 0,
+          "provenance_failures": 0,
+          "queries_with_provenance_failure": 0,
+          "duplicate_hit_chunks": 0,
+          "response_contract_failures": 0,
+          "retrieval_errors": 0
+        },
+        "semantic": {
+          "queries": 80,
+          "returns_total": 708,
+          "cross_doc_leaks": 0,
+          "cross_doc_leak_rate": 0.0,
+          "queries_with_cross_doc_leak": 0,
+          "provenance_failures": 0,
+          "queries_with_provenance_failure": 0,
+          "duplicate_hit_chunks": 0,
+          "response_contract_failures": 0,
+          "retrieval_errors": 0
+        }
+      },
+      "vectors": {
+        "docs_checked": 17,
+        "collection_dimensions": 768,
+        "dimensions_match": true,
+        "expected_total_points": 187,
+        "actual_total_points": 187,
+        "duplicate_point_errors": 0,
+        "point_set_mismatches": 0,
+        "errors": []
+      },
+      "latency_seconds": {
+        "lexical": {
+          "count": 80,
+          "mean": 0.002814085327554494,
+          "median": 0.0027012085483875126,
+          "p95": 0.003235582960769534,
+          "max": 0.009720292000565678
+        },
+        "semantic": {
+          "count": 80,
+          "mean": 0.09499206457257969,
+          "median": 0.09472795799956657,
+          "p95": 0.10594849998597056,
+          "max": 0.11785420798696578
+        }
+      },
+      "semantic_indexing_seconds": 3.0305972489295527,
+      "held_out_semantic_recall_at_5": 1.0
+    },
+    "compatibility": {
+      "doc_id": "doc_1aa4349aeb4394fa6761f43fce091888ef0c50cbbf94fcc492c267e633041b06",
+      "original_parser": {
+        "name": "pypdfium2",
+        "version": "5.15.2",
+        "pdfium_version": "159.0.8149.0@sourcebuild-toolchained"
+      },
+      "fresh_parser": {
+        "name": "pypdfium2",
+        "version": "5.16.0",
+        "pdfium_version": "161.0.8216.0@sourcebuild-toolchained"
+      },
+      "older_store_loaded": true,
+      "reingested_record_identical": true,
+      "fresh_pages_equal": true,
+      "retrieved_semantic_chunks_resolving_to_original_source_spans": 5
+    }
+  },
+  "tests": {
+    "full": {
+      "passed": 367,
+      "skipped": 2,
+      "elapsed_seconds": 38.411,
+      "sha256": "0012a056311569c6f24b6845b55b4fe46a2ca10f2ac052b823f3b1212d292378",
+      "skipped_reasons": [
+        "Set RUN_LEXGROUND_LLM=1 to run against an explicitly configured local model",
+        "Set R5_PDF_TEST_IMAGE_ID to run the Docker sandbox test"
+      ]
+    },
+    "ci_selection": {
+      "passed": 367,
+      "skipped": 0,
+      "elapsed_seconds": 37.947,
+      "sha256": "7a3330914ec8de1f2a2b14f3237360d14475719d01fc2d673a1f579bee21397e",
+      "deselected": 2
+    },
+    "refreshed_on": "2026-12-22",
+    "initial_run_note": "Two report-path assertions failed with a test base directory inside the checkout. Both suites passed with isolated pytest temporary directories outside it."
+  },
+  "additional_checks": {
+    "uv lock --check": "passed",
+    "uv sync --locked": "passed",
+    "uv run --no-sync ruff check .": "passed",
+    "uv run --no-sync ruff format --check .": "passed",
+    "uv run --no-sync mypy": "passed",
+    "uv run --no-sync python tools/check_licenses.py": "passed",
+    "uv run --offline python tools/scan_secrets.py": "passed_0_findings",
+    "uv run --offline python -m tools.verify_package_contents": "passed_177_files_21_pdfs",
+    "uv run --offline pytest -q tests/test_audit_pdf_base.py": "5_passed",
+    "uv run --offline python -m tools.verify_clean_install --model gpt-oss:20b": "passed_all_phases_177_files_21_pdfs_367_tests_used_offline_true",
+    "actionlint .github/workflows/ci.yml": "passed",
+    "git diff --check": "passed"
+  },
+  "commands": [
+    "uv lock --upgrade-package 'pypdfium2==5.16.0'",
+    "uv run --no-sync python -m tools.build_pdf_sandbox --platform linux/<arch>",
+    "uv run --no-sync lexground pdf-sandbox-check",
+    "uv run --no-sync pytest -q -m e2e tests/test_pdf_sandbox.py",
+    "uv run --no-sync python -m tools.audit_dependencies",
+    "uv run --no-sync python -m tools.audit_pdf_base",
+    "uv run --no-sync pytest -q --basetemp \"$(mktemp -d)/full\" --junitxml=.venv/r5-pdfium-516/pytest-full.xml",
+    "uv run --no-sync pytest -q -m 'not llm and not e2e and not slow' --basetemp \"$(mktemp -d)/offline\" --junitxml=.venv/r5-pdfium-516/pytest-offline.xml",
+    "uv run --no-sync --offline python -m tools.eval_ingest --output .venv/r5-pdfium-516/r1.json",
+    "uv run --no-sync --offline python -m tools.eval_retrieval --embedding-model nomic-embed-text:latest --document-prefix 'search_document: ' --query-prefix 'search_query: ' --output .venv/r5-pdfium-516/r2.json"
+  ],
+  "release_gate": {
+    "native_linux_x86_64": "passed_in_remote_ci_run_51142826446",
+    "native_linux_evidence": {
+      "run_id": 51142826446,
+      "run_url": null,
+      "commit": "a7474050a9aa4fb85dc0b7013c25e07fcad5cf75",
+      "commit_note": "Temporary pre-acceptance verification commit pushed to the private GitHub repository to trigger GitHub Actions.",
+      "observed_on": "2026-12-22",
+      "overall_conclusion": "success",
+      "json": {
+        "status": "passed",
+        "host": {
+          "system": "Linux",
+          "architecture": "x86_64"
+        },
+        "kernel": "7.0.0-1024-azure",
+        "docker_version": "29.4.2",
+        "preflight": {
+          "mode": "required",
+          "sandbox_ready": true,
+          "backend": "docker",
+          "image_id": "sha256:6540caa994c673879dee01297d4fa47ad5989790c1008bdae19fcc8bcb06dd06",
+          "image_architecture": "amd64",
+          "image_lock_sha256": "6f1aaa83fccb00c7c33b89cadc62544903f3391fe5472c64e5f654b333290f80",
+          "memory_bytes": 536870912,
+          "swap_bytes": 0,
+          "pids_limit": 32,
+          "read_only": true,
+          "network": "none"
+        },
+        "sandbox_test": {
+          "test": "tests.test_pdf_sandbox.test_docker_sandbox_enforces_boundaries_and_recovers",
+          "passed": 1,
+          "skipped": 0,
+          "junit_sha256": "0ea11c55cca397ccf1da03599cc9997605cc92a110f46b43f9273dad6d3d7501"
+        }
+      }
+    },
+    "protected_workflow_edit": "approved_edits_applied_and_committed_in_temporary_pre_acceptance_commit_a747405_actionlint_passed_remote_ci_passed",
+    "remote_ci": "passed_in_run_51142826446",
+    "remote_ci_evidence": {
+      "run_id": 51142826446,
+      "run_url": null,
+      "commit": "a7474050a9aa4fb85dc0b7013c25e07fcad5cf75",
+      "observed_on": "2026-12-22",
+      "observation_source": "GitHub Actions UI run page and job log (read-only browser inspection provided by the user)",
+      "status": "completed",
+      "conclusion": "success",
+      "jobs": {
+        "quality": "completed_success",
+        "security-audit": "completed_success",
+        "native-linux-verify": "completed_success"
+      },
+      "failed_jobs": []
+    },
+    "live_baseline_audit": "passed_in_remote_ci_run_51142826446",
+    "residual_risk_decision": {
+      "status": "accepted_with_conditions",
+      "accepted_on": "2026-12-22",
+      "next_review_due": "2027-01-21",
+      "scope": "trusted synthetic PDFs only with required local Docker sandbox",
+      "review_interval_days_from_approval": 30,
+      "review_earlier_on_upstream_fix": true,
+      "review_enforcement": "manual_governance_not_mechanically_enforced_by_gate",
+      "accepted_baseline": "evals/reports/security/r5_accepted_debian_baseline.json",
+      "accepted_baseline_sha256": "937f690701e76e9dd7bf31afbfb9c8c2d2f410f915ea9e6d6c0b84ff0482de16",
+      "accepted_baseline_advisories": 99,
+      "baseline_gate": "tools/audit_pdf_base.py --baseline fails on new advisories or scanner failure"
+    },
+    "release_acceptance": {
+      "status": "accepted_locally",
+      "accepted_on": "2026-12-22",
+      "conditions": "Debian residual-risk conditions remain in effect: trusted synthetic PDFs only, required local Docker sandbox, review due by 2027-01-21 or earlier on upstream fixes"
+    },
+    "commit": "authorized_locally_for_final_evidence_documentation_commit_excluding_opencode_jsonc"
+  },
+  "independent_review": {
+    "method": "Independent read-only review",
+    "verified": [
+      "Package-specific lock change and both wheel identities",
+      "Both local sandbox runs and both passing offline suites",
+      "R1 and R2 regression parity, old-store compatibility, and source offsets",
+      "Five historical reports and the prior R5 candidate evidence",
+      "All five direct fix links and source ancestry"
+    ],
+    "finding_addressed": "PDFium change 162050 is retained as related context. Only the exact Fixed trailer on change 162030 is used as the direct fix for the associated advisory.",
+    "follow_up_review_2026_12_22": {
+      "first_outcome": "CHANGES_REQUIRED",
+      "material_finding": "The new security-audit workflow called tools.audit_pdf_base as an unconditional zero-findings gate and would fail on the conditionally accepted Debian baseline.",
+      "remediation": "Added a reviewed baseline gate (evals/reports/security/r5_accepted_debian_baseline.json) and --baseline handling in tools/audit_pdf_base.py with offline tests; CI now passes the baseline and still fails on new advisories or scanner failure. Minor wording notes also addressed.",
+      "follow_up_outcome": "ACCEPT_WITH_MINOR_NOTES",
+      "follow_up_summary": "Material baseline-gate finding resolved; no remaining material defects or release-boundary violations. Recorded offline verification: 5 baseline tests passed and a direct evaluation of the recorded 99 accepted advisories returned accepted_findings (exit 0) with zero new matches. Remaining notes were documentation/optional hardening only."
+    },
+    "ci_evidence_delta_review_2026_12_22": {
+      "outcome": "ACCEPT_WITH_MINOR_NOTES",
+      "scope": "Uncommitted evidence and documentation delta recording GitHub Actions run 51142826446 on temporary pre-acceptance commit a747405; opencode.jsonc excluded.",
+      "summary": "Native job JSON exact match, commit/run consistency, pending acceptance/commit boundary and delta scope verified; no blockers or material findings. Minor wording notes (qualified no-commit/no-push statements, historical R0 CI qualifier, elapsed-time alignment and review-scope wording) were addressed."
+    },
+    "post_acceptance_remediation_review_2026_12_22": {
+      "outcome": "ACCEPT_WITH_MINOR_NOTES",
+      "scope": "Uncommitted post-acceptance dev-only pypdf security patch and evidence/documentation delta; opencode.jsonc excluded.",
+      "summary": "No blockers or material findings; patch scoped to pypdf constraint/lock and pending CI/commit status recorded truthfully. Minor note on appended evidence provenance documented in post_acceptance_remediation.provenance; historical pypdf 6.21.4 citations retained for frozen evidence."
+    }
+  },
+  "post_acceptance_remediation": {
+    "date": "2026-12-22",
+    "provenance": "Append-only post-acceptance annotation to the accepted r5_acceptance_candidate.json; original candidate fields and historical evidence remain unchanged. The top-level status reflects acceptance at commit 7132c9b; current patch and CI status are recorded under patch.status and patch.remote_ci.",
+    "trigger": "GitHub Actions run 51150746026 on final R5 commit 7132c9be920c786df3c7e189975d07cfd1ebab75 failed Security audit (OSV, network) at step Audit locked Python dependencies.",
+    "failed_ci_run": {
+      "run_id": 51150746026,
+      "run_url": null,
+      "head_sha": "7132c9be920c786df3c7e189975d07cfd1ebab75",
+      "status": "completed",
+      "conclusion": "failure",
+      "jobs": {
+        "Quality gate (offline)": "success",
+        "Native Linux x86-64 PDF sandbox verification": "success",
+        "Security audit (OSV, network)": "failure"
+      },
+      "failed_step": "Audit locked Python dependencies",
+      "observation_source": "gh run view JSON and job log provided by the user"
+    },
+    "advisory": {
+      "service": "OSV",
+      "package": "pypdf",
+      "installed_version": "6.21.4",
+      "scope": "dev-only dependency used for independent PDF extraction comparison in tests/evaluation; runtime parser is pypdfium2 5.16.0",
+      "id": "GHSA-vxwm-8m4v-3m2w",
+      "aliases": [
+        "CVE-2026-150312"
+      ],
+      "summary": "pypdf allows excessive memory use through crafted CMap entries",
+      "published": "2026-12-22T18:45:44Z",
+      "fix_versions": [
+        "7.2.0"
+      ]
+    },
+    "patch": {
+      "constraint": "pypdf>=7.2,<8",
+      "resolved_version": "7.3.1",
+      "lock_only_package_change": true,
+      "previous_lock_sha256": "6f1aaa83fccb00c7c33b89cadc62544903f3391fe5472c64e5f654b333290f80",
+      "lock_sha256": "fe2b0e7c10f6703bf87c1c510299ebb4b3f89e1775e13f4185ed8e0c6dee29ad",
+      "license": "BSD-3-Clause",
+      "status": "committed_and_ci_passed",
+      "commit": "49650a86a2b0df30be502bee5839209d45e05e13",
+      "commit_message": "fix: patch dev pypdf for OSV advisory",
+      "pushed_to": "origin/main",
+      "remote_ci": {
+        "run_id": 51154102184,
+        "run_url": null,
+        "head_sha": "49650a86a2b0df30be502bee5839209d45e05e13",
+        "observed_on": "2026-12-22",
+        "observation_source": "GitHub Actions run summary and native job log observed directly via gh run view and gh run view --job --log",
+        "status": "completed",
+        "conclusion": "success",
+        "jobs": {
+          "Quality gate (offline)": "success",
+          "Security audit (OSV, network)": "success",
+          "Native Linux x86-64 PDF sandbox verification": "success"
+        },
+        "native_linux_x86_64": {
+          "status": "passed",
+          "sandbox_test_passed": 1,
+          "sandbox_test_skipped": 0,
+          "host_platform": "linux",
+          "host_arch": "x86_64",
+          "docker_version": "29.4.2",
+          "sandbox_preflight_ready": true,
+          "image_arch": "amd64",
+          "image_lock_sha256": "fe2b0e7c10f6703bf87c1c510299ebb4b3f89e1775e13f4185ed8e0c6dee29ad"
+        }
+      }
+    },
+    "local_verification": {
+      "observed_on": "2026-12-22",
+      "uv_lock_check": "passed",
+      "uv_sync_locked_offline": "installed pypdf 7.3.1; removed 6.21.4",
+      "ruff_check": "passed",
+      "ruff_format_check": "passed_128_files",
+      "mypy": "passed_103_source_files",
+      "pytest_offline": "367_passed_2_deselected_in_41.96s",
+      "pytest_offline_rerun": "367_passed_2_deselected_in_41.28s",
+      "package_contents": "passed_177_files_21_synthetic_pdfs",
+      "secret_scan": "passed_0_findings",
+      "license_check": "passed_63_dependencies_all_allowlisted",
+      "actionlint": "passed",
+      "git_diff_check": "passed"
+    }
+  }
+}
